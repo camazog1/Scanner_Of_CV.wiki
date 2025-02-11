@@ -22,6 +22,11 @@ Lastly, based on the given results and our own criteria, we assigned each user s
 
 The implementation of Planning Poker can be seen in this Excel file:[Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
 
+###1.2.2 Background exploration
+CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
+![image](https://github.com/user-attachments/assets/39c9c109-9f6a-4f4d-b498-9e57797f8039)
+
+
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
 # 2. Architecture Design 
 ## 2.1 Scope
