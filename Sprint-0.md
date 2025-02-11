@@ -23,17 +23,17 @@ Lastly, based on the given results and our own criteria, we assigned each user s
 The implementation of Planning Poker can be seen in this Excel file:[Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
 
 ### 1.2.2 Background exploration
-CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
+* CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
 ![image](https://github.com/user-attachments/assets/f76270a8-5b73-49c9-b794-64588be098ae)
 ![image](https://github.com/user-attachments/assets/f9794c56-6da0-474e-817c-b947e8ead999)
 URL: https://www.camscanner.com/
 
-Adobe Scan is an application that allows users to scan documents, forms, receipts, and notes, saving them as PDF files that can be edited and shared. It consists of an image scanning interface, text recognition, PDF conversion, and an editing section. Once again, the main difference is that this application is focused on converting already legible documents into PDF, eliminating the need to scan and transfer them to a computer, but it is not designed for the transcription of handwritten documents.
+* Adobe Scan is an application that allows users to scan documents, forms, receipts, and notes, saving them as PDF files that can be edited and shared. It consists of an image scanning interface, text recognition, PDF conversion, and an editing section. Once again, the main difference is that this application is focused on converting already legible documents into PDF, eliminating the need to scan and transfer them to a computer, but it is not designed for the transcription of handwritten documents.
 ![image](https://github.com/user-attachments/assets/000f4efe-1749-4bbd-ae07-55fc72f5a707)
 ![image](https://github.com/user-attachments/assets/e78e6e7e-b92b-4268-948b-bf0215cc8b5a)
 URL: https://www.adobe.com/es/products/scan.html
 
-Transkribus is an application focused on the transcription of ancient manuscripts. Unlike the previous two, this application utilizes optical character recognition (OCR) and can accurately read handwritten documents. It consists of an interface for file uploading, transcription and editing, and document organization. The main difference lies in the target audience and the type of data the system is trained for, as ours is centered on a specific population and contemporary texts.
+* Transkribus is an application focused on the transcription of ancient manuscripts. Unlike the previous two, this application utilizes optical character recognition (OCR) and can accurately read handwritten documents. It consists of an interface for file uploading, transcription and editing, and document organization. The main difference lies in the target audience and the type of data the system is trained for, as ours is centered on a specific population and contemporary texts.
 ![image](https://github.com/user-attachments/assets/6b47b0bb-2491-4464-adc7-6bc9092be94f) 
 ![image](https://github.com/user-attachments/assets/cf21a9e7-f86a-4ade-821e-3195fdf9fca3)
 URL: https://readcoop.eu/transkribus/
