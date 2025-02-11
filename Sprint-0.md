@@ -20,7 +20,7 @@ We chose to use the median for Story Points because these tend to be more skewed
 
 Lastly, based on the given results and our own criteria, we assigned each user story to the epic in which it will be developed.
 
-The implementation of Planning Poker can be seen in this Excel file:[Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
+The implementation of Planning Poker can be seen in this Excel file: [Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
 
 For now, the result that this requirement prioritization method gave us was:
 | N°  | Target Group | US | Quotient | Iteration |
