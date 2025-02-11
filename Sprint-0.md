@@ -1,12 +1,13 @@
 # 1. Product Defintion 
 ## 1.1. Section 1: Project Overview
 ## 1.2. Section 2: Needs Assessment 
-### 1.2.1.1 Method of requirement prioritization
+### 1.2.1 Functional requirements
+#### 1.2.1.1 Method of requirement prioritization
 For requirement prioritization, we decided to implement the SCRUM Planning Poker methodology. This approach involves listing user stories and assigning each one a Business Value and Story Points.
 * Business Value represents how much a given functionality is expected to contribute to the business model.
 * Story Points indicate the estimated difficulty of implementing the functionality and the level of uncertainty associated with it.
 Additionally, the assigned values must be Fibonacci numbers between 1 and 13. We chose to cap the values at 13, considering the project's size and complexity, which are not very high.
-### 1.2.1.2 Method of requirement prioritization
+#### 1.2.1.2 Method of requirement prioritization
 To implement Planning Poker, we decided not to follow the traditional approach of meeting and collectively agreeing on a single Business Value and Story Point for each user story. Instead, each team member assigned their own values independently.
 This approach offers several advantages:
 1. Unbiased Individual Perception – Each team member can express their own assessment without being influenced by others' opinions.
