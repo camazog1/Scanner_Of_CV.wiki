@@ -22,6 +22,31 @@ Lastly, based on the given results and our own criteria, we assigned each user s
 
 The implementation of Planning Poker can be seen in this Excel file:[Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
 
+For now, the result that this requirement prioritization method gave us was:
+| N°  | Target Group | US | Quotient | Iteration |
+|----|--------------|------------------------------------------------------------|----------|-----------|
+| 1  | Recruiters   | The system must request the name, email, and phone number of the user for whom the resume is being created. | 8.00  | 3 |
+| 2  | Recruiters   | The system must allow a user to edit an already transcribed CV. The system should have an alert in case the image cannot be transcribed. | 5.50  | 3 |
+| 3  | Recruiters   | The system must allow users to upload photos from their device storage. The system must allow the user to upload PDFs from the device storage. | 2.67  | 3 |
+| 4  | Recruiters   | If the user submits the CV, it must be uploaded to the Magneto database in the applicant’s profile. | 2.67  | 3 |
+| 5  | Recruiters   | The system must allow the user to take a photo from the application. | 2.40  | 3 |
+| 6  | Recruiters   | The system must allow reading the photo or PDF and transcribing it into a JSON file. | 1.63  | 3 |
+| 7  | Recruiters   | The system must convert the JSON into a format that can be edited within the app. | 1.60  | 3 |
+| 8  | Recruiters   | If a CV already exists for the user and a new one is about to be created, the system could display a message warning that the previous CV will be deleted. | 2.60  | 3 |
+| 9  | Recruiters   | If the system successfully uploaded the CV to the Magneto database, it should display an alert. | 2.47  | 3 |
+| 10 | Recruiters   | If the user whose CV is being uploaded is not registered in the Magneto database, an alert should be displayed, and the process should not continue. | 2.47  | 3 |
+| 11 | Recruiters   | The system should display a user guide to the user. | 2.10  | 3 |
+| 12 | Recruiters   | The system must allow canceling changes made during CV editing. | 2.10  | 3 |
+| 13 | Recruiters   | The system should display the creation and editing date of a CV. | 1.80  | 3 |
+| 14 | Recruiters   | The system could display a preview of the CV. | 1.48  | 3 |
+| 15 | Recruiters   | If the CV is transcribed correctly, the system should display a confirmation message. | 1.40  | 3 |
+| 16 | Recruiters   | The system should analyze the transcribed JSON file and automatically correct lexical and spelling errors. | 0.93  | 3 |
+| 17 | Recruiters   | The system should have a quality control check for the image before it is analyzed. | 0.93  | 3 |
+| 18 | Recruiters   | The system could send a message via WhatsApp or email notifying the user that the CV has been successfully uploaded. | 1.00  | 3 |
+| 19 | Recruiters   | The system should display the transcription process status to the user. | 1.07  | 3 |
+| 20 | Recruiters   | The system should allow users to download their transcribed CV in text format. | 2.47  | 3 |
+
+
 ### 1.2.2 Background exploration
 * CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
 ![image](https://github.com/user-attachments/assets/f76270a8-5b73-49c9-b794-64588be098ae)
