@@ -13,6 +13,11 @@ This approach offers several advantages:
 1. Unbiased Individual Perception – Each team member can express their own assessment without being influenced by others' opinions.
 2. Increased Engagement – Team members feel that their input is valued, fostering a sense of participation.
 3. Personalized Complexity Perception – The perceived complexity of each user story varies based on individual skill levels, which helps in better requirement distribution.
+#### 1.2.1.3 How we implemented this approach
+We used an Excel table to collect the values assigned by all team members. Instead of using the traditional Business Value / Story Points ratio, the system automatically calculated: Quotient = Average of all Business Values​/Median of story points
+We chose to use the median for Story Points because these tend to be more skewed, and the median is less affected by extreme values than the average. On the other hand, for Business Values, an average was sufficient since the business impact tends to be more uniformly understood within the team.
+Lastly, based on the given results and our own criteria, we assigned each user story to the epic in which it will be developed.
+The implementation of Planning Poker can be seen in this Excel file:[Requirements prioritisation p2.xlsx](https://eafit-my.sharepoint.com/:x:/g/personal/dloperal2_eafit_edu_co/EVnRRKhoTidNiRk30d_s4msBUrDx5EvlBNWEFJkQCnCbXg?e=BAgHvx)
 
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
 # 2. Architecture Design 
