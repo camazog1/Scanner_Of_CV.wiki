@@ -4,3 +4,41 @@
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
 # 2. Architecture Design 
 ## 2.1 Scope
+This document defines the scope of the architectural design for the development of the Magneto CVScanner MVP. It details the key components, constraints, technologies, and objectives of the minimum viable product in relation to the final solution.
+### Objectives:
+Establish a scalable and efficient architecture that facilitates iterative development and continuous deployment of the MVP, ensuring a solid foundation for future product expansions.
+Integrate technologies and best practices to optimize availability and strengthen service security, minimizing risks in the initial MVP phase.
+Incorporate artificial intelligence tools to streamline data processing and analysis.
+### Functionalities included in the MVP:
+Convert handwritten resumes into a digital format based on a predefined template.
+Store data to allow clients easy access to it.
+Enable clients to manage the information stored in the database, allowing them to process, edit, or delete records.
+Allow clients to correct and/or edit the output provided by the application after analyzing a resume.
+Provide a graphical interface for service utilization.
+Provide an API for service integration.
+### Functionalities excluded from the MVP:
+The scope of this project is limited to providing an API with the previously described functions and does not include integration with external projects. The end client is responsible for using it as a service.
+An authentication service will not be built; instead, an external authentication service will be consumed to fulfill this role.
+### Architectural Style:
+The MVP will adopt an approach based on:
+Client-server architecture with a clear separation between frontend and backend.
+Component-based architecture for the frontend using React.
+RESTful API pattern for communication between the frontend and backend.
+### Technologies and Tools:
+The selected technologies for development include:
+Frontend: React
+Backend: FastAPI
+Database: Connection to an external backend via API
+Infrastructure: AWS
+Constraints and Assumptions:
+The MVP will be developed in 3 months.
+The system must handle up to 50-200 concurrent users, with the possibility of scaling.
+Integration with external services will be limited to:
+Google OAuth
+OpenAI API and/or Google Vision
+Magneto APIs
+### Acceptance Criteria:
+The MVP will be considered complete when:
+All functionalities defined in the scope are implemented.
+Unit and integration tests are validated with at least 80% test coverage.
+A standard and stable version is deployed to the beta users.
