@@ -121,12 +121,15 @@ The MVP will be considered complete when:
 | Peak Concurrent Users | 50 - 200 | 
 
 
-System Load:
+ ### System Load:
 
-Requests per second (RPS): 5 - 50
-Average response time: 150 - 500 ms
-Maximum supported load: 50,000 - 100,000 requests per day
-Data Storage:
+|‎  | ‎  | 
+|----|--------------|
+| **Request Per Second (RPS)** | 5 - 50 | 
+| **Average Response Time** | 150 - 500ms | 
+| **Maximum supported load** | 50.000 - 100.000 requests per day | 
+
+### Data Storage:
 
 Initial database size: 10 GB - 50 GB
 Estimated monthly growth: 5% - 15%
@@ -150,3 +153,5 @@ Response Time: Both the web interface and the mobile application for scanning CV
 Data Security: User-provided data must be secured, establishing trust in the product.
 Navigation Integrity: All buttons and links within the system must be correctly configured to prevent navigation errors.
 Accessibility: The service must be accessible from any compatible device with an internet connection.
+
+## 2.3 Domain Modeling 
