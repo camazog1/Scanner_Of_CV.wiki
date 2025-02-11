@@ -109,3 +109,46 @@ The MVP will be considered complete when:
 - All functionalities defined in the scope are implemented.
 - Unit and integration tests are validated with at least 80% test coverage.
 - A standard and stable version is deployed to the beta users.
+
+## 2.2 System Dimensions & Non-Functional Requirements
+### 2.2.1 System Dimensions:
+### Expected Users:
+| Daily Active Users (DAU) | 500 - 1000 | 
+|----|--------------|
+| 1  | Recruiters   | 
+| 2  | Recruiters   | 
+| 3  | Recruiters   | 
+| 4  | Recruiters   | 
+| 5  | Recruiters   | 
+Daily Active Users (DAU): 500 - 1,000
+Monthly Active Users (MAU): 10,000 - 30,000
+Peak Concurrent Users: 50 - 200
+System Load:
+
+Requests per second (RPS): 5 - 50
+Average response time: 150 - 500 ms
+Maximum supported load: 50,000 - 100,000 requests per day
+Data Storage:
+
+Initial database size: 10 GB - 50 GB
+Estimated monthly growth: 5% - 15%
+Records generated per day: 5,000 - 20,000
+Latency and Performance:
+
+Maximum processing time for a complex request: < 10 seconds
+Database query time: < 200 ms
+Availability and Scalability:
+
+Expected uptime (SLA): 99.5% - 99.9%
+In a lightweight processing environment, a FastAPI instance on a basic server (2 vCPUs, 4GB RAM) can handle 300 - 500 RPS, while a more powerful server (8 vCPUs, 16GB RAM) can exceed 1,000 RPS.
+However, when integrating Google Vision API, whose latency ranges between 2,000ms and 14,000ms per image, performance is constrained by the response time of the external API.
+In this case, an instance with 4 vCPUs and 8GB RAM could process 5 - 15 RPS, depending on concurrency and optimization.
+Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this workload.
+Scalability capacity: Up to 1-3 instances on demand.
+Non-Functional Requirements:
+Interactive Experience: The product must be responsive in every aspect of its interface to ensure user satisfaction.
+Easy Navigation: The UI must be simple and intuitive, ensuring users can easily understand and navigate the product’s features.
+Response Time: Both the web interface and the mobile application for scanning CVs must be fast, with a response time under 5 seconds per action.
+Data Security: User-provided data must be secured, establishing trust in the product.
+Navigation Integrity: All buttons and links within the system must be correctly configured to prevent navigation errors.
+Accessibility: The service must be accessible from any compatible device with an internet connection.
