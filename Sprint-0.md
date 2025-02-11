@@ -37,7 +37,7 @@ URL: https://www.adobe.com/es/products/scan.html
 ![image](https://github.com/user-attachments/assets/6b47b0bb-2491-4464-adc7-6bc9092be94f) 
 ![image](https://github.com/user-attachments/assets/cf21a9e7-f86a-4ade-821e-3195fdf9fca3)
 
-URL: https://readcoop.eu/transkribus/
+ URL: https://readcoop.eu/transkribus/
 
 
 
