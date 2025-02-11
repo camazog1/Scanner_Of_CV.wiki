@@ -113,16 +113,13 @@ The MVP will be considered complete when:
 ## 2.2 System Dimensions & Non-Functional Requirements
 ### 2.2.1 System Dimensions:
 ### Expected Users:
-| Daily Active Users (DAU) | 500 - 1000 | 
+| Daily Active Users (DAU) | 500 - 1.000 | 
 |----|--------------|
-| 1  | Recruiters   | 
-| 2  | Recruiters   | 
-| 3  | Recruiters   | 
-| 4  | Recruiters   | 
-| 5  | Recruiters   | 
-Daily Active Users (DAU): 500 - 1,000
-Monthly Active Users (MAU): 10,000 - 30,000
-Peak Concurrent Users: 50 - 200
+| Monthly Active Users (MAU) | 10.000 - 30.000 | 
+|----|--------------|
+| Peak Concurrent Users | 50 - 200 | 
+
+
 System Load:
 
 Requests per second (RPS): 5 - 50
