@@ -24,7 +24,8 @@ The implementation of Planning Poker can be seen in this Excel file:[Requirement
 
 ###1.2.2 Background exploration
 CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
-![image](https://github.com/user-attachments/assets/39c9c109-9f6a-4f4d-b498-9e57797f8039)
+![image](https://github.com/user-attachments/assets/f77486cf-d038-43e3-b490-f12938357945)
+
 
 
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
