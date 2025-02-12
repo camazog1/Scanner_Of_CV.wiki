@@ -36,7 +36,7 @@ The system is designed to interact with only one type of user: the recruiter.
 
 The system will interact with various software and hardware components to function effectively. 
 
-On the software side, the system will use (Google Cloud Vision API or Python libraries such as OpenCV) to extract text from scanned resumes or photographs. A Database Management System (e.g., PostgreSQL or MySQL) will store the structured data (JSON) extracted from the resumes. The backend will be built in (FastAPI). The Frontend (e.g. Django, React, or Angular) will be used to create a user-friendly interface for job seekers and recruiters (the frontend part as mentioned here will only be done for the delivery of the project, we expect that in the end, it will be just an API that can be consumed in various environments and not only in web applications). In addition, Cloud Services (AWS or GPC) will host the application.
+On the software side, the system will use (Google Cloud Vision API or Python libraries such as OpenCV) to extract text from scanned resumes or photographs. Data persistant will be achieved using Magneto database provided API. The backend will be built in (FastAPI). The Frontend (Using React) will be used to create a user-friendly interface for job seekers and recruiters (the frontend part as mentioned here will only be done for the delivery of the project, we expect that in the end, it will be just an API that can be consumed in various environments and not only in web applications). In addition, Cloud Services (AWS or GPC) will host the application.
 
 On the hardware side, recruiters will use scanners or mobile devices to scan or photograph their physical resumes. Servers will host the application and database. Finally, user devices, such as computers and smartphones, will allow job seekers and recruiters to access the system.
 
@@ -220,7 +220,7 @@ This document defines the scope of the architectural design for the development 
 
 ### 2.1.3 Functionalities excluded from the MVP
 
-The scope of this project is limited to providing an API with the previously described functions and does not include integration with external projects. The end client is responsible for using it as a service.
+The scope of this project is limited to providing an API with the previously described functions and does not include integration with external projects besides the ones mentiioned below. The end client is responsible for using it as a service.
 An authentication service will not be built; instead, an external authentication service will be consumed to fulfill this role.
 
 ### 2.1.4 Architectural Style
