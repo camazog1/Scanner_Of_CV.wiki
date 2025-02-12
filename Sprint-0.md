@@ -1,7 +1,7 @@
 # 1. Product Defintion 
 ## 1.1. Section 1: Project Overview
 
-### 1.1.1 Description of the problem and its software solution
+### 1.1.1 Description of the Problem and Its Software Solution
 
 The main problem we seek to solve is the difficulty that many people face when digitizing their resumes that are in physical format, either handwritten or printed. This is a common challenge, especially for people who are not familiar with the technology or who prefer to work with physical formats. Currently, these people must go to offices or entities where these documents are received but usually, they only scan the resume and save it but at no time is it structured in a database.
 
@@ -16,7 +16,7 @@ To address this problem, we propose to develop an application that will allow us
 **Solution Summary**
 In summary, our software seeks to simplify the resume digitization process, allowing users to convert their physical resumes into digital data quickly and efficiently. This will not only improve the user experience but will also optimize the processing of information in entities that receive these documents, reducing time and costs associated with the handling of physical formats.
 
-### 1.1.2 Project people and roles
+### 1.1.2 Project People and Roles
 
 **Name** | **Institutional Email** | **Role**
 --- | --- | ---
@@ -26,7 +26,7 @@ David Lopera Londoño | dloperal2@eafit.edu.co | Tester / Developer
 Camilo Monsalve Montes | cmonsalvem@eafit.edu.co | Designer / Developer
 Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Designer / Architect / Developer
 
-### 1.1.3 Target audience and context
+### 1.1.3 Target Audience and Context
 
 The system is designed to interact with only one type of user: the recruiter.
 
@@ -42,7 +42,7 @@ On the hardware side, recruiters will use scanners or mobile devices to scan or 
 
 [![C4-Architecture.jpg](https://i.postimg.cc/4yGszB5p/C4-Architecture.jpg)](https://postimg.cc/Q9f2DgvM)
 
-### 1.1.4 Description of the interaction process
+### 1.1.4 Description of the Interaction Process
 
 **Access to the system:**
 Job seekers or recruiters will access the system through a web application, mobile application, WhatsApp chatbot, etc. The interface will be designed to be user-friendly.
@@ -73,8 +73,8 @@ Once the user is satisfied with the digitized resume the system will store the r
 * **Optical Character Recognition (OCR):** Technology used to extract text from scanned images or printed document
 
 ## 1.2. Section 2: Needs Assessment 
-### 1.2.1 Functional requirements
-#### 1.2.1.1 Method of requirement prioritization
+### 1.2.1 Functional Requirements
+#### 1.2.1.1 Method of Requirement Prioritization
 For requirement prioritization, we decided to implement the SCRUM Planning Poker methodology. This approach involves listing user stories and assigning each one a Business Value and Story Points.
 * Business Value represents how much a given functionality is expected to contribute to the business model.
 * Story Points indicate the estimated difficulty of implementing the functionality and the level of uncertainty associated with it.
