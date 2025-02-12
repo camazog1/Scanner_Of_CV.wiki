@@ -61,6 +61,7 @@ URL: https://www.adobe.com/es/products/scan.html
 
 * Transkribus is an application focused on the transcription of ancient manuscripts. Unlike the previous two, this application utilizes optical character recognition (OCR) and can accurately read handwritten documents. It consists of an interface for file uploading, transcription and editing, and document organization. The main difference lies in the target audience and the type of data the system is trained for, as ours is centered on a specific population and contemporary texts.
 ![image](https://github.com/user-attachments/assets/6b47b0bb-2491-4464-adc7-6bc9092be94f) 
+
 ![image](https://github.com/user-attachments/assets/cf21a9e7-f86a-4ade-821e-3195fdf9fca3)
 
  URL: https://readcoop.eu/transkribus/
@@ -74,40 +75,62 @@ URL: https://www.adobe.com/es/products/scan.html
 This document defines the scope of the architectural design for the development of the Magneto CVScanner MVP. It details the key components, constraints, technologies, and objectives of the minimum viable product in relation to the final solution.
 ### 2.1.1 Objectives:
 - Establish a scalable and efficient architecture that facilitates iterative development and continuous deployment of the MVP, ensuring a solid foundation for future product expansions.
+
 - Integrate technologies and best practices to optimize availability and strengthen service security, minimizing risks in the initial MVP phase.
+
 - Incorporate artificial intelligence tools to streamline data processing and analysis.
+
 ### 2.1.2 Functionalities included in the MVP:
 - Convert handwritten resumes into a digital format based on a predefined template.
+
 - Store data to allow clients easy access to it.
+
 - Enable clients to manage the information stored in the database, allowing them to process, edit, or delete records.
+
 - Allow clients to correct and/or edit the output provided by the application after analyzing a resume.
+
 - Provide a graphical interface for service utilization.
+
 - Provide an API for service integration.
+
 ### 2.1.3 Functionalities excluded from the MVP:
 The scope of this project is limited to providing an API with the previously described functions and does not include integration with external projects. The end client is responsible for using it as a service.
 An authentication service will not be built; instead, an external authentication service will be consumed to fulfill this role.
 ### 2.1.4 Architectural Style:
 The MVP will adopt an approach based on:
 - Client-server architecture with a clear separation between frontend and backend.
+
 - Component-based architecture for the frontend using React.
+
 - RESTful API pattern for communication between the frontend and backend.
+
 ### 2.1.5 Technologies and Tools:
 The selected technologies for development include:
+
 - **Frontend:** React
+
 - **Backend:** FastAPI
+
 - **Database:** Connection to an external backend via API
+
 - **Infrastructure:** AWS
+
 Constraints and Assumptions:
 - The MVP will be developed in 3 months.
+
 - The system must handle up to 50-200 concurrent users, with the possibility of scaling.
+
 - Integration with external services will be limited to:
-- Google OAuth
-- OpenAI API and/or Google Vision
-- Magneto APIs
+> Google OAuth
+> OpenAI API and/or Google Vision
+> Magneto APIs
+
 ### 2.1.6 Acceptance Criteria:
 The MVP will be considered complete when:
 - All functionalities defined in the scope are implemented.
+
 - Unit and integration tests are validated with at least 80% test coverage.
+
 - A standard and stable version is deployed to the beta users.
 
 ## 2.2 System Dimensions & Non-Functional Requirements
@@ -179,8 +202,11 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 ## 3.2. Backlog
 ## 3.3. Mockups, Color Palettes, and Frontend
 ![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
+
 ![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
+
 ![image](https://github.com/user-attachments/assets/2016911f-83dd-4cde-bf74-e4abd0c5e9d8)
+
 ![image](https://github.com/user-attachments/assets/81d7ecb8-f186-4b51-aebc-d7e57e685aa5)
 
 Url: [Miro-Url](https://miro.com/welcomeonboard/dEY4bklwOVMxREoxdWhOcGFKZE93eVVBcU5CWVhMRDJNbW14ZDNYdnQ2ZVZLUHJLNFRFSXltWGZwZklGc3ZWMnVCdDBRL0VMMFhhNWxWY1ZOdWVMSGFYVDlEMlBnSVZmVXhpSDU2eStpSGhJc1JPNUovRmJKREN6ZjJ6Nm95UWhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=110407822269)
