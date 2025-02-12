@@ -243,14 +243,15 @@ The MVP will be considered complete when:
 
 ### Availability and Scalability:
 
-* Expected uptime (SLA): 99.5% - 99.9%
+|‎  | ‎  | 
+|----|--------------|
+| **Expected uptime (SLA)** | 99,5% - 99,9% | 
+| **Scalability Capacity** | Up to 1-3 instances on demand |
 
-* In a lightweight processing environment, a FastAPI instance on a basic server (2 vCPUs, 4GB RAM) can handle 300 - 500 RPS, while a more powerful server (8 vCPUs, 16GB RAM) can exceed 1,000 RPS.
+In a lightweight processing environment, a FastAPI instance on a basic server (2 vCPUs, 4GB RAM) can handle 300 - 500 RPS, while a more powerful server (8 vCPUs, 16GB RAM) can exceed 1,000 RPS.
 However, when integrating Google Vision API, whose latency ranges between 2,000ms and 14,000ms per image, performance is constrained by the response time of the external API.
 In this case, an instance with 4 vCPUs and 8GB RAM could process 5 - 15 RPS, depending on concurrency and optimization.
 Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this workload.
-
-* Scalability capacity: Up to 1-3 instances on demand.
 
 ### Non-Functional Requirements:
 * **Interactive Experience:** The product must be responsive in every aspect of its interface to ensure user satisfaction.
