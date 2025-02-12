@@ -163,7 +163,7 @@ URL: https://www.adobe.com/es/products/scan.html
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
 ### 1.3.1. Planning and Meeting Evidence
 
-### 1.3.2. Meetings Evidence:
+### 1.3.2. Meetings Evidence
 
 |‎ Meeting | URL‎  | 
 |----|--------------|
@@ -260,7 +260,7 @@ The MVP will be considered complete when:
 
 ## 2.2 System Dimensions & Non-Functional Requirements
 ### 2.2.1 System Dimensions
-### Expected Users
+### Expected Users:
 
 |‎  | ‎  | 
 |----|--------------|
@@ -269,7 +269,7 @@ The MVP will be considered complete when:
 | **Peak Concurrent Users** | 50 - 200 | 
 
 
- ### System Load
+ ### System Load:
 
 |‎  | ‎  | 
 |----|--------------|
@@ -287,14 +287,14 @@ The MVP will be considered complete when:
 
 
 
-### Latency and Performance
+### Latency and Performance:
 
 |‎  | ‎  | 
 |----|--------------|
 | **Maximum Processing Time for a Complex Request** |< 10 seconds | 
 | **Database Query Time** | < 200 ms | 
 
-### Availability and Scalability
+### Availability and Scalability:
 
 |‎  | ‎  | 
 |----|--------------|
