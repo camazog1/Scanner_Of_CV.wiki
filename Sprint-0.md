@@ -182,13 +182,13 @@ The project backlog is available on GitHub with all epics, user stories and task
 
 ### 1.3.4. Mockups, Color Palettes, and Frontend
 
-![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
+![Captura de pantalla 2025-02-11 230553](https://github.com/user-attachments/assets/49c1bbff-1b76-4b14-8f15-d2294cc3d799)
 
-![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
+![Captura de pantalla 2025-02-11 230615](https://github.com/user-attachments/assets/295c8f48-b631-476e-88e8-27848bca1149)
 
-![image](https://github.com/user-attachments/assets/2016911f-83dd-4cde-bf74-e4abd0c5e9d8)
+![Captura de pantalla 2025-02-11 230641](https://github.com/user-attachments/assets/23b2b6cc-eb31-4be9-ab68-a49b9fa48fd2)
 
-![image](https://github.com/user-attachments/assets/81d7ecb8-f186-4b51-aebc-d7e57e685aa5)
+![Captura de pantalla 2025-02-11 230704](https://github.com/user-attachments/assets/a9febf08-e74d-4fae-893b-e670a0c08c0c)
 
 **URL:** [Miro-Url](https://miro.com/welcomeonboard/dEY4bklwOVMxREoxdWhOcGFKZE93eVVBcU5CWVhMRDJNbW14ZDNYdnQ2ZVZLUHJLNFRFSXltWGZwZklGc3ZWMnVCdDBRL0VMMFhhNWxWY1ZOdWVMSGFYVDlEMlBnSVZmVXhpSDU2eStpSGhJc1JPNUovRmJKREN6ZjJ6Nm95UWhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=110407822269)
 
