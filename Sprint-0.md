@@ -360,7 +360,10 @@ A user interface component is implemented to ensure an engaging and interactive 
 
 Because the application is built in a modular way, it facilitates scalability and seamless integration with external services.
 
-## 3. References
+## 3. Support Material
+- [Presentation](https://www.canva.com/design/DAGe1RZWCQQ/-uhrG_jDexBU4aWzOWAXfA/edit)
+
+## 4. References
 
 -J. Luong, “How to optimize the speed of Google Vision API - Bankify Tech Blog - Medium,” Medium, Dec. 07, 2021. [Online]. Available: https://medium.com/bankify-tech-blog/how-to-optimize-the-speed-of-google-vision-api-cdc5e452104b
 - F. Damicelli, “Fast(er)API: Optimizing Processing Time – Fabrizio Damicelli.” https://fabridamicelli.github.io/posts/optimize-fastapi.html
