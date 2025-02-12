@@ -65,11 +65,17 @@ Once the user is satisfied with the digitized resume the system will store the r
 ### 1.1.5 Glossary of Terms
 
 * **API (Application Programming Interface):** A set of rules that allows different software applications to communicate with each other.
+
 * **Backend:** The part of a software system that processes data and business logic, usually running on a server.
+
 * **Cloud Services:** Online computing services (such as AWS or GCP) that provide storage, databases, and other functionalities.
+
 * **Database Management System (DBMS):** Software that allows users to store, retrieve, and manage structured data efficiently (e.g., PostgreSQL, MySQL).
+
 * **Digitization:** The process of converting physical documents into digital formats.
+
 * **JSON (JavaScript Object Notation):** A lightweight data-interchange format used to structure extracted information in a readable and manageable way.
+
 * **Optical Character Recognition (OCR):** Technology used to extract text from scanned images or printed document
 
 ## 1.2. Section 2: Needs Assessment 
@@ -83,7 +89,7 @@ For requirement prioritization, we decided to implement the SCRUM Planning Poker
 
 Additionally, the assigned values must be Fibonacci numbers between 1 and 13. We chose to cap the values at 13, considering the project's size and complexity, which are not very high.
 
-#### 1.2.1.2 Method of Requirement Prioritization
+#### 1.2.1.2- Method of Requirement Prioritization
 To implement Planning Poker, we decided not to follow the traditional approach of meeting and collectively agreeing on a single Business Value and Story Point for each user story. Instead, each team member assigned their own values independently.
 This approach offers several advantages:
 
@@ -130,6 +136,7 @@ For now, the result that this requirement prioritization method gave us was:
 
 ### 1.2.2 Background exploration
 * **CamScanner:** allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
+
 ![image](https://github.com/user-attachments/assets/f76270a8-5b73-49c9-b794-64588be098ae)
 
 ![image](https://github.com/user-attachments/assets/f9794c56-6da0-474e-817c-b947e8ead999)
@@ -154,6 +161,29 @@ URL: https://www.adobe.com/es/products/scan.html
 
 
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
+### 1.3.1. Planning and Meeting Evidence
+
+## 1.3.2. Meetings Evidence:
+
+|‎ Meeting | URL‎  | 
+|----|--------------|
+| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
+| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
+
+
+## 1.3.3. Backlog
+
+## 1.3.4. Mockups, Color Palettes, and Frontend
+
+![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
+
+![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
+
+![image](https://github.com/user-attachments/assets/2016911f-83dd-4cde-bf74-e4abd0c5e9d8)
+
+![image](https://github.com/user-attachments/assets/81d7ecb8-f186-4b51-aebc-d7e57e685aa5)
+
+**URL:** [Miro-Url](https://miro.com/welcomeonboard/dEY4bklwOVMxREoxdWhOcGFKZE93eVVBcU5CWVhMRDJNbW14ZDNYdnQ2ZVZLUHJLNFRFSXltWGZwZklGc3ZWMnVCdDBRL0VMMFhhNWxWY1ZOdWVMSGFYVDlEMlBnSVZmVXhpSDU2eStpSGhJc1JPNUovRmJKREN6ZjJ6Nm95UWhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=110407822269)
 
 
 # 2. Architecture Design 
@@ -296,7 +326,7 @@ Users responsible for uploading HV to Magneto services authenticate via Google O
 
 #### **2. Media Upload:** 
 Authenticated users can choose to upload HV either by taking real-time photos or by uploading existing photos/PDFs from their device for further processing.
-#### **3.Analysis Visualization:** Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
+#### **3. Analysis Visualization:** Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
 ### ⚙️ Backend
 #### **4. Media to JSON:** 
 This component includes all functionalities related to extracting information from an image and converting it into a JSON file, as well as categorizing that information. To achieve this, we will use Google Vision and GPT API to refine the data extraction process from images and improve accuracy for JSON files.
@@ -307,33 +337,4 @@ Handles the administration of different user actions, including create, read, up
 ### 📚 Database
 The information is processed in real-time, so a database is not required. Data persistence is achieved through an API provided by Magneto.
 
-
-
-
-
-
-
-# 3. Planning and Meeting Evidence
-
-## 3.1. Meetings Evidence:
-
-|‎ Meeting | URL‎  | 
-|----|--------------|
-| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
-| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
-
-
-## 3.2. Backlog
-
-## 3.3. Mockups, Color Palettes, and Frontend
-
-![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
-
-![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
-
-![image](https://github.com/user-attachments/assets/2016911f-83dd-4cde-bf74-e4abd0c5e9d8)
-
-![image](https://github.com/user-attachments/assets/81d7ecb8-f186-4b51-aebc-d7e57e685aa5)
-
-Url: [Miro-Url](https://miro.com/welcomeonboard/dEY4bklwOVMxREoxdWhOcGFKZE93eVVBcU5CWVhMRDJNbW14ZDNYdnQ2ZVZLUHJLNFRFSXltWGZwZklGc3ZWMnVCdDBRL0VMMFhhNWxWY1ZOdWVMSGFYVDlEMlBnSVZmVXhpSDU2eStpSGhJc1JPNUovRmJKREN6ZjJ6Nm95UWhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=110407822269)
 
