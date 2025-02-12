@@ -344,6 +344,13 @@ Handles the administration of different user actions, including create, read, up
 ### 📚 Database
 The information is processed in real-time, so a database is not required. Data persistence is achieved through an API provided by Magneto.
 
+## 2.4. System Component Diagram
+Since the project aims to address a very specific need, its implementation is also quite simplified. Therefore, a client/server application model is chosen, where a logical separation is made between the interactive layer and the business logic. By assigning each component a specific function, integration is streamlined, and data flow is optimized.
+
+A user interface component is implemented to ensure an engaging and interactive user experience, considering both navigability and response times. Meanwhile, the core of the project which is transforming data from one state to another, is handled by a dedicated component that performs this role.
+
+Because the application is built in a modular way, it facilitates scalability and seamless integration with external services.
+
 ## 3. References
 
 -J. Luong, “How to optimize the speed of Google Vision API - Bankify Tech Blog - Medium,” Medium, Dec. 07, 2021. [Online]. Available: https://medium.com/bankify-tech-blog/how-to-optimize-the-speed-of-google-vision-api-cdc5e452104b
