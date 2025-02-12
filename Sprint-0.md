@@ -340,4 +340,10 @@ Handles the administration of different user actions, including create, read, up
 ### 📚 Database
 The information is processed in real-time, so a database is not required. Data persistence is achieved through an API provided by Magneto.
 
+## 3. References
 
+-J. Luong, “How to optimize the speed of Google Vision API - Bankify Tech Blog - Medium,” Medium, Dec. 07, 2021. [Online]. Available: https://medium.com/bankify-tech-blog/how-to-optimize-the-speed-of-google-vision-api-cdc5e452104b
+- F. Damicelli, “Fast(er)API: Optimizing Processing Time – Fabrizio Damicelli.” https://fabridamicelli.github.io/posts/optimize-fastapi.html
+- R. S, “FastAPI — an intro - Rahul S - Medium,” Medium, Nov. 30, 2024. [Online]. Available: https://ogre51.medium.com/fastapi-an-intro-e057dc6be20f
+- Transkriptor, “¿Cuánto tiempo se tarda en transcribir un audio de 1 hora de duración? - Transkriptor,” Transkriptor, Jan. 17, 2024. https://transkriptor.com/es/cuanto-tiempo-transcribir-audio-de-1-hora/
+- “▷ Diagrama de componentes. Teoría y ejemplos,” DiagramasUML.com, Nov. 15, 2024. https://diagramasuml.com/componentes/
