@@ -160,7 +160,10 @@ URL: https://www.adobe.com/es/products/scan.html
  URL: https://readcoop.eu/transkribus/
 
 
-## 1.3. Section 3: User Story Mapping & Product Backlog 
+## 1.3. Section 3: User Story Mapping & Product Backlog
+
+![Magneto (1)](https://github.com/user-attachments/assets/e9af57af-dc6d-4b7e-9c6c-5fa046755037)
+
 ### 1.3.1. Planning and Meeting Evidence
 
 ### 1.3.2. Meetings Evidence
