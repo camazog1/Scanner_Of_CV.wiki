@@ -287,6 +287,8 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 
 ## 2.3 Domain Modeling 
 ![Image](https://github.com/user-attachments/assets/1f5ae8fd-688e-4f29-b278-341654e0da8b)
+
+**URL:** https://drive.google.com/file/d/1HVE99MrOy4FS0eq6XrAJMj_9kLxH4-Jd/view?usp=sharing
 # 3. Planning and Meeting Evidence
 
 ## 3.1. Meetings Evidence:
@@ -296,11 +298,11 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 | **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
 | **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
 
-* **Team Meeting:** [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
 
-* **Product owner meeting:** [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 ## 3.2. Backlog
+
 ## 3.3. Mockups, Color Palettes, and Frontend
+
 ![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
 
 ![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
