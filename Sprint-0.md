@@ -1,5 +1,77 @@
 # 1. Product Defintion 
 ## 1.1. Section 1: Project Overview
+
+### 1.1.1 Description of the problem and its software solution
+
+The main problem we seek to solve is the difficulty that many people face when digitizing their resumes that are in physical format, either handwritten or printed. This is a common challenge, especially for people who are not familiar with the technology or who prefer to work with physical formats. Currently, these people must go to offices or entities where these documents are received but usually, they only scan the resume and save it but at no time is it structured in a database.
+
+#### Software Solution
+To address this problem, we propose to develop an application that will allow users to scan or take pictures of their resumes and automatically convert them into a structured digital format, such as a JSON file. The solution will include the following key features:
+
+1. **Text Recognition:** we will use languages such as Python which have a large number of libraries for data handling or Google Cloud Vision API to extract text from resume images.
+2. **Data Structuring:** The extracted information will be organized in a JSON format, which will allow for more efficient data management and facilitate its integration with other systems.
+3. **API for Integration:** The solution will be an API (possibly developed with Fast API) that will allow integration with other platforms or systems such as those mentioned in the project presentation (Web Application, Mobile Application, Physical Machine, among others).
+4. **Error Correction:** A basic correction system will be implemented to allow users to identify and correct errors in the automatic transcription of data.
+
+**Solution Summary**
+In summary, our software seeks to simplify the resume digitization process, allowing users to convert their physical resumes into digital data quickly and efficiently. This will not only improve the user experience but will also optimize the processing of information in entities that receive these documents, reducing time and costs associated with the handling of physical formats.
+
+### 1.1.2 Project people and roles
+
+**Name** | **Institutional Email** | **Role**
+--- | --- | ---
+Carlos A. Mazo Gil | camazog1@eafit.edu.co | SCRUM Master / Developer
+Juan Diego Acuña | jdacunag@eafit.edu.co | UI/UX / Architect / Developer
+David Lopera Londoño | dloperal2@eafit.edu.co | Tester / Developer
+Camilo Monsalve Montes | cmonsalvem@eafit.edu.co | Designer / Developer
+Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Designer / Architect / Developer
+
+### 1.1.3 Target audience and context
+
+The system is designed to interact with only one type of user: the recruiter.
+
+* **Recruiter:** This is a human resources or personnel selection professional in charge of receiving and processing candidates' resumes. He/she needs efficient tools to manage and organize the applicants' information in a structured and accurate way. The recruiter will use the system to digitize, access, manage and edit resumes, facilitating the hiring process.
+
+**Context: Interaction with systems and hardware**
+
+The system will interact with various software and hardware components to function effectively. 
+
+On the software side, the system will use (Google Cloud Vision API or Python libraries such as OpenCV) to extract text from scanned resumes or photographs. A Database Management System (e.g., PostgreSQL or MySQL) will store the structured data (JSON) extracted from the resumes. The backend will be built in (FastAPI). The Frontend (e.g. Django, React, or Angular) will be used to create a user-friendly interface for job seekers and recruiters (the frontend part as mentioned here will only be done for the delivery of the project, we expect that in the end, it will be just an API that can be consumed in various environments and not only in web applications). In addition, Cloud Services (AWS or GPC) will host the application.
+
+On the hardware side, recruiters will use scanners or mobile devices to scan or photograph their physical resumes. Servers will host the application and database. Finally, user devices, such as computers and smartphones, will allow job seekers and recruiters to access the system.
+
+[![C4-Architecture.jpg](https://i.postimg.cc/4yGszB5p/C4-Architecture.jpg)](https://postimg.cc/Q9f2DgvM)
+
+### 1.1.4 Description of the interaction process
+
+**Access to the system:**
+Job seekers or recruiters will access the system through a web application, mobile application, WhatsApp chatbot, etc. The interface will be designed to be user-friendly.
+
+**Resume upload:**
+Users will have the option to scan their physical resumes using a scanner or take a photo of their resume using their mobile device making sure the image is clear.
+
+**Text extraction and data structuring:**
+Once the resume is uploaded, the system will extract the text from the image or pdf. The extracted text will then be structured in a standardized format, such as JSON, with fields such as name, contact information, education, work experience, skills, among others.
+
+**Review and edit (Automated):**
+Once the text has been extracted and structured, the system will detect and correct possible errors generated during the extraction of the information.
+
+**Review and edit (Manual):**
+The data will be displayed in an editable format for job seekers to review and make any necessary corrections or additions. 
+
+**Save and submit:**
+Once the user is satisfied with the digitized resume the system will store the resume in a secure database that can be accessed in the future.
+
+### 1.1.5 Glossary of Terms
+
+* **API (Application Programming Interface):** A set of rules that allows different software applications to communicate with each other.
+* **Backend:** The part of a software system that processes data and business logic, usually running on a server.
+* **Cloud Services:** Online computing services (such as AWS or GCP) that provide storage, databases, and other functionalities.
+* **Database Management System (DBMS):** Software that allows users to store, retrieve, and manage structured data efficiently (e.g., PostgreSQL, MySQL).
+* **Digitization:** The process of converting physical documents into digital formats.
+* **JSON (JavaScript Object Notation):** A lightweight data-interchange format used to structure extracted information in a readable and manageable way.
+* **Optical Character Recognition (OCR):** Technology used to extract text from scanned images or printed document
+
 ## 1.2. Section 2: Needs Assessment 
 ### 1.2.1 Functional requirements
 #### 1.2.1.1 Method of requirement prioritization
