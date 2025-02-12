@@ -187,6 +187,8 @@ The selected technologies for development include:
 
 - **Infrastructure:** AWS
 
+[![My Skills](https://skillicons.dev/icons?i=react,fastapi,aws)](https://skillicons.dev)
+
 Constraints and Assumptions:
 - The MVP will be developed in 3 months.
 
@@ -196,8 +198,6 @@ Constraints and Assumptions:
 * Google OAuth
 *  OpenAI API and/or Google Vision
 *  Magneto APIs
-
-[![My Skills](https://skillicons.dev/icons?i=react,html,css,wasm)](https://skillicons.dev)
 
 ### 2.1.6 Acceptance Criteria:
 The MVP will be considered complete when:
