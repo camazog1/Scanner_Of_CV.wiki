@@ -76,16 +76,24 @@ Once the user is satisfied with the digitized resume the system will store the r
 ### 1.2.1 Functional Requirements
 #### 1.2.1.1 Method of Requirement Prioritization
 For requirement prioritization, we decided to implement the SCRUM Planning Poker methodology. This approach involves listing user stories and assigning each one a Business Value and Story Points.
+
 * Business Value represents how much a given functionality is expected to contribute to the business model.
+
 * Story Points indicate the estimated difficulty of implementing the functionality and the level of uncertainty associated with it.
+
 Additionally, the assigned values must be Fibonacci numbers between 1 and 13. We chose to cap the values at 13, considering the project's size and complexity, which are not very high.
-#### 1.2.1.2 Method of requirement prioritization
+
+#### 1.2.1.2 Method of Requirement Prioritization
 To implement Planning Poker, we decided not to follow the traditional approach of meeting and collectively agreeing on a single Business Value and Story Point for each user story. Instead, each team member assigned their own values independently.
 This approach offers several advantages:
-1. Unbiased Individual Perception – Each team member can express their own assessment without being influenced by others' opinions.
-2. Increased Engagement – Team members feel that their input is valued, fostering a sense of participation.
-3. Personalized Complexity Perception – The perceived complexity of each user story varies based on individual skill levels, which helps in better requirement distribution.
-#### 1.2.1.3 How we implemented this approach
+
+**1. Unbiased Individual Perception:** Each team member can express their own assessment without being influenced by others' opinions.
+
+**2. Increased Engagement:** Team members feel that their input is valued, fostering a sense of participation.
+
+**3. Personalized Complexity Perception:** The perceived complexity of each user story varies based on individual skill levels, which helps in better requirement distribution.
+
+#### 1.2.1.3 How we Implemented this Approach
 We used an Excel table to collect the values assigned by all team members. Instead of using the traditional Business Value / Story Points ratio, the system automatically calculated: Quotient = Average of all Business Values​/Median of story points.
 
 We chose to use the median for Story Points because these tend to be more skewed, and the median is less affected by extreme values than the average. On the other hand, for Business Values, an average was sufficient since the business impact tends to be more uniformly understood within the team.
@@ -121,17 +129,23 @@ For now, the result that this requirement prioritization method gave us was:
 
 
 ### 1.2.2 Background exploration
-* CamScanner allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
+* **CamScanner:** allows the digitization of physical documents by converting them into PDF or JPEG using the camera. Within the app, you can find the scanning interface, enhancement and editing options, as well as document management and organization. The main difference between this application and ours is that CamScanner focuses on scanning already legible and structured documents and is not designed for the transcription of handwritten text by individuals.
 ![image](https://github.com/user-attachments/assets/f76270a8-5b73-49c9-b794-64588be098ae)
+
 ![image](https://github.com/user-attachments/assets/f9794c56-6da0-474e-817c-b947e8ead999)
+
 URL: https://www.camscanner.com/
 
-* Adobe Scan is an application that allows users to scan documents, forms, receipts, and notes, saving them as PDF files that can be edited and shared. It consists of an image scanning interface, text recognition, PDF conversion, and an editing section. Once again, the main difference is that this application is focused on converting already legible documents into PDF, eliminating the need to scan and transfer them to a computer, but it is not designed for the transcription of handwritten documents.
+* **Adobe Scan:** is an application that allows users to scan documents, forms, receipts, and notes, saving them as PDF files that can be edited and shared. It consists of an image scanning interface, text recognition, PDF conversion, and an editing section. Once again, the main difference is that this application is focused on converting already legible documents into PDF, eliminating the need to scan and transfer them to a computer, but it is not designed for the transcription of handwritten documents.
+
 ![image](https://github.com/user-attachments/assets/000f4efe-1749-4bbd-ae07-55fc72f5a707)
+
 ![image](https://github.com/user-attachments/assets/e78e6e7e-b92b-4268-948b-bf0215cc8b5a)
+
 URL: https://www.adobe.com/es/products/scan.html
 
-* Transkribus is an application focused on the transcription of ancient manuscripts. Unlike the previous two, this application utilizes optical character recognition (OCR) and can accurately read handwritten documents. It consists of an interface for file uploading, transcription and editing, and document organization. The main difference lies in the target audience and the type of data the system is trained for, as ours is centered on a specific population and contemporary texts.
+* **Transkribus:** is an application focused on the transcription of ancient manuscripts. Unlike the previous two, this application utilizes optical character recognition (OCR) and can accurately read handwritten documents. It consists of an interface for file uploading, transcription and editing, and document organization. The main difference lies in the target audience and the type of data the system is trained for, as ours is centered on a specific population and contemporary texts.
+
 ![image](https://github.com/user-attachments/assets/6b47b0bb-2491-4464-adc7-6bc9092be94f) 
 
 ![image](https://github.com/user-attachments/assets/cf21a9e7-f86a-4ade-821e-3195fdf9fca3)
@@ -139,13 +153,14 @@ URL: https://www.adobe.com/es/products/scan.html
  URL: https://readcoop.eu/transkribus/
 
 
-
-
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
+
+
 # 2. Architecture Design 
 ## 2.1 Scope
 This document defines the scope of the architectural design for the development of the Magneto CVScanner MVP. It details the key components, constraints, technologies, and objectives of the minimum viable product in relation to the final solution.
-### 2.1.1 Objectives:
+
+### 2.1.1 Objectives
 - Establish a scalable and efficient architecture that facilitates iterative development and continuous deployment of the MVP, ensuring a solid foundation for future product expansions.
 
 - Integrate technologies and best practices to optimize availability and strengthen service security, minimizing risks in the initial MVP phase.
@@ -165,10 +180,12 @@ This document defines the scope of the architectural design for the development 
 
 - Provide an API for service integration.
 
-### 2.1.3 Functionalities excluded from the MVP:
+### 2.1.3 Functionalities excluded from the MVP
+
 The scope of this project is limited to providing an API with the previously described functions and does not include integration with external projects. The end client is responsible for using it as a service.
 An authentication service will not be built; instead, an external authentication service will be consumed to fulfill this role.
-### 2.1.4 Architectural Style:
+
+### 2.1.4 Architectural Style
 The MVP will adopt an approach based on:
 - Client-server architecture with a clear separation between frontend and backend.
 
@@ -176,7 +193,7 @@ The MVP will adopt an approach based on:
 
 - RESTful API pattern for communication between the frontend and backend.
 
-### 2.1.5 Technologies and Tools:
+### 2.1.5 Technologies and Tools
 The selected technologies for development include:
 
 - **Frontend:** React
@@ -199,7 +216,7 @@ Constraints and Assumptions:
 *  OpenAI API and/or Google Vision
 *  Magneto APIs
 
-### 2.1.6 Acceptance Criteria:
+### 2.1.6 Acceptance Criteria
 The MVP will be considered complete when:
 - All functionalities defined in the scope are implemented.
 
@@ -208,7 +225,7 @@ The MVP will be considered complete when:
 - A standard and stable version is deployed to the beta users.
 
 ## 2.2 System Dimensions & Non-Functional Requirements
-### 2.2.1 System Dimensions:
+### 2.2.1 System Dimensions
 ### Expected Users:
 
 |‎  | ‎  | 
@@ -270,8 +287,8 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 
 ## 2.3 Domain Modeling 
 
-# 3. planning and meeting evidence
-## 3.1. meetings evidence:
+# 3. planning and Meeting Evidence
+## 3.1. Meetings Evidence:
 * Team Meeting: [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1)
 * Product owner meeting: [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 ## 3.2. Backlog
