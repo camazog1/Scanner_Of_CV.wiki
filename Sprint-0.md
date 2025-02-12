@@ -163,7 +163,7 @@ URL: https://www.adobe.com/es/products/scan.html
 ## 1.3. Section 3: User Story Mapping & Product Backlog 
 ### 1.3.1. Planning and Meeting Evidence
 
-## 1.3.2. Meetings Evidence:
+### 1.3.2. Meetings Evidence:
 
 |‎ Meeting | URL‎  | 
 |----|--------------|
@@ -171,9 +171,13 @@ URL: https://www.adobe.com/es/products/scan.html
 | **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
 
 
-## 1.3.3. Backlog
+### 1.3.3. Backlog
 
-## 1.3.4. Mockups, Color Palettes, and Frontend
+The project backlog is available on GitHub with all epics, user stories and tasks organized by priority and development status. It can be accessed at the following link:
+
+🔗 [Project backlog on GitHub](https://github.com/users/camazog1/projects/4/views/1)
+
+### 1.3.4. Mockups, Color Palettes, and Frontend
 
 ![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
 
