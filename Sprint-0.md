@@ -192,10 +192,12 @@ Constraints and Assumptions:
 
 - The system must handle up to 50-200 concurrent users, with the possibility of scaling.
 
-- Integration with external services will be limited to:
-> Google OAuth
-> OpenAI API and/or Google Vision
-> Magneto APIs
+*  Integration with external services will be limited to:
+* Google OAuth
+*  OpenAI API and/or Google Vision
+*  Magneto APIs
+
+[![My Skills](https://skillicons.dev/icons?i=react,html,css,wasm)](https://skillicons.dev)
 
 ### 2.1.6 Acceptance Criteria:
 The MVP will be considered complete when:
