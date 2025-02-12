@@ -345,6 +345,10 @@ Handles the administration of different user actions, including create, read, up
 The information is processed in real-time, so a database is not required. Data persistence is achieved through an API provided by Magneto.
 
 ## 2.4. System Component Diagram
+
+![Image](https://github.com/user-attachments/assets/131b84cd-f76a-4716-833a-942d5940dd19)
+
+**URL:** https://drive.google.com/file/d/11VP6UEtATfbp8BvTqQa9ezUhiLIPI_dL/view?usp=sharing
 Since the project aims to address a very specific need, its implementation is also quite simplified. Therefore, a client/server application model is chosen, where a logical separation is made between the interactive layer and the business logic. By assigning each component a specific function, integration is streamlined, and data flow is optimized.
 
 A user interface component is implemented to ensure an engaging and interactive user experience, considering both navigability and response times. Meanwhile, the core of the project which is transforming data from one state to another, is handled by a dedicated component that performs this role.
