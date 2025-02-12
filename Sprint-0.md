@@ -290,21 +290,21 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 
 **URL:** https://drive.google.com/file/d/1HVE99MrOy4FS0eq6XrAJMj_9kLxH4-Jd/view?usp=sharing
 ## 2.4 Description of Components
-### Frontend
+### 💻 Frontend
 #### **1. Authentication:** 
 Users responsible for uploading HV to Magneto services authenticate via Google OAuth.
 
 #### **2. Media Upload:** 
 Authenticated users can choose to upload HV either by taking real-time photos or by uploading existing photos/PDFs from their device for further processing.
 #### **3.Analysis Visualization:** Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
-### Backend
+### ⚙️ Backend
 #### **4. Media to JSON:** 
 This component includes all functionalities related to extracting information from an image and converting it into a JSON file, as well as categorizing that information. To achieve this, we will use Google Vision and GPT API to refine the data extraction process from images and improve accuracy for JSON files.
 
 #### **5. User Management (CRUD):** 
 Handles the administration of different user actions, including create, read, update, and delete. The structure and integrity of objects are validated using Pydantic before performing any action.
 
-###Database
+### 📚 Database
 The information is processed in real-time, so a database is not required. Data persistence is achieved through an API provided by Magneto.
 
 
