@@ -64,19 +64,19 @@ Once the user is satisfied with the digitized resume the system will store the r
 
 ### 1.1.5 Glossary of Terms
 
-* **API (Application Programming Interface):** A set of rules that allows different software applications to communicate with each other.
+📌 **API (Application Programming Interface):** A set of rules that allows different software applications to communicate with each other.
 
-* **Backend:** The part of a software system that processes data and business logic, usually running on a server.
+📌 **Backend:** The part of a software system that processes data and business logic, usually running on a server.
 
-* **Cloud Services:** Online computing services (such as AWS or GCP) that provide storage, databases, and other functionalities.
+📌 **Cloud Services:** Online computing services (such as AWS or GCP) that provide storage, databases, and other functionalities.
 
-* **Database Management System (DBMS):** Software that allows users to store, retrieve, and manage structured data efficiently (e.g., PostgreSQL, MySQL).
+📌 **Database Management System (DBMS):** Software that allows users to store, retrieve, and manage structured data efficiently (e.g., PostgreSQL, MySQL).
 
-* **Digitization:** The process of converting physical documents into digital formats.
+📌 **Digitization:** The process of converting physical documents into digital formats.
 
-* **JSON (JavaScript Object Notation):** A lightweight data-interchange format used to structure extracted information in a readable and manageable way.
+📌 **JSON (JavaScript Object Notation):** A lightweight data-interchange format used to structure extracted information in a readable and manageable way.
 
-* **Optical Character Recognition (OCR):** Technology used to extract text from scanned images or printed document
+📌 **Optical Character Recognition (OCR):** Technology used to extract text from scanned images or printed document
 
 ## 1.2. Section 2: Needs Assessment 
 ### 1.2.1 Functional Requirements
