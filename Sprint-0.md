@@ -313,15 +313,15 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 ### Non-Functional Requirements
 * **Interactive Experience:** The product must be responsive in every aspect of its interface to ensure user satisfaction.
 
-* **Easy Navigation:** The UI must be simple and intuitive, ensuring users can easily understand and navigate the product’s features.
+📌 **Easy Navigation:** The UI must be simple and intuitive, ensuring users can easily understand and navigate the product’s features.
 
-* **Response Time:** Both the web interface and the mobile application for scanning CVs must be fast, with a response time under 5 seconds per action.
+📌 **Response Time:** Both the web interface and the mobile application for scanning CVs must be fast, with a response time under 5 seconds per action.
 
-* **Data Security:** User-provided data must be secured, establishing trust in the product.
+📌 **Data Security:** User-provided data must be secured, establishing trust in the product.
 
-* **Navigation Integrity:** All buttons and links within the system must be correctly configured to prevent navigation errors.
+📌 **Navigation Integrity:** All buttons and links within the system must be correctly configured to prevent navigation errors.
 
-* **Accessibility:** The service must be accessible from any compatible device with an internet connection.
+📌 **Accessibility:** The service must be accessible from any compatible device with an internet connection.
 
 ## 2.3 Domain Modeling 
 ![Image](https://github.com/user-attachments/assets/1f5ae8fd-688e-4f29-b278-341654e0da8b)
