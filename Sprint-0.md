@@ -160,19 +160,11 @@ URL: https://www.adobe.com/es/products/scan.html
  URL: https://readcoop.eu/transkribus/
 
 
-## 1.3. Section 3: User Story Mapping & Product Backlog
+## 1.3. User Story Mapping & Product Backlog
 
 ### 1.3.1. Story Mapping
 
 ![Magneto (1)](https://github.com/user-attachments/assets/e9af57af-dc6d-4b7e-9c6c-5fa046755037)
-
-### 1.3.2. Meetings Evidence
-
-|‎ Meeting | URL‎  | 
-|----|--------------|
-| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
-| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
-
 
 ### 1.3.3. Backlog
 
@@ -180,7 +172,16 @@ The project backlog is available on GitHub with all epics, user stories and task
 
 🔗 [Project backlog on GitHub](https://github.com/users/camazog1/projects/4/views/1)
 
-### 1.3.4. Mockups, Color Palettes, and Frontend
+### 1.3.3 Sprint 1 planning
+
+### 1.3.4. Meetings Evidence
+
+|‎ Meeting | URL‎  | 
+|----|--------------|
+| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
+| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
+
+### 1.3.5. Mockups, Color Palettes, and Frontend
 
 ![Captura de pantalla 2025-02-11 230553](https://github.com/user-attachments/assets/49c1bbff-1b76-4b14-8f15-d2294cc3d799)
 
