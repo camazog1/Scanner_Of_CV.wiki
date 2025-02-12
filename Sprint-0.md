@@ -197,7 +197,7 @@ This document defines the scope of the architectural design for the development 
 
 - Incorporate artificial intelligence tools to streamline data processing and analysis.
 
-### 2.1.2 Functionalities included in the MVP:
+### 2.1.2 Functionalities included in the MVP
 - Convert handwritten resumes into a digital format based on a predefined template.
 
 - Store data to allow clients easy access to it.
@@ -256,7 +256,7 @@ The MVP will be considered complete when:
 
 ## 2.2 System Dimensions & Non-Functional Requirements
 ### 2.2.1 System Dimensions
-### Expected Users:
+### Expected Users
 
 |‎  | ‎  | 
 |----|--------------|
@@ -265,7 +265,7 @@ The MVP will be considered complete when:
 | **Peak Concurrent Users** | 50 - 200 | 
 
 
- ### System Load:
+ ### System Load
 
 |‎  | ‎  | 
 |----|--------------|
@@ -283,14 +283,14 @@ The MVP will be considered complete when:
 
 
 
-### Latency and Performance:
+### Latency and Performance
 
 |‎  | ‎  | 
 |----|--------------|
 | **Maximum Processing Time for a Complex Request** |< 10 seconds | 
 | **Database Query Time** | < 200 ms | 
 
-### Availability and Scalability:
+### Availability and Scalability
 
 |‎  | ‎  | 
 |----|--------------|
@@ -302,7 +302,7 @@ However, when integrating Google Vision API, whose latency ranges between 2,000m
 In this case, an instance with 4 vCPUs and 8GB RAM could process 5 - 15 RPS, depending on concurrency and optimization.
 Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this workload.
 
-### Non-Functional Requirements:
+### Non-Functional Requirements
 * **Interactive Experience:** The product must be responsive in every aspect of its interface to ensure user satisfaction.
 
 * **Easy Navigation:** The UI must be simple and intuitive, ensuring users can easily understand and navigate the product’s features.
@@ -321,20 +321,20 @@ Two virtual machines (2 vCPUs, 4GB RAM) running in parallel could handle this wo
 **URL:** https://drive.google.com/file/d/1HVE99MrOy4FS0eq6XrAJMj_9kLxH4-Jd/view?usp=sharing
 ## 2.4 Description of Components
 ### 💻 Frontend
-#### **1. Authentication:** 
+#### **1. Authentication** 
 Users responsible for uploading HV to Magneto services authenticate via Google OAuth.
 
-#### **2. Media Upload:** 
+#### **2. Media Upload** 
 Authenticated users can choose to upload HV either by taking real-time photos or by uploading existing photos/PDFs from their device for further processing.
 
-#### **3. Analysis Visualization:** 
+#### **3. Analysis Visualization** 
 Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
 
 ### ⚙️ Backend
-#### **4. Media to JSON:** 
+#### **4. Media to JSON** 
 This component includes all functionalities related to extracting information from an image and converting it into a JSON file, as well as categorizing that information. To achieve this, we will use Google Vision and GPT API to refine the data extraction process from images and improve accuracy for JSON files.
 
-#### **5. User Management (CRUD):** 
+#### **5. User Management (CRUD)** 
 Handles the administration of different user actions, including create, read, update, and delete. The structure and integrity of objects are validated using Pydantic before performing any action.
 
 ### 📚 Database
