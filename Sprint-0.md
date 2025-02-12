@@ -155,3 +155,8 @@ Navigation Integrity: All buttons and links within the system must be correctly 
 Accessibility: The service must be accessible from any compatible device with an internet connection.
 
 ## 2.3 Domain Modeling 
+
+# 3 planning and meeting evidence
+## 3.1 meetings evidence:
+* Team Meeting: 
+* Product owner meeting: [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
