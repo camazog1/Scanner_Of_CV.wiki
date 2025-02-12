@@ -156,7 +156,15 @@ Accessibility: The service must be accessible from any compatible device with an
 
 ## 2.3 Domain Modeling 
 
-# 3 planning and meeting evidence
-## 3.1 meetings evidence:
+# 3. planning and meeting evidence
+## 3.1. meetings evidence:
 * Team Meeting: 
 * Product owner meeting: [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+## 3.2. Mockups, Color Palettes, and Final Frontend
+![image](https://github.com/user-attachments/assets/f2b9c098-3511-4353-bacf-dad6bc0772a0)
+![image](https://github.com/user-attachments/assets/5abc9e01-948f-4e47-bdc4-e4f565d153b6)
+![image](https://github.com/user-attachments/assets/2016911f-83dd-4cde-bf74-e4abd0c5e9d8)
+![image](https://github.com/user-attachments/assets/81d7ecb8-f186-4b51-aebc-d7e57e685aa5)
+
+Url: [Miro-Url](https://miro.com/welcomeonboard/dEY4bklwOVMxREoxdWhOcGFKZE93eVVBcU5CWVhMRDJNbW14ZDNYdnQ2ZVZLUHJLNFRFSXltWGZwZklGc3ZWMnVCdDBRL0VMMFhhNWxWY1ZOdWVMSGFYVDlEMlBnSVZmVXhpSDU2eStpSGhJc1JPNUovRmJKREN6ZjJ6Nm95UWhzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=110407822269)
+
