@@ -326,7 +326,10 @@ Users responsible for uploading HV to Magneto services authenticate via Google O
 
 #### **2. Media Upload:** 
 Authenticated users can choose to upload HV either by taking real-time photos or by uploading existing photos/PDFs from their device for further processing.
-#### **3. Analysis Visualization:** Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
+
+#### **3. Analysis Visualization:** 
+Once the uploaded files are processed, the results will be displayed so they can be modified/verified before being created in Magneto’s systems.
+
 ### ⚙️ Backend
 #### **4. Media to JSON:** 
 This component includes all functionalities related to extracting information from an image and converting it into a JSON file, as well as categorizing that information. To achieve this, we will use Google Vision and GPT API to refine the data extraction process from images and improve accuracy for JSON files.
