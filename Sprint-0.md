@@ -208,7 +208,7 @@ This document defines the scope of the architectural design for the development 
 ### 2.1.2 Functionalities included in the MVP
 - Convert handwritten resumes into a digital format based on a predefined template.
 
-- Store data to allow clients easy access to it.
+- Store data in the provided Magneto database(Via API calls) to allow clients easy access to it.
 
 - Enable clients to manage the information stored in the database, allowing them to process, edit, or delete records.
 
