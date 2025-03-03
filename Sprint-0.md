@@ -206,7 +206,7 @@ This document defines the scope of the architectural design for the development 
 - Incorporate artificial intelligence tools to streamline data processing and analysis.
 
 ### 2.1.2 Functionalities included in the MVP
-- Convert handwritten resumes into a digital format based on a predefined template.
+- Convert handwritten resumes into a digital format based on a predefined template. Template refers to the minimum fields required by law to be able to apply to a job.
 
 - Store data in the provided Magneto database(Via API calls) to allow clients easy access to it.
 
