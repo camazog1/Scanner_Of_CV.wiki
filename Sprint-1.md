@@ -6,11 +6,33 @@
 # 2. Business Plan
 
 ## 2.1. Executive Summary
+### 2.1.1. Business Description
+### 2.1.2. Founders/Management Team
+### 2.1.3. Product/Services
+### 2.1.4. Target Market
+### 2.1.5. Competence
+### 2.1.6. Short and Long Term Goals
+
 ## 2.2. Business Description
+### 2.2.1. History and Background
+### 2.2.2. Mission and Vision
+### 2.2.3. Values
+
 ## 2.3. Market Analysis
+### 2.3.1. Market Investigation
+### 2.3.2. Market Segmentation
+### 2.3.3. Target Clients
+### 2.3.4. Competitive Analysis
+
 ## 2.4. Product or Service
-## 2.5. Market & Sales Strategy
-## 2.6. Finance
+### 2.4.1. Product/Service Description
+### 2.4.2. Value Proposition
+### 2.4.3. Product Life Cycle
+
+## 2.5. Implementation
+
+## 2.6. Risks and Contigencies
+
 ## 2.7. Appendices & Supporting Documents
 
 # 3. Functional Test Case Design
