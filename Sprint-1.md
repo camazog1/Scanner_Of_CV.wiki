@@ -148,6 +148,22 @@ We project ourselves as the standard solution for resume digitization in the rec
 
 ## 2.3. Market Analysis
 ### 2.3.1. Market Investigation
+In Colombia, digital transformation has become relevant in various sectors, including human resources management. The digitization of documents, such as resumes, is essential to streamline recruitment and selection processes. Although there are digitization initiatives in educational institutions and companies, the supply of solutions specialized in the transcription of handwritten resumes into structured formats is limited.
+
+According to the 2023 Digital Progress and Trends Report by Colombia Inteligente, the country has experienced significant growth in the adoption of digital technologies. This growth has resulted in increased electricity consumption and greenhouse gas emissions, indicating an expansion in the use of digital technologies across various sectors.
+
+The Digital Economy Diagnostic for Latin America and the Caribbean by the World Bank highlights that Colombia has emerged as a leader in the region’s digital landscape, hosting 12.8% of Latin America and the Caribbean's digital companies. This progress reflects an ongoing digital transformation, with 63% of the population using the Internet in 2022, compared to 38% in 2014.
+
+Globally, solutions like Google Lens and Microsoft OneNote have integrated OCR (Optical Character Recognition) and AI-driven NLP for text recognition, demonstrating the potential of these technologies for HR processes. However, these tools are not specifically designed for structured resume transcription, highlighting an opportunity for HireLens to provide an optimized solution tailored to recruiters' needs.
+
+In the Colombian market, there are companies that offer transcription and document management services. For example, Transcripciones Transcript specializes in manually transcribing audio into text in Spanish, ensuring accuracy and confidentiality.
+
+Another notable company is Copywrite Colombia, which provides high-quality official translation services at competitive prices, addressing the need for precise translations in various sectors.
+
+Additionally, Organización Excelencia S.A.S offers text translation services, simultaneous and consecutive interpretation, as well as language programs with real-time instructors.
+
+However, it is crucial to address challenges related to the accuracy of these technologies in recognizing different handwriting styles and ensuring the confidentiality of transcribed information.
+
 ### 2.3.2. Market Segmentation
 ### 2.3.3. Target Clients
 ### 2.3.4. Competitive Analysis
@@ -322,3 +338,8 @@ We project ourselves as the standard solution for resume digitization in the rec
 ## 6.1. US Added
 
 # 7. References
+* https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia
+
+* www.transcripcionestranscript.com/servicios
+
+* https://acimedellin.org/servicios-de-reclutamiento-de-talento/
