@@ -45,6 +45,33 @@ Then, from educational background, most potential users of HireLens fall into th
 
 
 ### 2.1.5. Competence
+When analyzing the market, several solutions offering handwritten text digitization services were identified, some of which could be considered competition for Hirelens. Some of them are highlighted below:
+
+**Pen to Print:**
+
+ This application converts handwritten notes into editable digital text, allowing users to scan documents and transform them into digital files that can be stored and shared.
+
+|** 🦾 HireLens' Strengths Vs. Pen to Print ** | **🚩 HireLens' Weakness Vs. Pen to Print** |
+| --- | --- |
+
+**MyScript Nebo:** 
+Allows users to take handwritten notes on tablets and automatically convert them into digital text, making them easy to edit and store. 
+
+**Affinda:** 
+Offers a resume parser that extracts data from documents in 56 languages, ensuring highly accurate parsing results. 
+
+**Parseur:** 
+This data extraction software with artificial intelligence converts documents into structured data that can be easily reused in other applications. 
+
+**Camscanner:**
+When analyzing the market, several solutions offering handwritten text digitization services were identified, some of which could be considered competition for Hirelens. Some of them are highlighted below:
+
+Pen to Print: this application converts handwritten notes into editable digital text, allowing users to scan documents and transform them into digital files that can be stored and shared.
+MyScript Nebo: Allows users to take handwritten notes on tablets and automatically convert them into digital text, making them easy to edit and store. 
+Affinda: Offers a resume parser that extracts data from documents in 56 languages, ensuring highly accurate parsing results. 
+Parseur: This data extraction software with artificial intelligence converts documents into structured data that can be easily reused in other applications. 
+Camscanner:
+
 ### 2.1.6. Short and Long Term Goals
 
 ## 2.2. Business Description
