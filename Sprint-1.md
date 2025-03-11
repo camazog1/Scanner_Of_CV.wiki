@@ -55,25 +55,27 @@ Analyzing the market, several solutions offering handwritten text digitization s
 | --- | --- |
 
 **MyScript Nebo:** 
+
 Allows users to take handwritten notes on tablets and automatically convert them into digital text, making them easy to edit and store. 
 
 | **🦾 HireLens' Strengths Vs. MyScript Nebo** | **🚩 HireLens' Weakness Vs. MyScript Nebo** |
 | --- | --- |
 
 **Affinda:** 
+
 Offers a resume parser that extracts data from documents in 56 languages, ensuring highly accurate parsing results. 
 
 | **🦾 HireLens' Strengths Vs. Affinda** | **🚩 HireLens' Weakness Vs. Affinda** |
 | --- | --- |
 
 **Parseur:** 
+
 This data extraction software with artificial intelligence converts documents into structured data that can be easily reused in other applications. 
 
 | **🦾 HireLens' Strengths Vs. Parseur** | **🚩 HireLens' Weakness Vs. Parseur** |
 | --- | --- |
 
 **CamScanner:**
-When analyzing the market, several solutions offering handwritten text digitization services were identified, some of which could be considered competition for Hirelens. Some of them are highlighted below:
 
 | **🦾 HireLens' Strengths Vs. CamScanner** | **🚩 HireLens' Weakness Vs. CamScanner** |
 | --- | --- |
