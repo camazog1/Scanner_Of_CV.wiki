@@ -34,9 +34,13 @@ Our product/service would not be limited to local companies; it can be extended 
 From a demographic standpoint, both at Magneto’s level and in a broader sense, the target audience consists of HR professionals and talent recruiters, typically ranging from 25 to 50 years old. While some are familiar with technology, many others require an easy-to-use, intuitive application that enhances efficiency and agility.
 
 Then, from educational background, most potential users of HireLens fall into the following profiles:
+
 🧠 Professionals in Organizational Psychology
+
 🧑‍💼 Business Administrators
+
 👩‍💻 Recruiters who are part of a company but primarily rely on soft skills
+
 🧩 Entrepreneurs and small business owners looking for employees but without a clearly defined HR role
 
 ### 2.1.5. Competence
