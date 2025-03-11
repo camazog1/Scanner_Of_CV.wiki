@@ -165,7 +165,44 @@ Additionally, Organización Excelencia S.A.S offers text translation services, s
 However, it is crucial to address challenges related to the accuracy of these technologies in recognizing different handwriting styles and ensuring the confidentiality of transcribed information.
 
 ### 2.3.2. Market Segmentation
+HireLens' target market can be segmented into the following key groups, each with specific needs and challenges:
+
+#### 2.3.2.1. Recruitment and Selection Companies
+💭 **Needs:** These organizations handle large volumes of resumes and require efficient solutions for digitizing and processing handwritten documents. Automating this process with AI-powered OCR and NLP technologies can reduce manual effort and improve candidate evaluation.
+
+📈 **Market Data:** In Colombia, the recruitment industry is growing rapidly. According to the Latin American Recruitment Trends Report, 74% of companies prioritize digital transformation in HR processes.
+
+#### 2.3.2.2. Government Entities
+💭 **Needs:** Government agencies responsible for hiring public employees must maintain organized, digital records of job applicants. They also require high levels of security and compliance with document management regulations.
+
+📈 **Market Data:** The Colombian Civil Service Commission processes thousands of applications annually for public job openings. A solution like HireLens can optimize document handling and reduce errors in transcription.
+
+#### 2.3.2.3. Educational Institutions and Career Services
+💭 **Needs:** Universities and technical institutions receive a large number of student applications, often including handwritten resumes for scholarships, internships, or exchange programs. A digitization tool can improve administrative efficiency.
+
+📈 **Market Data:** With over 300 higher education institutions in Colombia and thousands of applicants each year, digital solutions can significantly streamline admissions processes.
+
+#### 2.3.2.4. Document Management and Archiving Companies
+💭 **Needs:** Organizations specializing in document digitization and archiving need reliable tools to transcribe handwritten records into structured formats. HireLens can provide an adaptable API that integrates into their existing systems.
+
+📈 **Market Data:** The document management industry in Colombia is expected to grow significantly, driven by digital transformation and legal compliance requirements for digital archiving.
+
+#### 2.3.2.5. Legal and Financial Sectors
+💭 **Needs:** Law firms and financial institutions process numerous handwritten documents, including contracts, agreements, and forms. Automating transcription can improve accuracy and reduce processing time.
+
+📈 **Market Data:** According to the Superintendencia Financiera de Colombia, the banking sector has been increasingly adopting AI-driven solutions for document processing, highlighting a key opportunity for HireLens.
+
 ### 2.3.3. Target Clients
+Initially, the focus is on recruitment companies such as Magneto, which are looking for solutions to digitize handwritten resumes and improve efficiency in their selection processes. In the specific case of Magneto, the API is aimed at facilitating the work of its on-site staff, who deal with candidates who bring their resumes in physical format. By implementing this technology, the transcription of documents is streamlined, allowing on-site staff to concentrate their efforts on magneto's main idea, which is to get them to apply for jobs.
+
+In the specific case of Magneto, the API is designed to facilitate the work of on-site staff who interact directly with job seekers. These staff members often face time constraints when manually transcribing resumes, which can lead to bottlenecks in processing applications. By implementing this technology, document transcription is automated, significantly reducing processing times and minimizing human errors.
+
+Moreover, recruiters in these companies as Magneto does, prioritize solutions that integrate seamlessly with existing applicant tracking systems and provide structured data for better candidate evaluation. They value tools that enhance efficiency, improve the accuracy of candidate information, and allow them to focus on higher-value tasks, such as conducting interviews and assessing soft skills.
+
+Beyond recruitment firms, government agencies and educational institutions also represent key customer segments. Government employment agencies, for instance, require reliable digital records of applicants for public sector jobs, ensuring transparency and compliance with hiring regulations.
+
+In conclusion, target clients such as Magneto and similar recruitment companies require technology that enables efficiency and optimization in extracting information from resumes. However, HireLens can extend to many more horizons and other types of companies with similar needs.
+
 ### 2.3.4. Competitive Analysis
 
 ## 2.4. Product or Service
@@ -343,3 +380,9 @@ However, it is crucial to address challenges related to the accuracy of these te
 * www.transcripcionestranscript.com/servicios
 
 * https://acimedellin.org/servicios-de-reclutamiento-de-talento/
+
+* https://colombiainteligente.org/tendencias/digital-progress-and-trends-report-2023/
+
+* https://www.cepal.org/en/publications/80596-economic-survey-latin-america-and-caribbean-2024-low-growth-trap-climate-change
+
+* https://www.talivity.com/employer-brand/the-latest-latin-american-recruitment-trends/
