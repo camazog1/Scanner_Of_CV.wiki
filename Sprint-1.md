@@ -63,6 +63,11 @@ Analyzing the market, several solutions offering handwritten text digitization s
 
 | **🦾 HireLens' Strengths Vs. Pen to Print** | **🚩 HireLens' Weakness Vs. Pen to Print** |
 | --- | --- |
+| Uses advanced OCR (Optical Character Recognition) technology for digitizing handwritten notes. | Focused on general-purpose digitization, without integration into recruitment platforms. |
+| Easy to use and accessible for individual users. | Not optimized for structured formats like JSON. |
+| Available on multiple platforms, including mobile devices. | Limited accuracy in recognizing different handwriting styles. |
+
+
 
 **MyScript Nebo:** 
 
@@ -204,6 +209,89 @@ Beyond recruitment firms, government agencies and educational institutions also 
 In conclusion, target clients such as Magneto and similar recruitment companies require technology that enables efficiency and optimization in extracting information from resumes. However, HireLens can extend to many more horizons and other types of companies with similar needs.
 
 ### 2.3.4. Competitive Analysis
+The handwritten document digitization and analysis market has several technological solutions that seek to optimize the conversion of handwritten text into editable digital formats. Although Hirelens focuses on the transcription of handwritten resumes into a structured JSON format for integration into databases and recruitment platforms, there are competitors with similar functionalities in other contexts.
+
+#### 2.3.4.1. Direct & Indirect Competitors
+
+**Pen to Print ([pen-to-print.com](http://pen-to-print.com/)):**
+
+This application allows users to convert handwritten notes into editable digital text. Its focus is on digitizing handwritten documents, facilitating their storage and sharing.
+
+🦾 **Strengths:**
+
+* Uses advanced OCR (Optical Character Recognition) technology for digitizing handwritten notes.
+
+* Easy to use and accessible for individual users.
+
+* Available on multiple platforms, including mobile devices.
+
+🚩 **Weaknesses:**
+
+- Focused on general-purpose digitization, without integration into recruitment platforms.
+
+- Not optimized for structured formats like JSON.
+
+- Limited accuracy in recognizing different handwriting styles.
+
+**MyScript Nebo ([nebo.app](https://www.nebo.app/es)):**
+
+An application designed for taking handwritten notes on digital tablets, with automatic conversion capability to digital text
+
+🦾 **Strengths:**
+
+- Advanced handwriting recognition with an intuitive interface.
+
+- Ideal for note-taking and converting handwritten content into digital text.
+
+- Compatible with tablets and digital pens, improving conversion accuracy.
+
+🚩 **Weaknesses:**
+
+- Designed for education and personal productivity, not the HR sector.
+
+- Lacks an API for integration with recruitment systems or other systems.
+
+- Does not structure data into reusable formats such as JSON.
+
+**Affinda ([affinda.com](http://affinda.com/)):**
+
+This software provides an artificial intelligence-based resume parser, with the ability to extract data from documents in 56 languages
+
+🦾 **Strengths:**
+
+- Features an AI-powered resume parser.
+
+- Supports data extraction from resumes in 56 languages, expanding its market reach.
+
+- Automatically structures data from digital resumes.
+
+🚩 **Weaknesses:**
+
+- Not designed for handwritten document transcription.
+
+- Requires the input document to already be digital.
+
+- While it structures data, it does not provide a specialized solution for recruiters dealing with handwritten resumes.
+
+**Parseur ([parseur.com](http://parseur.com/)):**
+
+A data extraction software with artificial intelligence that converts documents into structured data reusable in other applications.
+
+🦾 **Strengths:**
+
+- Uses AI-based data extraction to structure information.
+
+- Integrates with various tools and platforms through automation.
+
+- Processes multiple document types, such as invoices, emails, and forms.
+
+🚩 **Weaknesses:**
+
+- Not focused on digitizing handwritten documents.
+
+- Primarily used for business workflow automation, such as email and invoice processing.
+
+- Not designed to extract handwritten resume data specifically.
 
 ## 2.4. Product or Service
 ### 2.4.1. Product/Service Description
@@ -310,31 +398,31 @@ In conclusion, target clients such as Magneto and similar recruitment companies 
 ## 2.6. Risks and Contigencies
 ### 2.6.1. Risk Analysis & Contingency Strategies
 
-**OCR vendor dependency**
+**OCR vendor dependency:**
 
 | **Risk** | **Strategy** |
 | --- | --- |
 | OCR API failures, cost or service quality changes | Evaluate multiple vendors and have alternative options ready to migrate if necessary |
 
-**Transcription accuracy**
+**Transcription accuracy:**
 
 | **Risk** | **Strategy** |
 | --- | --- |
 | Errors in conversion of hard-to-read manuscripts | Implement validations and correction rules within our API to improve data structuring |
 
-**Low initial demand**
+**Low initial demand:**
 
 | **Risk** | **Strategy** |
 | --- | --- |
 | Few companies interested in adopting the API in the first months | Keep operational costs low, offer free trials and customization to attract customers |
 
-**Scalability and infrastructure costs**
+**Scalability and infrastructure costs:**
 
 | **Risk** | **Strategy** |
 | --- | --- |
 | Sudden increase in users exceeding service capacity | Start with scalable cloud infrastructure and adjust according to demand |
 
-**Competition from established solutions**
+**Competition from established solutions:**
 
 | **Risk** | **Strategy** |
 | --- | --- |
