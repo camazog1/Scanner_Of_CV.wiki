@@ -18,9 +18,10 @@ Camilo Monsalve Montes | cmonsalvem@eafit.edu.co | Designer / Developer
 Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Designer / Architect / Developer
 
 The project is supported by advisors who guide its development:
-**Name** | **Role** |
-Miguel Marín (Magneto) | Product Owner
-Luis Miguel Mejía Suárez | Integrator Project 2 course teacher.
+|**Name** | **Role** |
+| --- | --- |
+|Miguel Marín (Magneto) | Product Owner|
+|Luis Miguel Mejía Suárez | Integrator Project 2 course teacher.|
 
 ### 2.1.3. Product/Services
 ### 2.1.4. Target Market
