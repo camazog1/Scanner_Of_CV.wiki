@@ -26,6 +26,7 @@ The project is supported by advisors who guide its development:
 ### 2.1.3. Product/Services
 
 At Hirelens we offer an API specialized in the transcription of handwritten resumes to a standardized JSON format, allowing their easy storage and use in employment platforms. 
+
 Therefore, HireLens delivers a product based on a scanner that achieves what other scanners on the market have not: extracting text that is not entirely legible. It is designed specifically for the working class, enabling the collection of CV information from individuals with great potential who may lack the tools to effectively showcase their skills.
 
 In addition, we offer the following services:
