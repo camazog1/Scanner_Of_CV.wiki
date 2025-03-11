@@ -80,7 +80,22 @@ This data extraction software with artificial intelligence converts documents in
 | **🦾 HireLens' Strengths Vs. CamScanner** | **🚩 HireLens' Weakness Vs. CamScanner** |
 | --- | --- |
 
+Although these tools offer optical character recognition (OCR) and handwritten text scanning functionalities, Hirelens' value proposition differentiates itself by focusing specifically on the transcription of handwritten resumes into a standardized JSON format, optimizing their integration into employment platforms. This specialization in the processing of handwritten resumes and the offer of a customizable API according to the client's needs represent competitive advantages in the market.
+
 ### 2.1.6. Short and Long Term Goals
+
+#### 2.1.6.1. Short Term Goals 
+* Launch the Hirelens API and ensure its stable operation.
+* Develop a web application that integrates the API and serves as a demonstration of the service.
+* Establish a first collaboration with Magneto and evaluate its use in real scenarios.
+* Optimize text recognition and conversion to JSON to improve accuracy.
+
+#### 2.1.6.2. Long Term Goals
+* Expand the customer portfolio and offer the API to more recruiting companies.
+* Explore AI-based improvements to make OCR more accurate and adaptive.
+* Allow customization of the JSON schema according to each client's needs.
+* Evaluate national and international expansion.
+
 
 ## 2.2. Business Description
 ### 2.2.1. History and Background
