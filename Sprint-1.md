@@ -159,14 +159,133 @@ We project ourselves as the standard solution for resume digitization in the rec
 
 ## 2.5. Implementation
 ### 2.5.1. Schedule
+
+#### 2.5.1.1. 📌 Phase 1: API Optimization and Testing (Weeks 1-8)
+
+| **Week** | **Goal** |
+| --- | --- |
+|Week 1-2 | Improve text recognition accuracy for different handwriting styles |
+| Week 1-2 | Train and refine the model using diverse handwritten CV samples. |
+
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 3-4 | Develop the API for text extraction and conversion into structured JSON format |
+| Week 3-4 | Deploy the API in a test environment for early validation |
+| Week 3-4 | Run internal tests on different handwriting samples |
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 5-6 | Run internal tests on different handwriting samples |
+| Week 5-6 | Develop error-handling and security measures |
+
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 7-8 | Test API accuracy with real-world handwritten CVs |
+| Week 7-8 | Create detailed API documentation for developers and users |
+| Week 7-8 | Create the web app demo |
+
+
+
+#### 2.5.1.2. 📌 Phase 2: Web Application Development & Integration (Weeks 9-14)
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 9-10 | Web Interface Design & Backend Connection |
+| Week 9-10 | Integrate API for real-time processing and conversion |
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 11-12 | Conduct usability testing with Magneto recruiters |
+| Week 11-12 | Optimize processing speed for bulk CV uploads |
+| Week 11-12 | Identify and fix UX/UI issues based on feedback |
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 13-14 | Implement access control and authentication |
+| Week 13-14 | Validate API reliability for high-volume processing |
+
+
+#### 2.5.1.3. 📌 Phase 3: Beta Launch & Market Readiness (Weeks 15-17)
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 15-16 | Integrate all system components (OCR, NLP, API, web interface) |
+| Week 15-16 | Perform large-scale testing with different recruitment agencies (Magneto) |
+
+| **Week** | **Goal** |
+| --- | --- |
+| Week 17 | Release the MVP beta version to select Magneto recruiters for real-world usage |
+| Week 17 | Gather final feedback and implement necessary improvements |
+
 ### 2.5.2. Key Milestones
+
+**Finalization of Transcription Model and Initial Testing (Month 1)**
+
+* Development and refinement of the handwritten text recognition model.
+
+* Internal testing with a diverse dataset to improve accuracy.
+
+* Validation against industry benchmarks to ensure competitive performance.
+
+**Implementation of Standard JSON Schema and API Optimization (Month 2)**
+
+* Definition of a structured JSON format compatible with recruitment platforms.
+
+* Optimization of API response time and scalability improvements.
+
+* Security assessment to ensure data protection and compliance.
+
+**Deployment of API in Production and Initial Client Testing (Month 3)**
+
+* Server setup and API hosting for real-world usage.
+
+* Onboarding of initial test clients (e.g., Magneto) to collect feedback.
+
+* Iterative improvements based on performance and user experience data.
+
+**Launch of Web Portal and Market Entry with Magneto (Month 4)**
+
+* Development of a web interface for API management and documentation.
+
+* Official launch campaign targeting recruitment agencies and HR professionals.
+
+* Performance monitoring and adaptation based on first-month adoption metrics
 ### 2.5.3. Necessary Resources
 
 ## 2.6. Risks and Contigencies
-### 2.6.1. Risk Analysis
-### 2.6.2. Contingency Strategies
+### 2.6.1. Risk Analysis & Contingency Strategies
 
-## 2.7. Appendices & Supporting Documents
+**OCR vendor dependency**
+
+| **Risk** | **Strategy** |
+| --- | --- |
+| OCR API failures, cost or service quality changes | Evaluate multiple vendors and have alternative options ready to migrate if necessary |
+
+**Transcription accuracy**
+
+| **Risk** | **Strategy** |
+| --- | --- |
+| Errors in conversion of hard-to-read manuscripts | Implement validations and correction rules within our API to improve data structuring |
+
+**Low initial demand**
+
+| **Risk** | **Strategy** |
+| --- | --- |
+| Few companies interested in adopting the API in the first months | Keep operational costs low, offer free trials and customization to attract customers |
+
+**Scalability and infrastructure costs**
+
+| **Risk** | **Strategy** |
+| --- | --- |
+| Sudden increase in users exceeding service capacity | Start with scalable cloud infrastructure and adjust according to demand |
+
+**Competition from established solutions**
+
+| **Risk** | **Strategy** |
+| --- | --- |
+| Companies with more resources may offer similar solutions | Focus on the local market and differentiate with customization and affordable prices |
 
 # 3. Functional Test Case Design
 
