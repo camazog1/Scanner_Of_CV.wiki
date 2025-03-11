@@ -94,13 +94,13 @@ Although these tools offer optical character recognition (OCR) and handwritten t
 
 ### 2.1.6. Short and Long Term Goals
 
-#### 2.1.6.1. Short Term Goals 
+#### 2.1.6.1. Short Term Goals (1-6 months)
 * Launch the Hirelens API and ensure its stable operation.
 * Develop a web application that integrates the API and serves as a demonstration of the service.
 * Establish a first collaboration with Magneto and evaluate its use in real scenarios.
 * Optimize text recognition and conversion to JSON to improve accuracy.
 
-#### 2.1.6.2. Long Term Goals
+#### 2.1.6.2. Long Term Goals (2-10 years)
 * Expand the customer portfolio and offer the API to more recruiting companies.
 * Explore AI-based improvements to make OCR more accurate and adaptive.
 * Allow customization of the JSON schema according to each client's needs.
@@ -127,7 +127,24 @@ In 1954, IBM developed one of the first OCR systems to recognize characters in p
 📤 **Google Lens (2017):** Google Lens took handwritten text digitization to the next level by integrating artificial intelligence (AI). This made it easier to quickly convert handwritten notes into editable documents without requiring specialized software.
 
 ### 2.2.2. Mission and Vision
+#### 2.2.2.1. Mission
+Hirelens aims to automate and optimize the digitization of handwritten resumes, transforming them into a structured format that facilitates their storage and use in recruitment platforms. Through our API, we seek to streamline the selection processes, reducing time and errors in manual transcription.
+
+#### 2.2.2.2. Vission
+We project ourselves as the standard solution for resume digitization in the recruitment industry, offering an API that is accurate, efficient and adaptable to different business needs. In the long term, we seek to expand our service nationally and internationally, incorporating advanced artificial intelligence technologies to improve the accuracy and personalization of the service.
+
 ### 2.2.3. Values
+* **Efficiency:** We optimize the processing of resumes to speed up the selection process.
+
+* **Innovation:** We incorporate advanced technology to improve data digitalization and structuring.
+
+* **Accuracy:** We focus on providing reliable and high quality transcription results.
+
+* **Adaptability:** We allow customization of the service according to the needs of each client.
+
+* **Commitment:** We work to offer solutions that improve the experience of both companies and candidates.
+
+* **Responsibility:** We will ensure that our solution follows a usage criteria that aligns with moral values and supports business growth for end users.
 
 ## 2.3. Market Analysis
 ### 2.3.1. Market Investigation
