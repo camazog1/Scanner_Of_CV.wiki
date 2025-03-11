@@ -111,5 +111,10 @@ Camscanner:
 
 # 5. Sprint 0 Modifications & Corrections
 ## 5.1. Diagrams
+### ER Diagram
+![ER_HIRELENS](https://github.com/user-attachments/assets/5f7cce65-5b64-43ef-a197-6d688b4cc761)
+### Component diagram
+![components_diagram_hirelens](https://github.com/user-attachments/assets/d34e05fc-1e2c-4bec-8dbe-4e4b96a99d39)
+
 
 # 6. References
