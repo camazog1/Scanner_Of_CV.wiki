@@ -25,6 +25,15 @@ The project is supported by advisors who guide its development:
 
 ### 2.1.3. Product/Services
 
+At Hirelens we offer an API specialized in the transcription of handwritten resumes to a standardized JSON format, allowing their easy storage and use in employment platforms. 
+Therefore, HireLens delivers a product based on a scanner that achieves what other scanners on the market have not: extracting text that is not entirely legible. It is designed specifically for the working class, enabling the collection of CV information from individuals with great potential who may lack the tools to effectively showcase their skills.
+
+In addition, we offer the following services:
+
+* **Scalable usage plans:** cost per API call decreases as monthly volume increases.
+* **Support plans:** Technical assistance for the implementation and use of the API.
+* **Custom APIs:** Customized versions can be developed for specific needs, such as modifications to the data schema or additional functions. These adaptations have an extra cost and the per-call charging model is maintained.
+
 ### 2.1.4. Target Market
 HireLens is primarily designed for recruiting companies that need to digitize handwritten resumes, particularly those operating in face-to-face hiring processes where candidates often submit handwritten CVs.
 HireLens is initially designed for recruiting companies that need to digitize handwritten resumes. The first potential customer is Magneto, a company seeking to use the API to streamline candidate registration during on-site recruitment events. However, the API will also be available to staffing agencies, job platforms, and HR departments that need structured data from handwritten resumes.
