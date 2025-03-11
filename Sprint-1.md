@@ -8,6 +8,20 @@
 ## 2.1. Executive Summary
 ### 2.1.1. Business Description
 ### 2.1.2. Founders/Management Team
+HireLens is developed by a team of students with different skills in software development, design and project management. Each member brings their expertise in different areas:
+**Name** | **Institutional Email** | **Role**
+--- | --- | ---
+Carlos A. Mazo Gil | camazog1@eafit.edu.co | SCRUM Master / Developer
+Juan Diego Acuña | jdacunag@eafit.edu.co | UI/UX / Architect / Developer
+David Lopera Londoño | dloperal2@eafit.edu.co | Tester / Developer
+Camilo Monsalve Montes | cmonsalvem@eafit.edu.co | Designer / Developer
+Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Designer / Architect / Developer
+
+The project is supported by advisors who guide its development:
+**Name** | **Role** |
+Miguel Marín (Magneto) | Product Owner
+Luis Miguel Mejía Suárez | Integrator Project 2 course teacher.
+
 ### 2.1.3. Product/Services
 ### 2.1.4. Target Market
 ### 2.1.5. Competence
