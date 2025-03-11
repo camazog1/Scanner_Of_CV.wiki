@@ -109,6 +109,23 @@ Although these tools offer optical character recognition (OCR) and handwritten t
 
 ## 2.2. Business Description
 ### 2.2.1. History and Background
+
+HireLens was born as an initiative within the Integrator Project 2 course, in response to a need identified by Magneto, a recruitment company. During the process, a recurring problem was detected in the digitization of handwritten resumes, which generated slow and inefficient processes in candidate management.
+
+HireLens' objective is to automate the transcription of handwritten resumes into a structured JSON format, facilitating their storage in databases and their use in employment platforms.
+
+The challenge of digitizing handwritten resumes is particularly significant in Latin America, where many job seekers still rely on paper documents due to limited access to technology. Traditional digitization methods, such as manual transcription or generic OCR software, often fail to capture incomplete, unclear, or informal handwriting, leading to errors and inefficiencies in recruitment processes. HireLens was created to bridge this gap and to make a big step in the digitalization, providing an automated and scalable solution that ensures accurate data extraction and seamless integration into modern hiring systems.
+
+Historically, there are three key milestones in the development of software and companies for handwritten text recognition:
+
+💾 **OCR (Optical Character Recognition) - 1950s:** Optical Character Recognition (OCR) is the fundamental technology behind the digitization of printed and handwritten text.
+
+In 1954, IBM developed one of the first OCR systems to recognize characters in printed documents. After this, various software implementations emerged, making it possible to digitize documents across multiple industries, facilitating the conversion of books, newspapers, and physical forms into editable digital files.
+
+📝 **Evernote (2008):** Evernote was one of the first applications to integrate advanced OCR technology to convert handwritten notes into digital text. Its app allowed users to take photos of handwritten notes and search within the text without the need for manual transcription.
+
+📤 **Google Lens (2017):** Google Lens took handwritten text digitization to the next level by integrating artificial intelligence (AI). This made it easier to quickly convert handwritten notes into editable documents without requiring specialized software.
+
 ### 2.2.2. Mission and Vision
 ### 2.2.3. Values
 
