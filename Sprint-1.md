@@ -584,17 +584,21 @@ HireLens is the only API specialized in transcribing handwritten resumes into a 
 
 # 6. User Stories, Sprint 1 
 
-| N°  | Target Group | US | Quotient | Iteration |
-|----|--------------|------------------------------------------------------------|----------|-----------|
-| 1  | Recruiters   | The system must request the name, email, and phone number of the user for whom the resume is being created. | 8.00  | 1 |
-| 2  | Recruiters   | The system must allow a user to edit an already transcribed CV. The system should have an alert in case the image cannot be transcribed. | 5.50  | 1 |
-| 3  | Recruiters   | The system must allow users to upload photos from their device storage. The system must allow the user to upload PDFs from the device storage. | 2.67  | 1 |
-| 4  | Recruiters   | If the user submits the CV, it must be uploaded to the Magneto database in the applicant’s profile. | 2.67  | 1 |
-| 5  | Recruiters   | The system must allow the user to take a photo from the application. | 2.40  | 1 |
-| 6  | Recruiters   | The system must allow reading the photo or PDF and transcribing it into a JSON file. | 1.63  | 1 |
-| 7  | Recruiters   | The system must convert the JSON into a format that can be edited within the app. | 1.60  | 1 |
+| N°  | Target Group | US | Iteration |
+|----|--------------|------------------------------------------------------------|-----------|
+| 1  | Recruiters   | The system must request the name, email, and phone number of the user for whom the resume is being created. | 1 |
+| 2  | Recruiters   | The system must allow a user to edit an already transcribed CV. The system should have an alert in case the image cannot be transcribed. | 1 |
+| 3  | Recruiters   | The system must allow users to upload photos from their device storage. The system must allow the user to upload PDFs from the device storage. | 1 |
+| 4  | Recruiters   | If the user submits the CV, it must be uploaded to the Magneto database in the applicant’s profile. | 1 |
+| 5  | Recruiters   | The system must allow the user to take a photo from the application. | 1 |
+| 6  | Recruiters   | The system must allow reading the photo or PDF and transcribing it into a JSON file. | 1 |
+| 7  | Recruiters   | The system must convert the JSON into a format that can be edited within the app. | 1 |
 
 ## 6.1. US Added
+
+| N°  | Target Group | US | Iteration |
+|----|--------------|------------------------------------------------------------|-----------|
+| 8  | Recruiters   | The system muest allow interact with the web interface with the main buttons that will be used for different actions | 1 |
 
 # 7. References
 * https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia
