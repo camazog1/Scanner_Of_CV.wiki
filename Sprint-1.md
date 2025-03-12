@@ -75,6 +75,9 @@ Allows users to take handwritten notes on tablets and automatically convert them
 
 | **🦾 HireLens' Strengths Vs. MyScript Nebo** | **🚩 HireLens' Weakness Vs. MyScript Nebo** |
 | --- | --- |
+| Advanced handwriting recognition with an intuitive interface | Designed for education and personal productivity, not the HR sector |
+| Ideal for note-taking and converting handwritten content into digital text | Lacks an API for integration with recruitment systems |
+| Compatible with tablets and digital pens, improving conversion accuracy | Does not structure data into reusable formats such as JSON |
 
 **Affinda:** 
 
@@ -82,6 +85,9 @@ Offers a resume parser that extracts data from documents in 56 languages, ensuri
 
 | **🦾 HireLens' Strengths Vs. Affinda** | **🚩 HireLens' Weakness Vs. Affinda** |
 | --- | --- |
+| Features an AI-powered resume parser | Not designed for handwritten document transcription |
+| Supports data extraction from resumes in 56 languages, expanding its market reach | Requires the input document to already be digital |
+| Automatically structures data from digital resumes | While it structures data, it does not provide a specialized solution for recruiters dealing with handwritten resumes |
 
 **Parseur:** 
 
@@ -89,11 +95,16 @@ This data extraction software with artificial intelligence converts documents in
 
 | **🦾 HireLens' Strengths Vs. Parseur** | **🚩 HireLens' Weakness Vs. Parseur** |
 | --- | --- |
+| Uses AI-based data extraction to structure information. | Not focused on digitizing handwritten documents |
+| Integrates with tools and platforms through automation | Primarily used for business workflow automation, such as email and invoice processing |
+| Processes multiple document types, such as invoices, emails, and forms | Not designed to extract handwritten resume data specifically and converting it into JSON |
 
 **CamScanner:**
 
 | **🦾 HireLens' Strengths Vs. CamScanner** | **🚩 HireLens' Weakness Vs. CamScanner** |
 | --- | --- |
+| Scanning and general digitization of documents with OCR | Not designed for transcribing resumes into structured formats |
+| Converts documents into editable text or PDF | Does not offer structured output in JSON or integration with recruitment platforms |
 
 Although these tools offer optical character recognition (OCR) and handwritten text scanning functionalities, Hirelens' value proposition differentiates itself by focusing specifically on the transcription of handwritten resumes into a standardized JSON format, optimizing their integration into employment platforms. This specialization in the processing of handwritten resumes and the offer of a customizable API according to the client's needs represent competitive advantages in the market.
 
@@ -295,6 +306,73 @@ A data extraction software with artificial intelligence that converts documents 
 
 ## 2.4. Product or Service
 ### 2.4.1. Product/Service Description
+HireLens is an advanced API designed to automate the transcription of handwritten resumes into a structured JSON format, enabling seamless integration with recruitment platforms. By leveraging optical character recognition (OCR) and natural language processing (NLP), HireLens extracts key information from resumes, ensuring consistency, accuracy, and efficiency in digital hiring processes.
+
+Unlike traditional document scanners, HireLens goes beyond simple OCR by recognizing and structuring text that is partially illegible or written in diverse handwriting styles, making it ideal for talent acquisition and HR technology solutions.
+
+#### 2.4.1.1. Key Features and Functionalities
+
+**Handwriting Recognition & Data Structuring:**
+
+- Converts handwritten resumes into structured JSON format following the JSON Resume Schema.
+
+- Ensures high accuracy in text recognition and data extraction.
+
+**Seamless ATS Integration:**
+
+- Compatible with Applicant Tracking Systems (ATS) and recruitment platforms.
+
+- Eliminates manual data entry, reducing administrative workload.
+
+**Multi-Format Input & Output:**
+
+- Accepts scanned images (JPEG, PNG) and PDF files.
+
+- Returns structured JSON output, ensuring interoperability with various HR systems.
+
+**Scalable API & Cloud-Based Processing:**
+
+- High-speed processing, capable of handling bulk resume uploads.
+
+- Secure cloud infrastructure to ensure data privacy and compliance.
+
+
+#### 2.4.1.2. How It Works?
+
+**1️⃣ Input:**
+
+- The API receives a scanned image (JPEG, PNG) or PDF of a handwritten resume.
+
+- Users can also capture images directly via the HireLens application.
+
+**2️⃣ Processing:**
+
+- OCR and NLP analyze the document, extracting structured data such as name, contact details, work experience, skills, and education.
+
+**3️⃣ Output:**
+
+- The processed resume is returned in structured JSON format, ready for ATS integration.
+
+##### 2.4.1.3. Key Benefits for Clients
+
+- **Time Efficiency:** Automates the resume digitization process, reducing manual data entry time.
+
+- **Improved Accuracy:** AI-driven OCR enhances data extraction quality, reducing errors caused by manual transcription.
+
+- **Scalability:** Adaptable to small businesses, recruitment agencies, and large enterprises, handling thousands of resumes efficiently.
+
+- **Data Security & Compliance:** Secure API infrastructure ensures confidentiality and compliance with data protection regulations.
+
+#### 2.4.1.4. Business Model
+HireLens operates on a pay-per-use API model, allowing flexible pricing based on API usage:
+
+**💰 Flexible Pricing Tiers:** Higher usage leads to lower per-call costs.
+
+**⚙️ Customization Services:** Clients can request schema modifications or additional features for an extra fee.
+
+**📊 Enterprise Solutions:** Businesses can integrate HireLens into their HR workflows, enabling automated resume processing at scale.
+
+
 ### 2.4.2. Value Proposition
 ### 2.4.3. Product Life Cycle
 
