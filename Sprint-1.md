@@ -540,7 +540,13 @@ HireLens is the only API specialized in transcribing handwritten resumes into a 
 
 * Performance monitoring and adaptation based on first-month adoption metrics
 ### 2.5.3. Necessary Resources
-
+| **Necessary Resource** | Explanation of the Resource| **Justification of Each Resource** |
+| --- | --- | --- |
+| **Technological Infrastructure** | Cloud servers to deploy the API, ensuring scalability and availability |  Necessary for hosting and running the API efficiently and to make almost every functionality | 
+| **Development and Tools** | Programming languages and frameworks such as Python (FastAPI) for backend development, Cloud Vision API for OCR processing, and Deepseek for Natural Language Processing (NLP). Additionally, databases are required for temporary storage of extracted information | The selected programming languages and frameworks are optimal for fast and efficient processing of resumes, ensuring accurate data extraction and transformation |
+| **Collaboration and Management** | Platforms like GitHub for version control, task tracking, and team collaboration | I essential for collaborative development, maintaining code integrity, and tracking progress | 
+| **Human Resources** | A multidisciplinary team of students specializing in software development, UI/UX design, and project management. The project is further supported by advisors, including a university professor and a Magneto Product Owner, ensuring guidance and industry alignment | A skilled team is required to develop, refine, and deploy the application while receiving guidance from experienced professionals |
+| **Testing and Validation** | Access to test data, including handwritten resumes, for validating OCR accuracy and NLP processing | Critical for validating the performance of OCR and NLP models, ensuring that extracted resume information is accurate and meaningful for recruiters |
 ## 2.6. Risks and Contigencies
 ### 2.6.1. Risk Analysis & Contingency Strategies
 
