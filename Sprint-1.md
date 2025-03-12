@@ -7,6 +7,12 @@
 
 ## 2.1. Executive Summary
 ### 2.1.1. Business Description
+HireLens is a technology company focused on optimizing the resume digitization process. Its solution do something others app not, allows converting handwritten documents into JSON files with a standard schema, facilitating their storage in databases and their integration into employment platforms. 
+
+The company operates through an API that receives images or PDF files of resumes and returns the structured information in a format compatible with recruitment systems. The business model is based on a charge-per-use system, where customers pay according to a defined number of API calls. 
+
+Hirelens is initially targeting a local market, with plans for future expansion. The project is currently under development.
+
 ### 2.1.2. Founders/Management Team
 HireLens is developed by a team of students with different skills in software development, design and project management. Each member brings their expertise in different areas:
 **Name** | **Institutional Email** | **Role**
