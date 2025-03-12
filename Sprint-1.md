@@ -1,8 +1,12 @@
 # 1. Usability Test Input: User Interface
 
-## 1.1. Functional Prototype
-## 1.2. Semi-Functional Prototype
+## 1.1. Semi-Functional Prototype
+![image](https://github.com/user-attachments/assets/fc886f15-af36-4f2a-bc04-a15098cc45d3)
+![image](https://github.com/user-attachments/assets/891d99a8-aa37-4b4f-ac71-aa53477b1968)
+![image](https://github.com/user-attachments/assets/ec302f5e-75b2-4881-829a-251102eeba80)
+![image](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
 
+[Figma prototype](https://www.figma.com/proto/SnR4oEDVFNyrT61UaXuB6x/Hirelens?node-id=6-241&p=f&t=vyz8UXX5SETe4uRR-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A245)
 # 2. Business Plan
 
 ## 2.1. Executive Summary
