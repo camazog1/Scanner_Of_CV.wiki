@@ -23,12 +23,24 @@ David Lopera Londoño | dloperal2@eafit.edu.co | Tester / Developer
 Camilo Monsalve Montes | cmonsalvem@eafit.edu.co | Designer / Developer
 Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Designer / Architect / Developer
 
+- **Software Development and Architecture:** Juan Diego Acuña and Jose Alejandro Tordecilla contribute their expertise in software architecture, ensuring a scalable and efficient structure for the application.
+
+- **Agile Management and Coordination:** Carlos Alberto Mazo Gil, as the SCRUM Master, is responsible for organization and agile workflow, ensuring team productivity and goal achievement.
+
+- **User Interface and User Experience (UI/UX) Design:** Camilo Monsalve Montes and Juan Diego Acuña work on usability and visual design, ensuring that the platform is intuitive and appealing to users.
+
+- **Testing and Quality Control:** David Lopera Londoño leads system testing, ensuring product quality and early detection of errors.
+
+- **Integration and Full-Stack Development:** All team members have development experience, enabling collaboration in implementing key functionalities.
+
 The project is supported by advisors who guide its development:
 |**Name** | **Role** |
 | --- | --- |
 |Miguel Marín (Magneto) | Product Owner|
 |Luis Miguel Mejía Suárez | Integrator Project 2 course teacher.|
 
+
+From this combination of skills, the HireLens team can approach development comprehensively, ensuring a functional, well-designed product aligned with recruiters' needs.
 ### 2.1.3. Product/Services
 
 At Hirelens we offer an API specialized in the transcription of handwritten resumes to a standardized JSON format, allowing their easy storage and use in employment platforms. 
@@ -625,7 +637,7 @@ All naming conventions followed are based on well-established community standard
 
 | N°  | Target Group | US | Iteration |
 |----|--------------|------------------------------------------------------------|-----------|
-| 8  | Recruiters   | The system muest allow interact with the web interface with the main buttons that will be used for different actions | 1 |
+| 8  | Recruiters   | The system must allow interact with the web interface with the main buttons that will be used for different actions | 1 |
 
 # 7. References
 * https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia
