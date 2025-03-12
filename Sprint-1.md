@@ -567,7 +567,34 @@ HireLens is the only API specialized in transcribing handwritten resumes into a 
 # 4. Software Quality Checklist
 
 ## 4.1. Stating Code Analysis
+
+To ensure clean, maintainable, and error-free code, both frontend and backend components of the project were integrated with static code analysis tools.
+
+| Tool        | Purpose                                | Stack               | Justification |
+|-------------|----------------------------------------|---------------------|---------------|
+| **ESLint**  | JavaScript/TypeScript linter           | React (Frontend)    | Industry-standard linter for detecting bugs, enforcing coding style, and improving code quality in React. |
+| **Prettier**| Code formatter                         | React (Frontend)    | Ensures consistent code formatting and reduces stylistic discussions in pull requests. |
+
 ## 4.2. Naming Standards
+
+A consistent naming strategy improves code readability, maintainability, and teamwork. The team adopted conventions based on official guidelines for each language/framework.
+
+#### Frontend (React)
+* Components: PascalCase → UserProfile
+* Variables and functions: camelCase → handleInputChange
+* Files: kebab-case → user-profile.jsx
+* Constants: UPPER_CASE_WITH_UNDERSCORES → API_URL
+* Reference: React Best Practices - W3Schools
+
+#### Backend (FastAPI – Python)
+* Functions and variables: snake_case → get_user_data
+* Classes: PascalCase → UserModel
+* Constants: UPPER_CASE → DATABASE_URL
+* Reference: [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/)
+
+#### Justification
+All naming conventions followed are based on well-established community standards and are enforced via tools such as ESLint, ruff, Prettier, and Black. This automation helps ensure consistency throughout the project and improves the overall developer experience.
+
 ## 4.3. Extras
 
 # 5. Sprint 0 Modifications & Corrections
