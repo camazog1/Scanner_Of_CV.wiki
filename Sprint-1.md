@@ -585,6 +585,182 @@ HireLens is the only API specialized in transcribing handwritten resumes into a 
 | Companies with more resources may offer similar solutions | Focus on the local market and differentiate with customization and affordable prices |
 
 # 3. Functional Test Case Design
+# 📝 Test Case & Bug Tracking Documentation
+
+## 📌 Overview
+To ensure the **quality and traceability** of the system's functionality, **test cases** were developed for each **Sprint 1 requirement**, registering them in the backlog with their **description and acceptance criteria**.  
+
+To standardize test cases, we designed the following template:
+
+---
+
+## 📑 **Test Case Structure**
+Each test case follows this format:
+
+```markdown
+# CP-XXX: [Test Case Title]
+
+**Description:**  
+[A brief explanation of what the test case validates.]
+
+---
+
+## ✅ Pre-conditions:
+- [List the necessary conditions before executing the test.]
+
+---
+
+## 🚀 Steps:
+1. [Step 1: Describe the first action.]
+2. [Step 2: Describe the second action.]
+3. [Step 3: Describe expected system behavior.]
+4. [Step 4: Describe the final validation step.]
+
+---
+
+## 🔎 Expected Result:
+✅ [Describe the expected outcome if the test is successful.]
+```
+
+**Purpose of this template:**  
+- It ensures that the tester has a **clear step-by-step guide** on how to execute the test case.  
+- It defines the **expected results**, making it easier to validate.  
+![image](https://github.com/user-attachments/assets/54c079a5-e8b5-497f-8963-20537a5f4d13)
+
+At the end of each requirement, the **related test cases** are listed.  
+- Test cases are recorded in the **test cases column** of the backlog.  
+- In the **relationship field**, they are linked to their corresponding requirement.  
+![image](https://github.com/user-attachments/assets/a0499481-0666-4d1b-865f-e1299da54b2f)
+![image](https://github.com/user-attachments/assets/05dc2663-95f2-428f-88d6-35320c528fcf)
+
+This structure **facilitates tracking** between requirements and test cases, ensuring **clear traceability**.
+
+
+---
+
+## 🛠 **Test Case Execution Process**
+To execute a test case, the tester must **document the execution** as a **comment** within the test case issue.  
+
+The following template standardizes **test execution reporting**:
+
+```markdown
+# 📝 Test Execution Report
+
+## **📌 Test Case ID:** `CP-XXX`  
+## **🔍 Test Case Name:** `[Test Case Title]`  
+
+---
+
+## **🚀 1. Step Execution**
+### **Steps 1 & 2**
+![Step 1 & 2](https://github.com/user-attachments/assets/example1.png)
+
+### **Step 3**
+![Step 3](https://github.com/user-attachments/assets/example2.png)
+
+---
+
+## **📊 2. Obtained Outputs**
+- **Expected Output:** ✅ **[Expected Result]**
+- **Actual Output:**  
+  ![Actual Output](https://github.com/user-attachments/assets/example3.png)
+
+---
+
+## **🐞 3. Were any bugs or unexpected outputs encountered?**  
+**(Y/N):** `[Yes/No]`  
+
+### **🔗 4. Link to Bug Issues (if applicable)**  
+- `[Bug Report Title](https://github.com/your-repo/issues/XX)`
+
+---
+
+## **📝 Additional Notes**  
+- `[Any additional observations]`
+```
+
+**Test Case Execution Guidelines:**  
+- The tester must **document each step** with **images**.  
+- **Outputs obtained** must be recorded, comparing them to the **expected results**.  
+- If any **bugs** are found, the tester must **create a new issue** for each bug and link it to the test case.
+![image](https://github.com/user-attachments/assets/d7742ae3-5449-4a57-805c-dccd937a0e99)
+
+
+---
+
+## 🐞 **Bug Tracking System**
+### 📌 **Bug Issue Registration**
+Bugs are recorded in the **bugs column** of the backlog and follow this structure:
+
+```markdown
+## 🐞 Bug Report
+
+### **📌 Description**
+[A clear and concise description of the bug.]
+
+---
+
+## **🚀 Steps to Reproduce**
+1. **Step 1**: [Describe the first action needed to reproduce the issue.]
+2. **Step 2**: [Describe the second action.]
+3. **Step 3**: [Describe what should happen next.]
+4. **Step 4**: [Explain the point where the bug occurs.]
+
+---
+
+## **🔎 Expected Behavior**
+[Describe what should happen instead of the bug.]
+
+---
+
+## **⚠️ Actual Behavior**
+- [Explain what is actually happening, including any error messages or unexpected outputs.]
+- [Mention any inconsistencies or patterns observed.]
+
+---
+
+## **🐞 Severity Level**
+- [ ] 🟥 **Critical** (App crashes, severe data loss)
+- [ ] 🟧 **High** (Major functionality not working)
+- [ ] 🟨 **Medium** (Minor functionality affected)
+- [ ] 🟩 **Low** (Cosmetic/UI issue)
+
+---
+
+## **🔗 Related Issues**
+- [**CP-XXX: Related Test Case**](https://github.com/your-repo/issues/XX)
+- [**BR-XXX: Related Bug Report (if applicable)**](https://github.com/your-repo/issues/XX)
+
+---
+
+## **📝 Additional Notes**
+- [Mention any extra details that might help resolve the issue.]
+- [Suggest potential causes or troubleshooting steps.]
+```
+
+---
+
+### 📌 **Bug Resolution & Traceability**
+- Each **bug issue** has a designated **assignee** responsible for fixing it.  
+- Ideally, the **assignee is the developer** who implemented the requirement related to the bug.  
+- At the bottom of the **bug issue**, there will be **links to related test cases**, allowing for **easy traceability**:  
+
+   **Requirement → Related Test Case → Test Execution → Bug Tracking**  
+
+This structured approach **ensures efficiency** in tracking and fixing bugs while maintaining **clear documentation and responsibility assignments**.
+
+---
+
+## ✅ **Benefits of This Process**
+🔹 **Clear test execution documentation** 📋  
+🔹 **Standardized format for test cases and bug reports** 📑  
+🔹 **Seamless traceability between requirements, tests, and bugs** 🔗  
+🔹 **Efficient bug tracking and responsibility assignment** 👨‍💻  
+
+![image](https://github.com/user-attachments/assets/d690448c-6b34-4c75-8575-a5de19aa9be8)
+
+By following this methodology, we **improve test case execution, bug detection, and resolution efficiency** 🚀.
+
 
 # 4. Software Quality Checklist
 
