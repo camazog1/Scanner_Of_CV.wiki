@@ -757,6 +757,7 @@ This structured approach **ensures efficiency** in tracking and fixing bugs whil
 🔹 **Seamless traceability between requirements, tests, and bugs** 🔗  
 🔹 **Efficient bug tracking and responsibility assignment** 👨‍💻  
 
+
 ![image](https://github.com/user-attachments/assets/d690448c-6b34-4c75-8575-a5de19aa9be8)
 
 By following this methodology, we **improve test case execution, bug detection, and resolution efficiency** 🚀.
