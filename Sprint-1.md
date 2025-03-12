@@ -353,7 +353,7 @@ Unlike traditional document scanners, HireLens goes beyond simple OCR by recogni
 
 - The processed resume is returned in structured JSON format, ready for ATS integration.
 
-##### 2.4.1.3. Key Benefits for Clients
+#### 2.4.1.3. Key Benefits for Clients
 
 - **Time Efficiency:** Automates the resume digitization process, reducing manual data entry time.
 
@@ -374,7 +374,57 @@ HireLens operates on a pay-per-use API model, allowing flexible pricing based on
 
 
 ### 2.4.2. Value Proposition
+
+HireLens is the only API specialized in transcribing handwritten resumes into a structured JSON format, ensuring seamless integration with applicant tracking systems (ATS) and recruiting platforms as Magento is. Unlike generic OCR tools, HireLens provides structured data extraction, eliminating the need for manual processing and significantly improving accuracy and efficiency.
+
+**How HireLens Solves Magneto Problem?:**
+
+- Reduces time and costs associated with manual resume transcription.
+
+- Enables automated processing, allowing recruiters to focus on talent selection rather than data entry.
+
+- Uses advanced handwriting recognition technology to minimize errors, in our case we use Google Cloud Vision.
+
+- Recognizes partially illegible handwriting, ensuring better data retrieval than traditional OCR solutions.
+
+- Outputs structured data in JSON format, making it compatible with ATS, HR platforms, and custom recruitment software.
+
+- Reduces the technical effort required for implementation.
+
+- Flexible pricing model: Small and large businesses can use the API on-demand, adapting to their hiring needs. We start with Magneto, but we aim high.
+
+- Companies can modify the API’s schema to fit their internal hiring processes or with them database structure as Magneto will do.
+
 ### 2.4.3. Product Life Cycle
+**1️⃣ Developmental (0-6 months)**
+
+- a. Optimization of the handwriting recognition model.
+
+- b. Internal testing and testing with pilot clients (such as Magneto).
+
+- c. Development of a complementary web application.
+
+**2️⃣ Launch and Adoption (6-12 months)**
+
+- a. Official release of the API.
+
+- b. Expansion to more recruiting companies.
+
+- c. Refinement of the technology based on customer feedback.
+
+**3️⃣ Growth and Expansion (1-2 years)**
+
+- a. Improved recognition accuracy.
+
+- b. Expansion into new markets.
+
+- c. Development of additional functionality based on demand.
+
+**4️⃣ Maturity and Diversification (+2 years)**
+
+- a. Implementation of improvements based on artificial intelligence.
+
+- b. Possibility of extending the service to other sectors with similar needs.
 
 ## 2.5. Implementation
 ### 2.5.1. Schedule
