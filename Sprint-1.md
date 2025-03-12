@@ -627,6 +627,10 @@ All naming conventions followed are based on well-established community standard
 
 ![components_diagram_hirelens](https://github.com/user-attachments/assets/d34e05fc-1e2c-4bec-8dbe-4e4b96a99d39)
 
+### 5.1.3. Architecture Diagram
+![Hirelens_AD](https://github.com/user-attachments/assets/ea02bf8e-1a64-426a-9208-2c8ae0de7d0f)
+
+
 # 6. User Stories, Sprint 1 
 
 | N°  | Target Group | US | Iteration |
