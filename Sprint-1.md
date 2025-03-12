@@ -650,14 +650,15 @@ All naming conventions followed are based on well-established community standard
 | 8  | Recruiters   | The system must allow interact with the web interface with the main buttons that will be used for different actions | 1 |
 
 # 7. References
-* https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia
 
-* www.transcripcionestranscript.com/servicios
+- **Banco Mundial.** (s.f.). *Digital Economy for Latin America and the Caribbean Country Diagnostic: Colombia*. Recuperado de [https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia](https://www.bancomundial.org/es/programs/de4lac/publication/digital-economy-for-latin-america-and-the-caribbean-country-diagnostic-colombia)
 
-* https://acimedellin.org/servicios-de-reclutamiento-de-talento/
+- **Transcripciones Transcript.** (s.f.). *Servicios*. Recuperado de [https://www.transcripcionestranscript.com/servicios](https://www.transcripcionestranscript.com/servicios)
 
-* https://colombiainteligente.org/tendencias/digital-progress-and-trends-report-2023/
+- **Agencia de Cooperación e Inversión de Medellín y el Área Metropolitana (ACI Medellín).** (s.f.). *Servicios de reclutamiento de talento*. Recuperado de [https://acimedellin.org/servicios-de-reclutamiento-de-talento/](https://acimedellin.org/servicios-de-reclutamiento-de-talento/)
 
-* https://www.cepal.org/en/publications/80596-economic-survey-latin-america-and-caribbean-2024-low-growth-trap-climate-change
+- **Colombia Inteligente.** (2024, 2 de abril). *Digital Progress and Trends Report 2023*. Recuperado de [https://colombiainteligente.org/tendencias/digital-progress-and-trends-report-2023/](https://colombiainteligente.org/tendencias/digital-progress-and-trends-report-2023/)
 
-* https://www.talivity.com/employer-brand/the-latest-latin-american-recruitment-trends/
+- **Comisión Económica para América Latina y el Caribe (CEPAL).** (2024, 2 de septiembre). *Economic Survey of Latin America and the Caribbean, 2024: Low-growth trap, climate change and employment trends*. Recuperado de [https://www.cepal.org/en/publications/80596-economic-survey-latin-america-and-caribbean-2024-low-growth-trap-climate-change](https://www.cepal.org/en/publications/80596-economic-survey-latin-america-and-caribbean-2024-low-growth-trap-climate-change)
+
+- **Talivity.** (s.f.). *The Latest Latin American Recruitment Trends*. Recuperado de [https://www.talivity.com/employer-brand/the-latest-latin-american-recruitment-trends/](https://www.talivity.com/employer-brand/the-latest-latin-american-recruitment-trends/)
