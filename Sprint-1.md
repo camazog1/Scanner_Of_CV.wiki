@@ -796,6 +796,25 @@ All naming conventions followed are based on well-established community standard
 
 ## 4.3. Extras
 
+To automate quality assurance processes, the team implemented GitHub Actions as the continuous integration tool.
+
+#### GitHub Actions CI Workflow
+* The CI pipeline is defined in the .github/workflows/code-analysis.yml file.
+* It is triggered on push and pull request events targeting the develop branch.
+* It executes the following:
+* Dependency installation
+* Code formatting checks with Prettier
+* Auto-formatting if necessary
+* This setup ensures that all code entering the main development branch is properly formatted and validated.
+
+| Feature             | Description                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| CI Tool             | GitHub Actions                                                              |
+| Trigger             | On push and pull request to `develop` branch                                |
+| Tasks Executed      | Prettier check and formatting (frontend)                                    |
+| Benefits            | Automates style checking; prevents unformatted code from being merged       |
+| Location            | `.github/workflows/code-analysis.yml`                                       |
+
 # 5. Sprint 0 Modifications & Corrections
 
 ## 5.1. Diagrams
