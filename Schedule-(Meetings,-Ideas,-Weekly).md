@@ -10,3 +10,4 @@
 |----|--------------|
 | **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/09-03-2025-20250309_160559-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) | 
 | **Product owner meeting:**| [Product Owner Meeting]() | 
+| **Product owner meeting:**| [Product Owner Meeting]() | 
