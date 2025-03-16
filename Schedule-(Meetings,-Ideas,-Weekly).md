@@ -1,13 +1,16 @@
 # Sprint 0
-|‎ Meeting | URL‎  | 
-|----|--------------|
-| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) | 
-| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 
+|Date|‎ Meeting | URL‎  |Notes|
+|-----|----|--------------|----|
+|07/02/2025| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/Sprint%200%20-%20Primera%20Reunion-20250207_142345-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4?web=1) |Priorities were organized, roles were assigned, and responsibilities were distributed.|
+|10/02/2025| **Product owner meeting:**| [Product Owner Meeting](https://talenta365-my.sharepoint.com/:v:/g/personal/lmarin_magnetoglobal_com/EVrkgS9nSHFFgQkOZ8N8S_UB2AXhwYWRhAsA6-PjdQ7yLg?e=AhJ0GY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | The Product Owner was consulted, project requirements were clarified, some technologies were discussed, and the [JSON Resume Schema](https://jsonresume.org/schema) was mentioned for communication.|
 
 # Sprint 1
 
-|‎ Meeting | URL‎  | 
-|----|--------------|
-| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/09-03-2025-20250309_160559-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) | 
-| **Product owner meeting:**| [Product Owner Meeting]() | 
-| **Product owner meeting:**| [Product Owner Meeting]() | 
+|Date|‎ Meeting | URL‎  |Notes|
+|-----|----|--------------|----|
+|15/02/2025| **Team Meeting:** | Presential |Tasks were defined for each team member. Deadlines were set, and responsibilities were assigned for each activity.|
+|27/02/2025| **Team Meeting:** | Presential |The progress of the project was reviewed and the challenges of the current OCR implementation were identified. After evaluating alternatives, we decided to switch to a more efficient system [Cloud Vision](https://cloud.google.com/vision?utm_source=google&utm_medium=cpc&utm_campaign=latam-CO-all-es-dr-BKWS-all-all-trial-b-dr-1710136-LUAC0020171&utm_content=text-ad-none-any-DEV_c-CRE_654756415130-ADGP_Hybrid+%7C+BKWS+-+BRO+%7C+Txt_AI+and+ML-Vision+AI-KWID_43700076071248127-kwd-496508577759&utm_term=KW_google%20cloud%20vision-ST_Google+Cloud+Vision&gad_source=1&gclid=Cj0KCQjw7dm-BhCoARIsALFk4v_nwtBgxBSy4BasTuhymPbYbiEpO-xKVf4ljOAd8F33rL_1bgbH_zcaAjnMEALw_wcB&gclsrc=aw.ds).|
+|03/03/2025| **Product owner meeting:**| [Product Owner Meeting]() |The Product Owner was consulted about the challenges with free and open-source OCRs, and the idea of switching to another technology was discussed.|
+|09/03/2025| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/09-03-2025-20250309_160559-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |Progress on each team member's tasks was reviewed, discussing what was done, how it was implemented, and the challenges faced.|
+|10/03/2025| **Product owner meeting:**| [Product Owner Meeting]() |We showed that the CV imager is already working with the new technology. In addition, discussions began about visiting staff on site to adapt the web application to their needs.|
+|11/03/2025| **Product owner meeting:**| Presential |The Product Owner introduced the new user (Super Giros) and his specific needs.|
