@@ -14,3 +14,5 @@
 |09/03/2025| **Team Meeting:** | [Team meeting](https://eafit.sharepoint.com/sites/ScannerofCVs/Documentos%20compartidos/General/Recordings/09-03-2025-20250309_160559-Meeting%20Recording.mp4?web=1&referrer=Teams.TEAMS-WEB&referrerScenario=MeetingChicletGetLink.view) |Progress on each team member's tasks was reviewed, discussing what was done, how it was implemented, and the challenges faced.|
 |10/03/2025| **Product owner meeting:**| [Product Owner Meeting]() |We showed that the CV imager is already working with the new technology. In addition, discussions began about visiting staff on site to adapt the web application to their needs.|
 |11/03/2025| **Product owner meeting:**| Presential |The Product Owner introduced the new user (Super Giros) and his specific needs.|
+
+# Sprint 2
