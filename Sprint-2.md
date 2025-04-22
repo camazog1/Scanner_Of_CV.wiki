@@ -75,4 +75,44 @@ HireLens will offer a well-documented API for external platforms (e.g., ATS syst
 
 ## 1.2.💲Finance
 ### 1.2.1. Financial Projections
+
+### 1.2.1.1. Pre-operation Budget
+
+### 1.2.1.2. First Year of Operation
+
+**Type of product or service to be offered and sales value per unit or customer:**
+
+**Projection in the first year of operation:**
+
+| Month                        | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|-----------------------------|---|---|---|---|---|---|---|---|---|----|----|----|
+| Estimated clients or sales  |   |   |   |   |   |   |   |   |   |    |    |    |
+| Revenue                     |   |   |   |   |   |   |   |   |   |    |    |    |
+| Expenses                    |   |   |   |   |   |   |   |   |   |    |    |    |
+| **TOTAL**                       |   |   |   |   |   |   |   |   |   |    |    |    |
+
+
+### 1.2.1.3. Balance and Break-even Point
+
 ### 1.2.2. Financing Needs
+
+### 1.2.2.1. Pre-operation Budget
+
+| CATEGORIES                                 | SOURCES                                                                 | TOTAL |
+|-------------------------------------------|-------------------------------------------------------------------------|--------|
+|                                           | **Own (entrepreneurial team)**                                             | **Other sources (specify which)** |        |
+| Personnel                                 |                                                                         |                                |        |
+| Equipment                                 |                                                                         |                                |        |
+| Software                                  |                                                                         |                                |        |
+| Materials                              |                                                                         |                                |        |
+| Field Trips                              |                                                                         |                                |        |
+| Bibliographic Material                  |                                                                         |                                |        |
+| Publications, Patents or Software Registry|                                                                         |                                |        |
+| Technical Services                        |                                                                         |                                |        |
+| Travel                                   |                                                                         |                                |        |
+| **TOTAL**                                 |                                                                         |                                |        |
+
+
+### 1.2.2.2. Operation Budget
+
+### 1.2.2.2.
