@@ -43,7 +43,34 @@ The objective of the marketing plan is to position HireLens as an innovative and
 * Presenting at university innovation events or startup accelerators.
 
 
-### 1.1.2. Sales and Distribution
+### 1.1.2. 💼 Sales and Distribution
+HireLens will use a hybrid sales strategy, combining direct sales, software-as-a-service (SaaS), and freemium models to reach a broad user base.
+
+#### 1.1.1.1. Distribution Model
+**a. Direct Web Platform:**
+
+HireLens will be offered as a SaaS product, accessible via web browsers. Users will be able to register and use a free version with limits.
+
+**b. API Integrations:**
+
+HireLens will offer a well-documented API for external platforms (e.g., ATS systems or job portals) to integrate our core functionality.
+
+**c. Strategic Partnerships:**
+
+* With HR consulting firms.
+
+* With educational institutions training HR professionals.
+
+* With public employment agencies.
+
+#### 1.1.1.2. Sales and Support Team
+
+* **Sales Representative:** Focused on acquiring enterprise-level clients.
+
+* **Technical Support:** Helps users with API integration and product usage.
+
+* **Community Manager:** Manages social media presence and new user engagement.
+
 ### 1.1.3. Pricing Strategy
 
 ## 1.2.💲Finance
