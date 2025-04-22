@@ -117,20 +117,26 @@ HireLens will offer a well-documented API for external platforms (e.g., ATS syst
 
 ### 1.2.2.2.
 
+# 2. Automatic Software Testing
 
-# 2. USABILITY TESTING PROTOCOL
+# 3. Usability Testing Protocol
 
 **HIRELENS**
 
-## Main Objective
+## 3.1. Main Objective
+
 Evaluate the usability of the web application to ensure an effective, efficient, and satisfying experience for end users.
 
-## Test Logistics
-**Description of the test performed:**
+## 3.2. Test Logistics
+
+### 3.2.1. **Description of the test performed**
 
 - **Location:** Reserved classroom  
+
 - **Date:** Friday, May 9  
+
 - **Duration:** 3 hours  
+
 - **Participants:**  
   - **Tested users:** 5 people (non-experts and not necessarily from technical fields) with varying levels of familiarity with digital tools, tasked with evaluating the website.  
   - **Interviewer:** Person responsible for guiding the test, providing clear and neutral instructions. Should not intervene or influence participant decisions.  
@@ -139,25 +145,26 @@ Evaluate the usability of the web application to ensure an effective, efficient,
 **Equipment:**  
 - 2 laptops  
 - 1 mobile phone (for mobile experience testing)  
-- Printed résumés:
+- Printed resumes:
   - Classic format (Minerva)
   - Handwritten
   - Modern letter format  
 - Observation notebook  
 - Pen for note-taking
 
-## Personal Data Handling
+## 3.3. Personal Data Handling
 
 Before beginning the session, each participant must sign an informed consent form explaining the purpose of the test, the type of data collected (such as usage observations, execution times, and spontaneous comments), and ensuring the confidentiality of personal data.
 
 All information will be used solely for academic and/or system improvement purposes and will be anonymized in final reports. The observation templates are designed to only record relevant data without compromising user privacy.
 
-## Session Activity Flow
+## 3.4. Session Activity Flow
 
 Once the evaluation team is assembled, the following activities will be conducted:
 
-### 1. Test Setup
+### 3.4.1. Test Setup
 The assistant is responsible for preparing the technical and physical test environment, which includes:
+
 - Starting both backend and frontend instances of the HireLens application.
 - Ensuring the web interface is fully functional on the main laptop and mobile device.
 - Ensuring internet connectivity and device functionality.
@@ -178,7 +185,7 @@ The assistant is responsible for preparing the technical and physical test envir
 
 ---
 
-### 2. Participant Contextualization
+### 3.4.2. Participant Contextualization
 
 **Session start:**  
 Welcome the participant and thank them for their willingness to join the usability test. The moderator gives a brief overview of the study's dynamics and reminds the participant that the system's usability is being evaluated, not their personal performance.
@@ -197,14 +204,16 @@ Participants will take on this role and be asked to complete tasks related to th
 
 ---
 
-### 3. Session Execution (Tasks and Questions)
+### 3.4.3. Session Execution (Tasks and Questions)
 
-Participants are asked to perform specific tasks within the application. They are reminded that:
+**Participants are asked to perform specific tasks within the application. They are reminded that:**
+
 - They can think aloud to share impressions, doubts, or difficulties.  
 - They can ask for clarification if any instruction is unclear.  
 - They won’t be interrupted unless necessary to redirect or refocus the session.
 
-The moderator will observe closely and take notes on:
+**The moderator will observe closely and take notes on:**
+
 - Participant actions  
 - Possible errors  
 - Time taken to complete each task  
@@ -224,7 +233,7 @@ The moderator will observe closely and take notes on:
   - Was it easy to remember the password?  
   - What did you think of the field layout/design?
 
-- **Upload a résumé using a live photo**  
+- **Upload a resume using a live photo**  
   *Goal:* Test direct capture functionality and instruction clarity.  
   *Follow-up question:*  
   - Was it intuitive to take and upload the photo?
@@ -268,13 +277,13 @@ The moderator will observe closely and take notes on:
 
 ---
 
-### 4. Thank the Participant
+### 3.4.4. Thank the Participant
 
 The interviewer thanks the participant, offers the agreed incentive (e.g., candy, small gift), and invites the next participant in.
 
 ---
 
-## Hypotheses, Tasks, and Questions
+## 3.5. Hypotheses, Tasks, and Questions
 
 Define at least 5 usability hypotheses to test.  
 For each, define:
@@ -283,7 +292,7 @@ For each, define:
 
 ---
 
-**Hypothesis 1**  
+### 3.5.1. **Hypothesis 1**  
 - **Hypothesis:** The account creation process is clear and guided enough to be completed without errors or confusion.  
 - **Task:** Create a new user.  
 - **Pre-task questions:**
@@ -296,7 +305,7 @@ For each, define:
 
 ---
 
-**Hypothesis 2**  
+### 3.5.2. **Hypothesis 2**  
 - **Hypothesis:** Users have difficulty distinguishing between résumé upload methods, causing confusion.  
 - **Task:** Upload résumé from a file and from the gallery.  
 - **Pre-task questions:**
@@ -309,7 +318,7 @@ For each, define:
 
 ---
 
-**Hypothesis 3**  
+### 3.5.3. **Hypothesis 3**  
 - **Hypothesis:** Users can intuitively upload a résumé using a photo without assistance.  
 - **Task:** Upload résumé via photo.  
 - **Pre-task questions:**
@@ -319,7 +328,7 @@ For each, define:
   - Was the process intuitive?  
   - Did you succeed in completing the task?
 ---
-### Hypothesis 4  
+### 3.5.4. **Hypothesis 4**  
 **Hypothesis**: Users will feel that the form to edit the résumé is too long and might find it tedious.  
 **Associated Task**:  
 Edit a résumé that has been processed by the system.  
@@ -336,7 +345,7 @@ Edit a résumé that has been processed by the system.
 
 ---
 
-### Hypothesis 5  
+### 3.5.5. **Hypothesis 5**  
 **Hypothesis**: The process of sending the résumé to the Magneto services is not clearly communicated and may cause uncertainty in the user.  
 **Associated Task**:  
 Send the processed résumé to Magneto.  
@@ -351,7 +360,7 @@ Send the processed résumé to Magneto.
 - Was there anything that made you hesitate or question whether it worked?
 
 ---
-### Hypothesis 6 – Mobile Version and Responsive Design  
+### 3.5.6. **Hypothesis 6 – Mobile Version and Responsive Design**  
 **Hypothesis**: The application's responsive design is effective, and the mobile experience is as clear and efficient as the desktop version.  
 **Associated Task**:  
 Test the mobile version of the application. Users must complete the same tasks as on the desktop version but using a mobile device to access and navigate the application’s functionalities (e.g., creating an account, uploading a résumé, editing, etc.).
