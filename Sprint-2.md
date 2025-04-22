@@ -71,7 +71,59 @@ HireLens will offer a well-documented API for external platforms (e.g., ATS syst
 
 * **Community Manager:** Manages social media presence and new user engagement.
 
-### 1.1.3. Pricing Strategy
+### 1.1.3. 💰 Pricing Strategy
+The pricing strategy is designed to be flexible and accessible to different client segments while remaining competitive in the market. We propose a two-phase model, adaptable to both early-stage growth and future expansion.
+
+#### 1.1.3.1. 🧩 Phase 1: Modular Service Pricing – API vs. Full Integration
+As a growing company, HireLens will initially offer two distinct service options to provide flexibility for different client profiles:
+
+🗄️ **API Access Only**
+
+**Description:** Clients can purchase direct access to the core API, which performs OCR on handwritten resumes and outputs the extracted data in JSON format.
+
+**Target Audience:** Tech-savvy companies, HR platforms, or developers with internal teams capable of adapting and integrating the API themselves.
+
+**Benefits:**
+
+* Lower cost.
+
+* Greater control over implementation.
+
+**Limitations:**
+
+* Requires technical expertise on the client side.
+
+* No customization or support for integration provided.
+
+🛠️ **API + Custom Integration Service**
+
+**Description:** HireLens will not only provide the API but also offer a tailored integration service that adapts our technology to the client’s platform or workflow.
+
+Target Audience: Non-technical HR departments, small firms, or clients who want a plug-and-play experience.
+
+**Benefits:**
+
+* Turnkey solution.
+
+* Technical support and onboarding provided.
+
+**Limitations:**
+
+* Higher cost due to the development and support efforts.
+
+* Longer implementation timelines depending on system complexity.
+
+#### 1.1.3.2. 📈 Phase 2: Growth-Based Transition to Freemium Model
+
+If HireLens gains traction and establishes a significant user base, we plan to adopt a Freemium SaaS model that will allow greater accessibility and recurring revenue.
+
+* 1️⃣ **Free Tier:** Limited document processing (e.g., 10 resumes/month) — ideal for individual recruiters or testing purposes.
+
+* 2️⃣ **Starter Tier:** ~$9.99/month for up to 50 documents.
+
+* 3️⃣ **Business Tier:** ~$49.99/month for 500 documents and basic API access.
+
+* 4️⃣ **Enterprise Tier:** Custom pricing with unlimited access, advanced features, analytics, and priority support.
 
 ## 1.2.💲Finance
 ### 1.2.1. Financial Projections
