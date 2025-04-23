@@ -126,9 +126,25 @@ If HireLens gains traction and establishes a significant user base, we plan to a
 * 4️⃣ **Enterprise Tier:** Custom pricing with unlimited access, advanced features, analytics, and priority support.
 
 ## 1.2.💲Finance
-### 1.2.1. Financial Projections
+### 1.2.1. 📊 Financial Projections
+HireLens' financial projections are geared toward covering the initial development stage, launching the product to market, and progressively scaling with a hybrid revenue model.
 
 ### 1.2.1.1. Pre-operation Budget
+
+| CATEGORIES                                 | SOURCES                                                                 | SORUCES | TOTAL |
+|-------------------------------------------|-------------------------------------------------------------------------|--------|---------|
+|                                           | **Own (HireLens team)**                                            | **Other sources (Magneto/University)** |        |     |
+| Personnel                                 |                                                                         |                                |        |  |
+| Equipment                                 |                                                                         |                                |        |  |
+| Software                                  |                                                                         |                                |        |   |
+| Materials                              |                                                                         |                                |        |   |
+| Field Trips                              |                                                                         |                                |        |    |
+| Bibliographic Material                  |                                                                         |                                |        |    |
+| Publications, Patents or Software Registry|                                                                         |                                |        |    |
+| Technical Services                        |                                                                         |                                |        |    |
+| Travel                                   |                                                                         |                                |        |     |
+| **TOTAL**                                 |                                                                         |                                |        |     |
+
 
 ### 1.2.1.2. First Year of Operation
 
@@ -150,24 +166,23 @@ If HireLens gains traction and establishes a significant user base, we plan to a
 
 ### 1.2.2.1. Pre-operation Budget
 
-| CATEGORIES                                 | SOURCES                                                                 | TOTAL |
-|-------------------------------------------|-------------------------------------------------------------------------|--------|
-|                                           | **Own (entrepreneurial team)**                                             | **Other sources (specify which)** |        |
-| Personnel                                 |                                                                         |                                |        |
-| Equipment                                 |                                                                         |                                |        |
-| Software                                  |                                                                         |                                |        |
-| Materials                              |                                                                         |                                |        |
-| Field Trips                              |                                                                         |                                |        |
-| Bibliographic Material                  |                                                                         |                                |        |
-| Publications, Patents or Software Registry|                                                                         |                                |        |
-| Technical Services                        |                                                                         |                                |        |
-| Travel                                   |                                                                         |                                |        |
-| **TOTAL**                                 |                                                                         |                                |        |
+| CATEGORIES                                 | SOURCES                                                                 | SORUCES | TOTAL |
+|-------------------------------------------|-------------------------------------------------------------------------|--------|---------|
+|                                           | **Own (HireLens team)**                                             | **Other sources (Magneto/University)** |        |     |
+| Personnel                                 |                                                                         |                                |        |  |
+| Equipment                                 |                                                                         |                                |        |  |
+| Software                                  |                                                                         |                                |        |   |
+| Materials                              |                                                                         |                                |        |   |
+| Field Trips                              |                                                                         |                                |        |    |
+| Bibliographic Material                  |                                                                         |                                |        |    |
+| Publications, Patents or Software Registry|                                                                         |                                |        |    |
+| Technical Services                        |                                                                         |                                |        |    |
+| Travel                                   |                                                                         |                                |        |     |
+| **TOTAL**                                 |                                                                         |                                |        |     |
 
 
 ### 1.2.2.2. Operation Budget
 
-### 1.2.2.2.
 
 # 2. Automatic Software Testing
 
