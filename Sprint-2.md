@@ -316,7 +316,7 @@ In the early stages, we faced several challenges:
 - Low coverage in critical functionalities (such as image processing)
 - Configuration issues with external services
 
-![Initial phase tests image]()
+![WhatsApp Image 2025-04-22 at 7 00 54 PM](https://github.com/user-attachments/assets/405db712-678e-4adf-965c-909befb842d8)
 
 ### 2.4.2. Intermediate Phase
 
@@ -325,7 +325,7 @@ As development progressed:
 - We improved functionality implementations
 - We increased code coverage
 
-![Intermediate phase tests image]()
+![WhatsApp Image 2025-04-22 at 7 46 19 PM](https://github.com/user-attachments/assets/4e68447c-b045-412a-947e-2060dae8ddfb)
 
 ### 2.4.3. Final Phase
 
@@ -335,7 +335,7 @@ In the final project stage:
 - We added more test cases for core functionalities
 - We achieved a high percentage of successful tests
 
-![Final phase tests image]()
+![WhatsApp Image 2025-04-22 at 7 57 43 PM](https://github.com/user-attachments/assets/e923fafb-f3fb-483c-b75b-818884fc4018)
 
 ## 2.5. Final Test Statistics
 
@@ -352,7 +352,7 @@ By the end of the project, we achieved a robust test implementation:
 
 - **Code coverage**: Approximately 80% for core functionalities
 
-![Final statistics image]()
+![image (1)](https://github.com/user-attachments/assets/d52517a7-47fe-4d3c-81de-cb486766ef13)
 
 ## 2.6. Test Example
 
