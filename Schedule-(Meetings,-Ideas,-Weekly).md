@@ -16,3 +16,17 @@
 |11/03/2025| **Product owner meeting:**| Presential |The Product Owner introduced the new user (Super Giros) and his specific needs.|
 
 # Sprint 2
+
+| Date        | ‎Meeting                  | URL‎  | Notes |
+|-------------|---------------------------|-------|-------|
+| 18/03/2025  | **Team Meeting:**         | Presential | The team planned the new sprint backlog. Tasks related to the Super Giros user flow were assigned.|
+| 07/04/2025  | **Team Meeting:**         | Presential | Each member shared their progress. A problem with CV formatting inconsistencies was discussed. A new preprocessing strategy was proposed. |
+| 14/04/2025  | **Product owner meeting:**| [Product Owner Meeting]() | |
+| 15/04/2025  | **Team Meeting:**         | Presential | The progress of each member was discussed, then we discussed a problem that was arising in the delivery of JSON by the API, and Carlos Mazo was selected to resolve it. |
+| 18/04/2025  | **Team Meeting:**         | Presential | API preprocessing updates were tested. We discussed how to manage CVs in the web application, and finally, roles were organized to complete this Sprint's delivery. |
+| 21/04/2025  | **Product owner meeting:**| [Product Owner Meeting]() | We spoke with the Product Owner about what we've done for this sprint and the testing we've done on the API and Web Application. He suggested using Minerva-format resumes for future testing. |
+| 22/04/2025  | **Team Meeting:**         | Presential | The team prepared the sprint review. Tasks were finalized and documentation was updated for the presentation. |
+
+---
+
+¿Quieres que lo pase a formato tabla Markdown también para usarlo en un documento?
