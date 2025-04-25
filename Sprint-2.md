@@ -183,20 +183,14 @@ HireLens' financial projections are geared toward covering the initial developme
 
 ### 1.2.2.2. Operation Budget
 
-| CATEGORIES                                 | SOURCES                                                                 | SORUCES | TOTAL |
-|-------------------------------------------|-------------------------------------------------------------------------|--------|---------|
-|                                           | **Own (HireLens team)**                                            | **Other sources (Magneto/University)** |        |     |
-| Personnel                                 |                                                                         |                                |        |  |
-| Equipment                                 |                                                                         |                                |        |  |
-| Software                                  |                                                                         |                                |        |   |
-| Materials                              |                                                                         |                                |        |   |
-| Field Trips                              |                                                                         |                                |        |    |
-| Bibliographic Material                  |                                                                         |                                |        |    |
-| Publications, Patents or Software Registry|                                                                         |                                |        |    |
-| Technical Services                        |                                                                         |                                |        |    |
-| Travel                                   |                                                                         |                                |        |     |
-| **TOTAL**                                 |                                                                         |                                |        |     |
-
+| Fixed Costs (Heading)                | Month Value                    |
+|--------------------------------------|--------------------------------|
+|                                      |                                |
+|                                      |                                |
+|                                      |                                |
+|                                      |                                |
+|                                      |                                |
+|                                      |                                |
 
 
 # 2. Automatic Software Testing
