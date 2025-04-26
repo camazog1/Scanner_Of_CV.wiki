@@ -183,14 +183,17 @@ HireLens' financial projections are geared toward covering the initial developme
 
 ### 1.2.2.2. Operation Budget
 
-| Fixed Costs (Heading)                | Month Value                    |
+| Fixed Costs (Heading)                | Month Value (USD)                   |
 |--------------------------------------|--------------------------------|
-|                                      |                                |
-|                                      |                                |
-|                                      |                                |
-|                                      |                                |
-|                                      |                                |
-|                                      |                                |
+| Backend developer salary (x6)          | $ 9.000                               |
+| UI/UX designer salary (x3)             | $ 3.000                               |
+| Hosting and cloud services                             | $ 1.000                               |
+| Software licenses and external APIs                                     | $ 500                               |
+| Basic advertising and social media                                     | $ 200                               |
+| Legal and accounting costs                                     | $ 200                               |
+| Coworking or office rental                                    | $ 1.000                              |
+|                                     |                               |
+| TOTAL                                    |                            |
 
 
 # 2. Automatic Software Testing
