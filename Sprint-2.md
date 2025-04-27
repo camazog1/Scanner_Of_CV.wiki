@@ -161,8 +161,35 @@ HireLens' financial projections are geared toward covering the initial developme
 |                             |                                                |                 |         
 | **TOTAL COP**                   |                                                | **$ 79'375.800 COP**|
 
+### 1.2.1.2. ⚙️ Operation Budget
 
-### 1.2.1.2. 🦾 First Year of Operation
+* **Fixed Costs:**
+
+Fixed Costs | Monthly Value (USD) | Description
+-- | -- | --
+Backend developer salary (x6) | $9.000 | Compensation for six backend developers which build and do maintenance to the core AI algorithms, database structure, API development, etc; for the HireLens platform.
+UI/UX designer salary (x3) | $3.600 | Salaries for three UI/UX designers who create the user interface, develop the user experience flow, design visual elements, and ensure the platform is intuitive and accessible across devices.
+Hosting and cloud services | $1.500 | Expenses for cloud infrastructure, servers, data storage and computing resources required to host the HireLens application, process API calls, and maintain optimal performance.
+Software licenses and external APIs | $1,000 | Costs for third-party software, development tools, libraries, frameworks, and external API services needed for development, testing, and integration with other platforms.
+Basic advertising and social media | $500 | Budget for digital marketing campaigns, content creation, social media presence, and promotional activities.
+Legal and accounting costs | $1.500 | Expenses for legal services (contract reviews, terms of service, privacy policies, intellectual property protection).
+Coworking or office rental | $2.000 | Cost for physical workspace, including utilities, internet, and basic office amenities for the development and business teams.
+**TOTAL:** | 19.100 USD
+
+* **Variable Costs:**
+
+
+Variable Costs (per consumer) | Value (USD) | Description
+-- | -- | --
+Incremental CV Parsing API | $0.30 | Cost incurred each time a consumer's CV is processed through the parsing API, which extracts relevant information and formats it for the HireLens system.
+Additional Storage for Processed CVs | $0.30 | Storage costs for maintaining each processed CV in the cloud database, including backups and secure access.
+Digital Payment Fees | $0.05 | Transaction fees charged by payment processors for each subscription or service payment received.
+Personalized Technical Support | $0.50 | Cost of providing customized technical assistance and user support on a per-consumer.
+Automated Emails/Notifications | $0.10 | Cost of sending automated communications, alerts, status updates, and other notifications to users through email or app notifications.
+**TOTAL:* | $1.35 | 
+
+
+### 1.2.1.3. 🦾 First Year of Operation
 
 **Type of product or service to be offered and sales value per unit or customer:**
 
@@ -206,7 +233,7 @@ TOTAL: | -$1,050 | -$500 | $-25 | $250 | $1.550 | $4.800 USD |
 
 $4.800 USD -> (20'375.000 COP)
 
-### 1.2.1.3. ⚖️ Balance and Break-even Point
+### 1.2.1.4. ⚖️ Balance and Break-even Point
 
 ![Image](https://github.com/user-attachments/assets/660ca4b1-9ed8-4439-a9d4-1819571b4c00)
 
@@ -281,7 +308,9 @@ Personalized Technical Support | $0.50 | Cost of providing customized technical 
 Automated Emails/Notifications | $0.10 | Cost of sending automated communications, alerts, status updates, and other notifications to users through email or app notifications.
 **TOTAL:* | $1.35 | 
 
+**Hole Business Plan**
 
+https://github.com/camazog1/Scanner_Of_CV/wiki/Business-Plan
 
 
 # 2. Automatic Software Testing
