@@ -1,10 +1,10 @@
-# 1. 📢 Business Plan
+# 1.  Business Plan
 
 **Sprint 1 Business Plan**
 
 https://github.com/camazog1/Scanner_Of_CV/wiki/Sprint-1#2-business-plan
 
-## 1.1. Marketing and Sales Strategy
+## 1.1. 📢 Marketing and Sales Strategy
 ### 1.1.1. 📢 Marketing Plan
 
 The objective of the marketing plan is to position HireLens as an innovative and reliable tool for digitizing handwritten resumes and extracting structured information for recruitment processes. A multichannel strategy will be used, targeting primarily HR companies, freelance recruiters, and job platforms. We will also focus our attention on providing an accessible, easy interface for companies of all types.
