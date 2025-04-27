@@ -175,7 +175,7 @@ HireLens Enterprise Membership | $199 monthly (approx.) | Complete platform solu
 
 **Projection in the first year of operation:**
 
-First six Months:**
+* **First six Months:**
 
  |Month | 1 | 2 | 3 | 4 | 5 | 6 | 
 |------------------- | -- | -- | -- | -- | -- | -- | 
@@ -187,7 +187,7 @@ First six Months:**
 |Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |   |   |   |   |   |  | 
 |**TOTAL:** | -$2,000 | -$1,900 | -$1,800 | -$1,700 | -$1,600 | -$1,400 | 
 
-**Last six Months:**
+* **Last six Months:**
 
  |Month | 7 | 8 | 9 | 10 | 11 | 12|
 |------------------- | -- | -- | -- | -- | -- | -- | 
