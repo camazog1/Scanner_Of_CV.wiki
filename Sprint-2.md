@@ -129,35 +129,62 @@ If HireLens gains traction and establishes a significant user base, we plan to a
 ### 1.2.1. 📊 Financial Projections
 HireLens' financial projections are geared toward covering the initial development stage, launching the product to market, and progressively scaling with a hybrid revenue model.
 
-### 1.2.1.1. Pre-operation Budget
+### 1.2.1.1. 🔙 Pre-operation Budget
 
-| CATEGORIES                                 | SOURCES                                                                 | SORUCES | TOTAL |
-|-------------------------------------------|-------------------------------------------------------------------------|--------|---------|
-|                                           | **Own (HireLens team)**                                            | **Other sources (Magneto/University)** |        |     |
-| Personnel                                 |                                                                         |                                |        |  |
-| Equipment                                 |                                                                         |                                |        |  |
-| Software                                  |                                                                         |                                |        |   |
-| Materials                              |                                                                         |                                |        |   |
-| Field Trips                              |                                                                         |                                |        |    |
-| Bibliographic Material                  |                                                                         |                                |        |    |
-| Publications, Patents or Software Registry|                                                                         |                                |        |    |
-| Technical Services                        |                                                                         |                                |        |    |
-| Travel                                   |                                                                         |                                |        |     |
-| **TOTAL**                                 |                                                                         |                                |        |     |
+| CATEGORIES                  | SOURCES                                        | TOTAL (USD)     |
+|-----------------------------|------------------------------------------------|-----------------|   
+| **Personnel**               |                                                |                 |
+| Cost of salaries or compensations (x5) for HireLens team members and advisory support from Magneto.                            | Own (HireLens team) and Magneto                | $ 7.500         |    
+| **Equipment**               |                                                |                 |
+| Hardware devices needed for the development and testing of the API and platform application.                           | Own (HireLens team) and Magneto                | $ 3.000         |
+| **Software**                |                                                |                 |
+|  Licenses for development tools (FastAPI, Cloud Vision API, Deepseek), design software, and productivity applications.                           | Own (HireLens team) and Magneto                | $ 2.000         |
+| **Materials**               |                                                |                 | 
+| Physical materials necessary for workshops such as CVs printed and paper.                            | Own (HireLens team) and Magneto                | $ 500           | 
+| **Field Trips**             |                                                |                 |
+| Transportation and minor expenses for meetings and discovery activities with Magneto.                          | Own (HireLens team) and Magneto                | $ 100           | 
+| **Bibliographic Material**  |                                                |                 |
+|  Market research reports related to OCR, NLP, and recruitment technologies.                           | Own (HireLens team) and Magneto                | $ 300         | 
+| **Publications, Patents or Software Registry** |                             |                 |  
+| Registration of intellectual property rights, software copyrights, and costs associated with legal filings to protect HireLens technology.                           | Own (HireLens team) and Magneto                | $ 3.500         |                                                                                 
+| **Technical Services**      |                                                |                 |
+| External technical consulting, expert services necessary for system optimization, security validation and maintenance                            | Own (HireLens team) and Magneto                | $ 1.000         |  
+| **Travel**                  |                                                |                 |   
+| Travel expenses related to attending innovation events, recruitment fairs, or potential partners, advisors, and initial customer relevant to the project.                            | Own (HireLens team) and Magneto                | $ 800           |        
+|                             |                                                |                 |             
+| **TOTAL USD**                   |                                                |  **$ 18.700 USD**   |
+|                             |                                                |                 |         
+| **TOTAL COP**                   |                                                | **$ 79'375.800 COP**|
 
 
-### 1.2.1.2. First Year of Operation
+### 1.2.1.2. 🦾 First Year of Operation
 
 **Type of product or service to be offered and sales value per unit or customer:**
 
+
+Product or Service | Value per Unit or Client | Description
+-- | -- | --
+HireLens API (package of 50 calls) | $10 | Access to HireLens AI capabilities through direct API integration. Each package includes 50 API calls that can be used for resume scanning, candidate evaluation, or other HR automation functions. Ideal for companies with existing HR systems wanting to add AI capabilities.
+Individual HireLens API license per company | $199 monthly (approx.) | Unlimited API access for a single company with reasonable usage limits. This license allows organizations to fully integrate HireLens capabilities into their existing workflows and systems without worrying about per-call costs.
+Custom integration service | $30 per hour (approx.) | Professional services provided by the HireLens technical team to help integrate the platform with existing HR systems, ATS platforms, or company workflows. Includes one training session and personalized implementation support. Additional training sessions available for purchase.
+HireLens Freemium Membership | Free (with limited features) | Basic access to the HireLens platform with limited functionality. Includes a restricted number of candidate evaluations per month and basic reporting. Perfect for small businesses or those wanting to test the platform before committing.
+HireLens Premium Membership | $39 monthly (approx.) | Full access to the standard HireLens platform including AI-powered resume screening, candidate matching, interview question generation, and basic analytics. Suitable for small to medium-sized businesses with regular hiring needs.
+HireLens Business Membership | $89 monthly (approx.) | Enhanced platform access with additional features such as advanced analytics, team collaboration tools, custom evaluation criteria, and priority support. Designed for growing businesses with dedicated HR departments.
+HireLens Enterprise Membership | $199 monthly (approx.) | Complete platform solution with unlimited users, dedicated account management, advanced security features, custom integrations, white-labeling options, and comprehensive analytics and reporting. Tailored for large organizations with complex hiring processes.
+
+
 **Projection in the first year of operation:**
 
-| Month                        | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|-----------------------------|---|---|---|---|---|---|---|---|---|----|----|----|
-| Estimated clients or sales  |   |   |   |   |   |   |   |   |   |    |    |    |
-| Revenue                     |   |   |   |   |   |   |   |   |   |    |    |    |
-| Expenses                    |   |   |   |   |   |   |   |   |   |    |    |    |
-| **TOTAL**                       |   |   |   |   |   |   |   |   |   |    |    |    |
+Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+**Estimated clients or sales:** | 2 | 3 | 4 | 5 | 6 | 8 | 12 | 18 | 25 | 35 | 45 | 60
+Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |   |   |   |   |   |   |  
+**Revenue:** | $200 | $300 | $400 | $500 | $600 | $800 | $1,200 | $1,800 | $2,500 | $3,500 | $4,500 | $6,000
+Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |   |   |   |   |   |  
+**Expenses:** | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200
+Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |   |   |   |   |   |  
+**TOTAL:** | -$2,000 | -$1,900 | -$1,800 | -$1,700 | -$1,600 | -$1,400 | -$1,000 | -$400 | $300 | $1,300 | $2,300 | $3,800
+
 
 
 ### 1.2.1.3. Balance and Break-even Point
@@ -166,19 +193,30 @@ HireLens' financial projections are geared toward covering the initial developme
 
 ### 1.2.2.1. Pre-operation Budget
 
-| CATEGORIES                                 | SOURCES                                                                 | SORUCES | TOTAL |
-|-------------------------------------------|-------------------------------------------------------------------------|--------|---------|
-|                                           | **Own (HireLens team)**                                             | **Other sources (Magneto/University)** |        |     |
-| Personnel                                 |                                                                         |                                |        |  |
-| Equipment                                 |                                                                         |                                |        |  |
-| Software                                  |                                                                         |                                |        |   |
-| Materials                              |                                                                         |                                |        |   |
-| Field Trips                              |                                                                         |                                |        |    |
-| Bibliographic Material                  |                                                                         |                                |        |    |
-| Publications, Patents or Software Registry|                                                                         |                                |        |    |
-| Technical Services                        |                                                                         |                                |        |    |
-| Travel                                   |                                                                         |                                |        |     |
-| **TOTAL**                                 |                                                                         |                                |        |     |
+| CATEGORIES                  | SOURCES                                        | TOTAL (USD)     |
+|-----------------------------|------------------------------------------------|-----------------|   
+| **Personnel**               |                                                |                 |
+| Cost of salaries or compensations (x5) for HireLens team members and advisory support from Magneto.                            | Own (HireLens team) and Magneto                | $ 7.500         |    
+| **Equipment**               |                                                |                 |
+| Hardware devices needed for the development and testing of the API and platform application.                           | Own (HireLens team) and Magneto                | $ 3.000         |
+| **Software**                |                                                |                 |
+|  Licenses for development tools (FastAPI, Cloud Vision API, Deepseek), design software, and productivity applications.                           | Own (HireLens team) and Magneto                | $ 2.000         |
+| **Materials**               |                                                |                 | 
+| Physical materials necessary for workshops such as CVs printed and paper.                            | Own (HireLens team) and Magneto                | $ 500           | 
+| **Field Trips**             |                                                |                 |
+| Transportation and minor expenses for meetings and discovery activities with Magneto.                          | Own (HireLens team) and Magneto                | $ 100           | 
+| **Bibliographic Material**  |                                                |                 |
+|  Market research reports related to OCR, NLP, and recruitment technologies.                           | Own (HireLens team) and Magneto                | $ 300         | 
+| **Publications, Patents or Software Registry** |                             |                 |  
+| Registration of intellectual property rights, software copyrights, and costs associated with legal filings to protect HireLens technology.                           | Own (HireLens team) and Magneto                | $ 3.500         |                                                                                 
+| **Technical Services**      |                                                |                 |
+| External technical consulting, expert services necessary for system optimization, security validation and maintenance                            | Own (HireLens team) and Magneto                | $ 1.000         |  
+| **Travel**                  |                                                |                 |   
+| Travel expenses related to attending innovation events, recruitment fairs, or potential partners, advisors, and initial customer relevant to the project.                            | Own (HireLens team) and Magneto                | $ 800           |        
+|                             |                                                |                 |             
+| **TOTAL USD**                   |                                                |  **$ 18.700 USD**   |
+|                             |                                                |                 |         
+| **TOTAL COP**                   |                                                | **$ 79'375.800 COP**|
 
 
 ### 1.2.2.2. Operation Budget
@@ -730,3 +768,11 @@ Test the mobile version of the application. Users must complete the same tasks a
 
 **Additional Instructions**:  
 At least 3 participants should test the mobile version to evaluate usability across different screen sizes. 
+
+4. References
+
+* https://www.dolar-colombia.com
+
+* https://www.pcware.com.co/portatiles/8-gb-ram?srsltid=AfmBOoobG0telBVN8e9J3deLYFJVWUmyJRuUmPCEXK65CAmACpposdaC
+
+* https://www.2x3.cl/p/precios-desarrollo-web#:~:text=¿Cuánto%20Cuesta%20Desarrollar%20un%20Sitio%20Web?&text=El%20precio%20promedio%20para%20los,entre%20los%20$250.000%20y%20$1.000.
