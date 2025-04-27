@@ -6,6 +6,7 @@ https://github.com/camazog1/Scanner_Of_CV/wiki/Sprint-1#2-business-plan
 
 ## 1.1. Marketing and Sales Strategy
 ### 1.1.1. 📢 Marketing Plan
+
 The objective of the marketing plan is to position HireLens as an innovative and reliable tool for digitizing handwritten resumes and extracting structured information for recruitment processes. A multichannel strategy will be used, targeting primarily HR companies, freelance recruiters, and job platforms. We will also focus our attention on providing an accessible, easy interface for companies of all types.
 
 #### 1.1.1.1. Target Audience
@@ -26,7 +27,7 @@ The objective of the marketing plan is to position HireLens as an innovative and
 
 * **SEO & SEM:** Optimizing the HireLens landing page and running paid campaigns via Google Ads and LinkedIn Ads.
 
-* **Email Marketing:** Automated campaigns targeting segmented mailing lists (e.g., HR firms).
+* **Email Marketing:** Automated campaigns targeting segmented mailing lists (focused on HR firms).
 
 **b. Content Marketing:**
 
@@ -34,13 +35,13 @@ The objective of the marketing plan is to position HireLens as an innovative and
 
 * Real user case studies demonstrating HireLens' impact.
 
-* Webinars with HR and tech experts.
+* Forums with HR and tech experts.
 
-**c. Event Participation:**
+**c. Events Participations:**
 
 * Attending tech and HR fairs such as ExpoCapital Humano or Talent Summit.
 
-* Presenting at university innovation events or startup accelerators.
+* Presenting at university innovation events or startup accelerators (EAFIT Enviorement: such as Nodo, Expogerenciar, Coin).
 
 
 ### 1.1.2. 💼 Sales and Distribution
@@ -51,11 +52,15 @@ HireLens will use a hybrid sales strategy, combining direct sales, software-as-a
 
 HireLens will be offered as a SaaS product, accessible via web browsers. Users will be able to register and use a free version with limits.
 
-**b. API Integrations:**
+**b. API Calls:**
 
-HireLens will offer a well-documented API for external platforms (e.g., ATS systems or job portals) to integrate our core functionality.
+Allow users, whether companies or individuals, to access API calls and charge for making a certain number of these calls.
 
-**c. Strategic Partnerships:**
+**c. API Integrations:**
+
+HireLens will offer a well-documented API for external platforms (ATS systems or job portals) to integrate our core functionality.
+
+**d. Strategic Partnerships:**
 
 * With HR consulting firms.
 
@@ -117,11 +122,11 @@ Target Audience: Non-technical HR departments, small firms, or clients who want 
 
 If HireLens gains traction and establishes a significant user base, we plan to adopt a Freemium SaaS model that will allow greater accessibility and recurring revenue.
 
-* 1️⃣ **Free Tier:** Limited document processing (e.g., 10 resumes/month) — ideal for individual recruiters or testing purposes.
+* 1️⃣ **Free Tier:** Limited document processing (10 resumes/month) — ideal for individual recruiters or testing purposes.
 
-* 2️⃣ **Starter Tier:** ~$9.99/month for up to 50 documents.
+* 2️⃣ **Starter Tier:** ~$39.99/month for up to 50 documents.
 
-* 3️⃣ **Business Tier:** ~$49.99/month for 500 documents and basic API access.
+* 3️⃣ **Business Tier:** ~$89.99/month for 500 documents and basic API access.
 
 * 4️⃣ **Enterprise Tier:** Custom pricing with unlimited access, advanced features, analytics, and priority support.
 
@@ -183,22 +188,11 @@ HireLens Enterprise Membership | $199 monthly (approx.) | Complete platform solu
 |Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |   |   |   |   |   |   |  |
 |**Revenue:** | $200 | $300 | $400 | $500 | $600 | $800 | 
 |Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |   |   |   |   |   | |  
-|**Expenses:** | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | 
+|**Expenses:** | $2.200 | $2.200 | $2.200 | $2.200 | $2.200 | $2.200 | 
 |Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |   |   |   |   |   |  | 
-|**TOTAL:** | -$2,000 | -$1,900 | -$1,800 | -$1,700 | -$1,600 | -$1,400 | 
+|**TOTAL:** | -$2.900 | -$1.900 | -$1.800 | -$1.700 | -$1.600 | -$1.400 | 
 
 * **Last six Months:**
-
- |Month | 7 | 8 | 9 | 10 | 11 | 12|
-|------------------- | -- | -- | -- | -- | -- | -- | 
-|**Estimated clients or sales:** | 12 | 18 | 25 | 35 | 45 | 60|
-|Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |    |
-|**Revenue:** |   $1,200 | $1,800 | $2,500 | $3,500 | $4,500 | $6,000|
-|Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |    
-|**Expenses:** | $2,000 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200|
-|Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |    
-|**TOTAL:** |   -$1,000 | -$400 | $300 | $1,300 | $2,300 | $3,800|
-
 
 Month | 7 | 8 | 9 | 10 | 11 | 12
 -- | -- | -- | -- | -- | -- | --
@@ -208,10 +202,11 @@ Revenue: | $1.950 | $2.500 | $2.975 | $3.250 | $4.750 | $8.000
 Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |  
 Expenses: | $3.000 | $3.000 | $3.000 | $3.000 | $3.200 | $3.200
 Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |  
-TOTAL: | -$1,050 | -$500 | $-25 | $250 | $1.550 | $4.800|
+TOTAL: | -$1,050 | -$500 | $-25 | $250 | $1.550 | $4.800 USD |
 
+$4.800 USD -> (20'375.000 COP)
 
-### 1.2.1.3. Balance and Break-even Point
+### 1.2.1.3. ⚖️ Balance and Break-even Point
 
 ![Image](https://github.com/user-attachments/assets/660ca4b1-9ed8-4439-a9d4-1819571b4c00)
 
@@ -229,7 +224,7 @@ The adjusted projection shows significantly higher revenue in the final quarter,
 
 Despite positive monthly profitability in later months, the annual cumulative balance remains negative, indicating HireLens will require additional funding to cover first-year losses. 
 
-### 1.2.2. Financing Needs
+### 1.2.2.💸 Financing Needs
 
 ### 1.2.2.1. Pre-operation Budget
 
@@ -259,19 +254,34 @@ Despite positive monthly profitability in later months, the annual cumulative ba
 | **TOTAL COP**                   |                                                | **$ 79'375.800 COP**|
 
 
-### 1.2.2.2. Operation Budget
+### 1.2.2.2. ⚙️ Operation Budget
 
-| Fixed Costs (Heading)                | Month Value (USD)                   |
-|--------------------------------------|--------------------------------|
-| Backend developer salary (x6)          | $ 9.000                               |
-| UI/UX designer salary (x3)             | $ 3.000                               |
-| Hosting and cloud services                             | $ 1.000                               |
-| Software licenses and external APIs                                     | $ 500                               |
-| Basic advertising and social media                                     | $ 200                               |
-| Legal and accounting costs                                     | $ 200                               |
-| Coworking or office rental                                    | $ 1.000                              |
-|                                     |                               |
-| TOTAL                                    |                            |
+* **Fixed Costs:**
+
+Fixed Costs | Monthly Value (USD) | Description
+-- | -- | --
+Backend developer salary (x6) | $9.000 | Compensation for six backend developers which build and do maintenance to the core AI algorithms, database structure, API development, etc; for the HireLens platform.
+UI/UX designer salary (x3) | $3.600 | Salaries for three UI/UX designers who create the user interface, develop the user experience flow, design visual elements, and ensure the platform is intuitive and accessible across devices.
+Hosting and cloud services | $1.500 | Expenses for cloud infrastructure, servers, data storage and computing resources required to host the HireLens application, process API calls, and maintain optimal performance.
+Software licenses and external APIs | $1,000 | Costs for third-party software, development tools, libraries, frameworks, and external API services needed for development, testing, and integration with other platforms.
+Basic advertising and social media | $500 | Budget for digital marketing campaigns, content creation, social media presence, and promotional activities.
+Legal and accounting costs | $1.500 | Expenses for legal services (contract reviews, terms of service, privacy policies, intellectual property protection).
+Coworking or office rental | $2.000 | Cost for physical workspace, including utilities, internet, and basic office amenities for the development and business teams.
+**TOTAL:** | 19.100 USD
+
+* **Variable Costs:**
+
+
+Variable Costs (per consumer) | Value (USD) | Description
+-- | -- | --
+Incremental CV Parsing API | $0.30 | Cost incurred each time a consumer's CV is processed through the parsing API, which extracts relevant information and formats it for the HireLens system.
+Additional Storage for Processed CVs | $0.30 | Storage costs for maintaining each processed CV in the cloud database, including backups and secure access.
+Digital Payment Fees | $0.05 | Transaction fees charged by payment processors for each subscription or service payment received.
+Personalized Technical Support | $0.50 | Cost of providing customized technical assistance and user support on a per-consumer.
+Automated Emails/Notifications | $0.10 | Cost of sending automated communications, alerts, status updates, and other notifications to users through email or app notifications.
+**TOTAL:* | $1.35 | 
+
+
 
 
 # 2. Automatic Software Testing
@@ -552,8 +562,6 @@ Once these areas are polished, the tests can be fully integrated into the CI/CD 
 
 # 3. Usability Testing Protocol
 
-**HIRELENS**
-
 ## 3.1. Main Objective
 
 Evaluate the usability of the web application to ensure an effective, efficient, and satisfying experience for end users.
@@ -818,3 +826,7 @@ At least 3 participants should test the mobile version to evaluate usability acr
 * https://www.2x3.cl/p/precios-desarrollo-web#:~:text=¿Cuánto%20Cuesta%20Desarrollar%20un%20Sitio%20Web?&text=El%20precio%20promedio%20para%20los,entre%20los%20$250.000%20y%20$1.000.
 
 * https://claude.ai/public/artifacts/306cd2ad-1b1b-457e-9309-e7eed1c7d694 
+
+* https://aws.amazon.com/es/ec2/pricing/
+
+
