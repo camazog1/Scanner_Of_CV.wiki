@@ -846,7 +846,7 @@ Test the mobile version of the application. Users must complete the same tasks a
 **Additional Instructions**:  
 At least 3 participants should test the mobile version to evaluate usability across different screen sizes. 
 
-4. References
+# 4. References
 
 * https://www.dolar-colombia.com
 
@@ -858,4 +858,15 @@ At least 3 participants should test the mobile version to evaluate usability acr
 
 * https://aws.amazon.com/es/ec2/pricing/
 
+* https://www.santander.com/es/stories/que-es-una-startup
+
+* https://www.incibe.es/emprendimiento/publicaciones/blog/diferencias-entre-una-start-y-una-empresa-tradicional
+
+* https://www.linkedin.com/pulse/cómo-impulsar-tu-estrategia-de-marketing-b2b-con-rozalén-srta-kpi-?originalSubdomain=es
+
+* https://expocapitalhumano.pe/hrtechday.html
+
+* https://trabajo.pr.gov/talentoinfinito/
+
+* https://es.nodoeafit.com
 
