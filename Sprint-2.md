@@ -175,15 +175,29 @@ HireLens Enterprise Membership | $199 monthly (approx.) | Complete platform solu
 
 **Projection in the first year of operation:**
 
-|Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12|
-|------------------- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --|
-**Estimated clients or sales:** | 2 | 3 | 4 | 5 | 6 | 8 | 12 | 18 | 25 | 35 | 45 | 60
-Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |   |   |   |   |   |   |  
-**Revenue:** | $200 | $300 | $400 | $500 | $600 | $800 | $1,200 | $1,800 | $2,500 | $3,500 | $4,500 | $6,000
-Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |   |   |   |   |   |  
-**Expenses:** | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200
-Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |   |   |   |   |   |  
-**TOTAL:** | -$2,000 | -$1,900 | -$1,800 | -$1,700 | -$1,600 | -$1,400 | -$1,000 | -$400 | $300 | $1,300 | $2,300 | $3,800
+First six Months:**
+
+ |Month | 1 | 2 | 3 | 4 | 5 | 6 | 
+|------------------- | -- | -- | -- | -- | -- | -- | 
+|**Estimated clients or sales:** | 2 | 3 | 4 | 5 | 6 | 8 |
+|Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |   |   |   |   |   |   |  |
+|**Revenue:** | $200 | $300 | $400 | $500 | $600 | $800 | 
+|Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |   |   |   |   |   | |  
+|**Expenses:** | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | 
+|Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |   |   |   |   |   |  | 
+|**TOTAL:** | -$2,000 | -$1,900 | -$1,800 | -$1,700 | -$1,600 | -$1,400 | 
+
+**Last six Months:**
+
+ |Month | 7 | 8 | 9 | 10 | 11 | 12|
+|------------------- | -- | -- | -- | -- | -- | -- | 
+|**Estimated clients or sales:** | 12 | 18 | 25 | 35 | 45 | 60|
+|Monthly estimate of the number of clients using HireLens services during the first year |   |   |   |   |   |    |
+|**Revenue:** |   $1,200 | $1,800 | $2,500 | $3,500 | $4,500 | $6,000|
+|Estimated monthly income based on services sold (API calls), subscription models, or licensing fees |   |   |   |   |   |   |    
+|**Expenses:** | $2,200 | $2,200 | $2,200 | $2,200 | $2,200 | $2,200|
+|Estimated monthly costs including salaries, servers, marketing, legal fees, and operational expenses |   |   |   |   |   |   |    
+|**TOTAL:** |   -$1,000 | -$400 | $300 | $1,300 | $2,300 | $3,800|
 
 
 
