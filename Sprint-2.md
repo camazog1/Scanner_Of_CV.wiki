@@ -1,4 +1,4 @@
-# 1. Business Plan
+# 1. 📢 Business Plan
 
 **Sprint 1 Business Plan**
 
