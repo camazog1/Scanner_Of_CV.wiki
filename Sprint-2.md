@@ -79,10 +79,10 @@ HireLens will offer a well-documented API for external platforms (ATS systems or
 ### 1.1.3. 💰 Pricing Strategy
 The pricing strategy is designed to be flexible and accessible to different client segments while remaining competitive in the market. We propose a two-phase model, adaptable to both early-stage growth and future expansion.
 
-#### 1.1.3.1. 🧩 Phase 1: Modular Service Pricing – API vs. Full Integration
+#### 1.1.3.1. 🧩 Phase 1: API & Full Integration
 As a growing company, HireLens will initially offer two distinct service options to provide flexibility for different client profiles:
 
-🗄️ **API Access Only**
+🗄️ **API Access Only (per API calls or full access API)**
 
 **Description:** Clients can purchase direct access to the core API, which performs OCR on handwritten resumes and outputs the extracted data in JSON format.
 
