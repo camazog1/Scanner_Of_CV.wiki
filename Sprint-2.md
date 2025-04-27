@@ -186,7 +186,7 @@ Additional Storage for Processed CVs | $0.30 | Storage costs for maintaining eac
 Digital Payment Fees | $0.05 | Transaction fees charged by payment processors for each subscription or service payment received.
 Personalized Technical Support | $0.50 | Cost of providing customized technical assistance and user support on a per-consumer.
 Automated Emails/Notifications | $0.10 | Cost of sending automated communications, alerts, status updates, and other notifications to users through email or app notifications.
-**TOTAL:* | $1.35 | 
+**TOTAL:** | $1.35 | 
 
 
 ### 1.2.1.3. 🦾 First Year of Operation
