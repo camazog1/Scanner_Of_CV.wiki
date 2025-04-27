@@ -211,17 +211,23 @@ Estimated monthly costs including salaries, servers, marketing, legal fees, and 
 TOTAL: | -$1,050 | -$500 | $-25 | $250 | $1.550 | $4.800|
 
 
-
-
 ### 1.2.1.3. Balance and Break-even Point
 
-**Key Observations:**
+![Image](https://github.com/user-attachments/assets/660ca4b1-9ed8-4439-a9d4-1819571b4c00)
 
-* **Revenue Growth:** Revenue shows exponential growth, increasing from $200 in Month 1 to $6,000 in Month 12, with significant acceleration from Month 7 onward.
+🔑 **Key Observations:**
 
-* **Client Acquisition:** Client base grows from 2 in Month 1 to 60 in Month 12, showing strong market adoption.
+*  **Delayed Monthly Break-Even Point:**
 
-* **Profitability Trend:** The company transitions from operating at a loss to generating positive monthly income starting in Month 9.
+With increased expenses in the second half of the year (from $2,200 to $3,000/$3,200), the monthly break-even point has shifted from month 9 to month 10, delaying when the company begins generating positive monthly income.
+
+* **Strong Revenue Growth in Final Quarter:**
+
+The adjusted projection shows significantly higher revenue in the final quarter, which is essential to offset the higher operational costs while maintaining a healthy financial trajectory.
+
+* **Negative Annual Cumulative Balance:**
+
+Despite positive monthly profitability in later months, the annual cumulative balance remains negative, indicating HireLens will require additional funding to cover first-year losses. 
 
 ### 1.2.2. Financing Needs
 
