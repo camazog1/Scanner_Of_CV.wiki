@@ -1,7 +1,9 @@
-# Business Plan
+# 1. Business Plan
+## 1.1. Risks and Contigencies
+## 1.1.1. Risk Analysis & Contingency Strategies
 
-# Usability Test Results
+# 2. Usability Test Results
 
-# User Manual
+# 3. User Manual
 
-# Application Deployment
+# 4. Application Deployment
