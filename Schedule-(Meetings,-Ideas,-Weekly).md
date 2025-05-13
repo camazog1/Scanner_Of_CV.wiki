@@ -28,4 +28,4 @@
 
 ---
 
-¿Quieres que lo pase a formato tabla Markdown también para usarlo en un documento?
+# Sprint 3
