@@ -3,7 +3,7 @@
 
 ### 1.1.1. Risk Analysis 
 
-Risk | Probability | Impact | Justification
+Risk | Probability | Impact | Description
 -- | -- | -- | --
 **1. OCR vendor dependency** | Medium | High | HireLens core functionality relies on external OCR APIs for document processing. Any disruption in these services would directly affect our operational capability.
 **2. Transcription inaccuracy** | High | Medium | Variable quality of submitted CVs and documents could result in poorly structured data, affecting analysis accuracy.
@@ -19,6 +19,13 @@ Risk | Probability | Impact | Justification
 For each of the identified risks, we have developed concrete action plans to mitigate their probability and/or reduce their potential impact:
 
 **1. OCR Vendor Dependency**
+
+
+Mitigation Strategies | Concrete Action Plan
+-- | --
+Multiple vendor evaluation | • Maintain contracts with at least two OCR providers simultaneously<br>• Develop an abstraction layer in our code that facilitates switching between providers<br>• Conduct quarterly quality and performance evaluations of current providers
+Internal capabilities development | • Progressively invest in R&D to develop proprietary OCR capabilities<br>• Create a specialized team to develop internal alternatives to external APIs<br>• Implement a gradual transition plan towards proprietary solutions by 2026
+
 
 **2. Transcription Inaccuracy**
 
