@@ -83,38 +83,6 @@ Talent retention | • Develop incentive plan linked to project milestones<br>�
 Knowledge redundancy | • Ensure each critical area has at least two experts<br>• Implement pair programming for core functionalities<br>• Develop cross-training program between different technical teams
 
 
-**OCR vendor dependency:**
-
-| **Risk** | **Strategy** |
-| --- | --- |
-| OCR API failures, cost or service quality changes | Evaluate multiple vendors and have alternative options ready to migrate if necessary |
-
-**Transcription accuracy:**
-
-| **Risk** | **Strategy** |
-| --- | --- |
-| Errors in conversion of hard-to-read manuscripts | Implement validations and correction rules within our API to improve data structuring |
-
-**Low initial demand:**
-
-| **Risk** | **Strategy** |
-| --- | --- |
-| Few companies interested in adopting the API in the first months | Keep operational costs low, offer free trials and customization to attract customers |
-
-**Scalability and infrastructure costs:**
-
-| **Risk** | **Strategy** |
-| --- | --- |
-| Sudden increase in users exceeding service capacity | Start with scalable cloud infrastructure and adjust according to demand |
-
-**Competition from established solutions:**
-
-| **Risk** | **Strategy** |
-| --- | --- |
-| Companies with more resources may offer similar solutions | Focus on the local market and differentiate with customization and affordable prices |
-
-### 1.1.2. Contingency Strategies
-
 ## 1.2. Conclusion - Project Viability
 
 After evaluating each aspect of the HireLens business plan—such as market research, finance, risks, and more—we reached the following conclusions about the viability of our project, and we will also provide an overall conclusion.
