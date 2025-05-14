@@ -116,6 +116,10 @@ Knowledge redundancy | • Ensure each critical area has at least two experts<br
 ### 1.1.2. Contingency Strategies
 
 ## 1.2. Conclusion - Project Viability
+
+After evaluating each aspect of the HireLens business plan—such as market research, finance, risks, and more—we reached the following conclusions about the viability of our project, and we will also provide an overall conclusion.
+
+
 ## 2. Usability Test Results 📋
 
 ### Overview
