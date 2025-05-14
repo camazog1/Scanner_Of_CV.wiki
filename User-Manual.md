@@ -1,7 +1,5 @@
 # HireLens User Manual
 
-![HireLens Logo](https://github.com/user-attachments/assets/fc886f15-af36-4f2a-bc04-a15098cc45d3)
-
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Accessing the Application](#accessing-the-application)
