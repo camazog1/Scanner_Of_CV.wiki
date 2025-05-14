@@ -39,7 +39,7 @@ When you enter HireLens, you will see the welcome screen that includes:
 - The description "Scan and digitize resumes in seconds"
 - Three options for uploading resumes
 
-![Welcome Screen](https://github.com/user-attachments/assets/fc886f15-af36-4f2a-bc04-a15098cc45d3)
+![Captura de pantalla 2025-05-14 140554](https://github.com/user-attachments/assets/669f4c37-c3b7-4965-95f9-4fd0aaee90dd)
 
 ## Resume Upload Methods
 
@@ -94,7 +94,7 @@ After uploading the resume, the system will display a preview of the document:
    - File type (PDF, JPG, etc.)
    - File size
 
-![Document Preview](https://github.com/user-attachments/assets/891d99a8-aa37-4b4f-ac71-aa53477b1968)
+![Captura de pantalla 2025-05-14 142619](https://github.com/user-attachments/assets/02dd53fa-9a46-4b97-a465-689edef2925c)
 
 ## Applicant Data Entry
 
@@ -110,9 +110,6 @@ While viewing the document, the system will automatically process the text using
 2. Verify that the extracted information is correct
 3. If necessary, edit any field by clicking on it and modifying its content
 4. Make sure all required fields are complete
-
-![Applicant Data Form](https://github.com/user-attachments/assets/891d99a8-aa37-4b4f-ac71-aa53477b1968)
-
 5. Once you have verified the data, click on the "Confirm and Process" button
 6. If you want to cancel the operation, click on "Cancel"
 
@@ -122,7 +119,7 @@ After clicking on "Confirm and Process," the system will begin processing the do
 
 1. A progress indicator will be displayed with a spinning circle and the message "Processing file, please wait..."
 
-   ![Processing File](https://github.com/user-attachments/assets/ec302f5e-75b2-4881-829a-251102eeba80)
+![Captura de pantalla 2025-05-14 142833](https://github.com/user-attachments/assets/dedc1131-f4c8-4195-ba5d-22df44c9609e)
 
 2. The system will perform the following actions:
    - Extract text from the document using OCR technology
