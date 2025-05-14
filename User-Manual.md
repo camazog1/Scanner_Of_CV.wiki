@@ -1,258 +1,254 @@
 # HireLens User Manual
 
-## Welcome to HireLens
-
-Thank you for choosing HireLens, the intelligent AI-powered recruitment assistant designed to revolutionize your hiring process. This user manual will guide you through the features and functionalities of our platform.
+![HireLens Logo](https://github.com/user-attachments/assets/fc886f15-af36-4f2a-bc04-a15098cc45d3)
 
 ## Table of Contents
+1. [Introduction](#introduction)
+2. [Accessing the Application](#accessing-the-application)
+3. [Welcome Screen](#welcome-screen)
+4. [Resume Upload Methods](#resume-upload-methods)
+   - [Upload PDF](#upload-pdf)
+   - [Take Photo](#take-photo)
+   - [Upload Image](#upload-image)
+5. [Document Review](#document-review)
+6. [Applicant Data Entry](#applicant-data-entry)
+7. [CV Processing](#cv-processing)
+8. [Editing Extracted Data](#editing-extracted-data)
+9. [Preview and Finalization](#preview-and-finalization)
+10. [Troubleshooting Common Issues](#troubleshooting-common-issues)
+11. [Technical Support](#technical-support)
 
-1. [About HireLens](#about-hirelens)
-2. [Getting Started](#getting-started)
-3. [Dashboard Overview](#dashboard-overview)
-4. [CV Analysis](#cv-analysis)
-5. [Candidate Management](#candidate-management)
-6. [Job Posting Management](#job-posting-management)
-7. [API Integration](#api-integration)
-8. [Reports and Analytics](#reports-and-analytics)
-9. [Account Settings](#account-settings)
-10. [Support and Troubleshooting](#support-and-troubleshooting)
+## Introduction
 
-## About HireLens
+HireLens is an application specifically designed for Magneto's internal team, with the goal of facilitating and streamlining the process of digitizing physical resumes during recruitment events.
 
-HireLens is an AI-powered recruitment platform designed to streamline and optimize your hiring process. Our solution uses advanced OCR (Optical Character Recognition) and Natural Language Processing technologies to analyze resumes, match candidates to job openings, and provide valuable insights to make better hiring decisions.
+This tool allows you to scan documents, automatically extract information using OCR (Optical Character Recognition) technology, edit the data as needed, and send it directly to Magneto's database.
 
-### Core Objectives
+## Accessing the Application
 
-- **Reduce Time-to-Hire**: Automate resume screening and candidate shortlisting
-- **Improve Quality of Hire**: Use AI-driven matching to find the best candidates for each position
-- **Eliminate Bias**: Standardize candidate evaluation with objective criteria
-- **Enhance Candidate Experience**: Provide timely feedback and streamlined application processes
-- **Optimize Recruitment Costs**: Reduce manual effort and focus human resources on high-value activities
+To access HireLens:
 
-## Getting Started
+1. Open your web browser
+2. Enter the URL provided by your administrator
+3. Log in with your Magneto credentials if prompted
 
-### Web Application
+## Welcome Screen
 
-Visit [HireLens](http://44.197.11.108:5173)
+When you enter HireLens, you will see the welcome screen that includes:
 
+- The HireLens logo in the upper left corner
+- Navigation options in the upper right corner
+- A welcome message "Welcome to HireLens"
+- The description "Scan and digitize resumes in seconds"
+- Three options for uploading resumes
 
-## Dashboard Overview
+![Welcome Screen](https://github.com/user-attachments/assets/fc886f15-af36-4f2a-bc04-a15098cc45d3)
 
-The HireLens dashboard is your command center for all recruitment activities.
+## Resume Upload Methods
 
-### Key Dashboard Elements
+HireLens offers three different methods for uploading applicants' resumes:
 
-- **Quick Stats Panel**: View active jobs, candidates in pipeline, interviews scheduled, and time-to-hire metrics
-- **Recent Activity Feed**: Track the latest actions and updates across your recruitment processes
-- **Candidate Pipeline Visualization**: See where candidates stand in your hiring funnel
-- **Upcoming Tasks**: View interviews, follow-ups, and other scheduled activities
-- **Performance Metrics**: Track your recruitment KPIs over time
+### Upload PDF
 
-## CV Analysis
+This method allows you to select a PDF file from your device:
 
-The CV analysis feature is the core of HireLens' functionality.
+1. Click on the "Upload PDF" button (the first of the three buttons)
+2. Click on "Select PDF"
+3. Browse through your device's files
+4. Select the PDF file containing the resume
+5. Confirm your selection
 
-### Uploading Resumes
+**Ideal for**: Resumes that have already been scanned and saved as PDF on your device.
 
-1. Navigate to "CV Analysis" from the main menu
-2. Choose your upload method:
-   - Manual upload (drag and drop files)
-   - Bulk upload (ZIP file with multiple CVs)
-   - Email integration (forward CVs to your dedicated HireLens email)
-3. Select the job position to associate with these resumes, or create a talent pool
+### Take Photo
 
-### Understanding CV Analysis Results
+This method allows you to use your device's camera to photograph a physical resume:
 
-Once processed, each CV will display:
+1. Click on the "Take Photo" button (the middle button)
+2. Click on "Open Camera"
+3. Point the camera at the resume, making sure:
+   - The lighting is adequate
+   - The document is completely visible
+   - The text is legible
+4. Capture the photo
+5. Confirm that the quality is acceptable or take another photo if necessary
 
-- **Skills Match Score**: Percentage match to job requirements
-- **Experience Summary**: Relevant work history analysis
-- **Education Assessment**: Evaluation of educational qualifications
-- **Key Strengths**: Highlighted skills and competencies
-- **Potential Gaps**: Areas where the candidate might need development
+**Ideal for**: Immediate processing of physical resumes during recruitment events.
 
-### AI-Powered Insights
+### Upload Image
 
-For each analyzed resume, HireLens provides:
+This method allows you to select an existing image from your device's gallery:
 
-- **Role Fit Prediction**: How well the candidate matches the specific position
-- **Culture Fit Indicators**: Based on career trajectory and company values
-- **Growth Potential**: Assessment of candidate's learning curve and advancement potential
-- **Interview Question Suggestions**: Customized questions based on the candidate's profile
+1. Click on the "Upload Image" button (the last of the three buttons)
+2. Click on "Select Image"
+3. Browse through your device's images
+4. Select the image containing the resume
+5. Confirm your selection
 
-## Candidate Management
+**Ideal for**: Using previously captured resume photos that have not yet been processed.
 
-Organize and track candidates throughout your recruitment process.
+## Document Review
 
-### Candidate Profiles
+After uploading the resume, the system will display a preview of the document:
 
-1. Access detailed candidate profiles by clicking on a candidate's name
-2. View comprehensive information:
-   - Contact details
-   - Skills assessment
-   - Work history
-   - Education
-   - Notes and feedback
-   - Interview history
-   - Documents (resume, cover letter, etc.)
+1. The image or PDF will appear on the left side of the screen
+2. You can navigate between pages if the document has multiple pages
+3. At the bottom of the preview, you will see file information such as:
+   - File type (PDF, JPG, etc.)
+   - File size
 
-### Pipeline Management
+![Document Preview](https://github.com/user-attachments/assets/891d99a8-aa37-4b4f-ac71-aa53477b1968)
 
-1. From "Candidates" in the main menu, view your recruitment pipeline
-2. Move candidates through stages with drag-and-drop functionality:
-   - New Application
-   - Screening
-   - Interview
-   - Assessment
-   - Final Decision
-   - Offer
-   - Hired
-3. Filter candidates by job position, skills, status, or custom tags
+## Applicant Data Entry
 
-### Communication Tools
+While viewing the document, the system will automatically process the text using OCR and display a form with the extracted applicant data:
 
-1. Send personalized emails directly from the platform
-2. Schedule interviews with calendar integration
-3. Set up automated status update notifications
-4. Track all communication history in one place
+1. The form will appear on the right side of the screen with the following fields:
+   - Name*
+   - Email*
+   - Phone*
+   
+   *Fields marked with an asterisk (*) are required*
 
-## Job Posting Management
+2. Verify that the extracted information is correct
+3. If necessary, edit any field by clicking on it and modifying its content
+4. Make sure all required fields are complete
 
-Create and manage job postings effectively.
+![Applicant Data Form](https://github.com/user-attachments/assets/891d99a8-aa37-4b4f-ac71-aa53477b1968)
 
-### Creating a New Job Posting
+5. Once you have verified the data, click on the "Confirm and Process" button
+6. If you want to cancel the operation, click on "Cancel"
 
-1. Go to "Jobs" in the main menu and click "Create New Job"
-2. Fill in the job details:
-   - Title, department, and location
-   - Job description and requirements
-   - Salary range (optional)
-   - Application deadline
-   - Screening questions
-3. Set up the evaluation criteria for AI-assisted screening
-4. Publish the job to your career page and connected job boards
+## CV Processing
 
-### Managing Active Jobs
+After clicking on "Confirm and Process," the system will begin processing the document:
 
-1. View all active jobs in the jobs dashboard
-2. Monitor key metrics for each position:
-   - Number of applications
-   - Quality of candidate pool
-   - Days active
-   - Conversion rates through each stage
-3. Edit or close job postings as needed
+1. A progress indicator will be displayed with a spinning circle and the message "Processing file, please wait..."
 
-### Job Templates
+   ![Processing File](https://github.com/user-attachments/assets/ec302f5e-75b2-4881-829a-251102eeba80)
 
-1. Save frequently used job descriptions as templates
-2. Standardize evaluation criteria across similar positions
-3. Ensure consistency in your recruitment process
+2. The system will perform the following actions:
+   - Extract text from the document using OCR technology
+   - Identify and structure relevant information
+   - Convert the data to a structured format (JSON)
 
-## API Integration
+3. This process may take a few seconds depending on the complexity of the document
 
-Connect HireLens with your existing HR systems and tools.
+4. Once processing is complete, you will receive a confirmation message: "Processing successful! The CV has been processed correctly. You can edit the information below."
 
-### API Access
+   ![Processing Successful](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
 
-1. Navigate to "Integrations" in the settings menu
-2. Select "API Management"
-3. Generate your API key
-4. View documentation and usage limits
+## Editing Extracted Data
 
-### API Endpoints
+After successful processing, the system will display a more detailed form with the information extracted from the CV:
 
-HireLens offers several API endpoints:
+1. At the top, you will see a success message and a progress bar indicating which part of the process you are in (25%)
 
-- **/api/cv-analysis**: Send CV documents for processing
-- **/api/candidates**: Retrieve or update candidate information
-- **/api/jobs**: Manage job postings
-- **/api/analytics**: Access recruitment analytics data
+2. The "Basic Data" section will include fields such as:
+   - Name
+   - Title (profession or position)
+   - Image (if the CV included a photo)
+   - Email
+   - Mobile (phone number)
+   - Other contact details
 
-### API Usage Example
+   ![Basic Data Editing](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
 
-```python
-import requests
-import json
+3. On the right side, you will see an "Add Sections" panel that allows you to add additional information to the CV such as:
+   - Awards
+   - Publications
+   - Certificates
+   - Volunteer Work
+   - Languages
+   - Interests
+   - References
+   - Projects
 
-url = "https://api.hirelens.com/api/cv-analysis"
-headers = {
-    "Authorization": "Bearer YOUR_API_KEY",
-    "Content-Type": "application/json"
-}
-data = {
-    "job_id": "JOB123",
-    "document_url": "https://example.com/resume.pdf"
-}
+4. Carefully review all fields and complete or correct the information as necessary
 
-response = requests.post(url, headers=headers, data=json.dumps(data))
-results = response.json()
-print(results)
-```
+5. If the automatically extracted information contains errors, simply click on the corresponding field and edit its content
 
-## Reports and Analytics
+6. Once you are satisfied with the editing, you can proceed to the next step
 
-Gain valuable insights from your recruitment data.
+## Preview and Finalization
 
-### Standard Reports
+After editing the extracted data, you will arrive at the preview screen where you can review the complete CV before saving it:
 
-Access pre-built reports from the "Analytics" section:
+1. At the top, you will see the title "CV Preview" and three action buttons:
+   - "Return to Edit": Allows you to go back to make more changes
+   - "Download as PDF": Saves a copy of the CV in PDF format
+   - "Save to Database": Sends the information to Magneto's database
 
-- Time-to-hire by position
-- Source effectiveness
-- Candidate quality by channel
-- Recruiter performance
-- Pipeline conversion rates
+   ![Preview and Actions](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
 
-### Custom Reports
+2. The screen is divided into two main sections:
+   - "Preview": Shows how the formatted CV will look, including all personal information, summary, work experience, and other sections
+   - "JSON": Displays the data structure that will be sent to the database (visible for technical users)
 
-1. Click "Create Custom Report" in the Analytics section
-2. Select metrics and dimensions
-3. Choose visualization type (table, chart, graph)
-4. Set filters and date ranges
-5. Save and schedule regular delivery to stakeholders
+   ![CV Preview](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
 
-### Data Export
+3. Carefully review all information in the preview, verifying that it is complete and correct
 
-Export data in various formats:
-- CSV for spreadsheet analysis
-- PDF for presentations
-- API access for integration with BI tools
+4. If you need to make changes, click on "Return to Edit"
 
-## Account Settings
+5. When you are ready to finalize, click on "Save to Database"
 
-Manage your HireLens account settings.
+6. The system will process the information and send it to Magneto's database
 
-### User Profile
+7. You will receive confirmation when the process is successfully completed
 
-1. Click on your profile picture in the top right
-2. Update personal information
-3. Change password
-4. Set notification preferences
+8. After saving, you can:
+   - Process a new CV
+   - Review the saved CV
+   - Exit the application
 
-### Subscription Management
+## Troubleshooting Common Issues
 
-1. Navigate to "Billing" in the settings menu
-2. View current plan and usage
-3. Upgrade or downgrade your subscription
-4. Update payment information
+### The image or document does not upload correctly
 
-### Team Management
+**Solution**: 
+- Verify that the file format is compatible (PDF, JPG, PNG)
+- Make sure the file size does not exceed the allowed limit
+- Try uploading the file again
+- If the problem persists, try with another upload method
 
-1. Go to "Team" in the settings menu
-2. Add, edit, or remove team members
-3. Adjust user permissions
-4. View user activity logs
+### The text is not recognized correctly
 
-## Support and Troubleshooting
+**Solution**:
+- For photos: improve lighting and make sure the document is completely flat
+- Try bringing the image closer to improve clarity
+- Manually enter information that was not correctly recognized
+- For handwritten documents, it is normal to require more manual editing
 
-We're here to help you get the most out of HireLens.
+### "Processing file" is displayed for a long time
 
-### Help Center
+**Solution**:
+- Wait at least 1-2 minutes for extensive documents
+- Check your internet connection
+- Reload the page and try again
+- If the problem persists, try with a smaller or less complex document
 
-Access our comprehensive knowledge base at [help.hirelens.com](https://help.hirelens.com)
+### Error when saving to the database
 
-### Common Issues
+**Solution**:
+- Check your internet connection
+- Make sure all required fields are complete
+- Try again after a few minutes
+- If the problem persists, contact technical support
 
-- **Document Processing Errors**: Ensure documents are in supported formats (PDF, DOCX, TXT)
-- **Integration Problems**: Check API key validity and endpoint URLs
-- **Slow Performance**: Optimize large batch uploads by splitting into smaller groups
+### Cannot edit some fields
+
+**Solution**:
+- Make sure to click directly on the field you want to edit
+- Check if there is any specific error message
+- Try refreshing the page (data already entered will be temporarily saved)
+- If the field is locked, it may be a read-only field or automatically generated
+
+## Technical Support
+
+If you experience problems that you cannot resolve:
+
+- Consult the "User Guide" by clicking on the link located at the bottom of the welcome screen
+- Click on the "Guide" button in the top bar to access additional help resources
+- Contact the internal technical support team
+- Report to your supervisor if problems persist
