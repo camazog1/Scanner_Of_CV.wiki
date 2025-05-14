@@ -116,7 +116,101 @@ Knowledge redundancy | • Ensure each critical area has at least two experts<br
 ### 1.1.2. Contingency Strategies
 
 ## 1.2. Conclusion - Project Viability
-# 2. Usability Test Results
+## 2. Usability Test Results 📋
+
+### Overview
+
+This section documents the results of a usability test conducted with four facilitators using the Hirelens platform. Seven user journeys were evaluated, with particular attention to the CV upload and editing workflows. Note: Journeys 1 and 2 were not executed as these features are not yet implemented.
+
+---
+
+### User Journey Coverage
+
+| Journey | Description                                  | Status             |
+|---------|----------------------------------------------|--------------------|
+| #1      | Register a new candidate                     | 🚫 Not implemented |
+| #2      | Facilitator login                            | 🚫 Not implemented |
+| #3      | Upload CV using camera                       | ✅ Tested           |
+| #4      | Upload CV from local storage                 | ✅ Tested           |
+| #5      | Upload CV from device gallery                | ✅ Tested           |
+| #6      | Edit extracted CV data                       | ✅ Tested           |
+| #7      | Submit CV to Magneto                         | ✅ Tested           |
+
+---
+
+### Key Findings 🔍
+
+#### 📸 Journey 3: Upload CV Using Camera
+- All participants experienced confusion or frustration due to the system only allowing one image at a time.
+- Common workaround: users resorted to combining images into a PDF manually.
+- Confusion about what fields to fill out and the visibility of image upload status.
+- Participants expected to upload multiple images more easily.
+
+#### 💾 Journey 4 & 5: Upload from Local Storage / Gallery
+- Most participants completed these tasks smoothly.
+- Finding and selecting files was intuitive for users with digital experience.
+- No major blockers identified in this flow.
+
+#### 📝 Journey 6: Edit Extracted CV Data
+- This was the most challenging and time-consuming task.
+- Recurring issues:
+  - Unclear which fields were editable.
+  - Placeholder text was mistaken for filled content.
+  - URL, rating, and skill fields lacked intuitive inputs.
+  - Required fields caused stress when candidate information was missing.
+  - “Add section” and “remove section” buttons were unintuitive.
+  - New sections added did not scroll into view or indicate clearly what was added.
+
+#### 📤 Journey 7: Submit CV to Magneto
+- All users completed this task.
+- Message confirmation was visible but not always reassuring.
+- Users expected a clearer success confirmation or redirect (e.g., to a preview page ✅).
+
+---
+
+### General Observations 🧠
+
+- The **editing interface requires significant redesign**; users often felt lost or confused.
+- Average time to complete the process ranged from **20 to 30 minutes**.
+- Users struggled with:
+  - Limited guidance.
+  - Poor feedback when interacting with form elements.
+  - Inconsistencies in input types (e.g., date fields, skill levels, social links).
+- Participants with lower digital proficiency had more difficulty navigating and understanding the interface.
+
+---
+
+### Key Recommendations 🛠️
+
+#### 🧩 Interface & Interaction
+- Use **dropdown/select inputs** for structured fields: countries, departments, skills, ratings.
+- Allow users to **skip non-mandatory fields**, especially when the information is not available.
+- Improve **placeholder usage**—avoid making them look like pre-filled values.
+- Clearly **highlight required vs. optional fields** using color or icons.
+
+#### 📁 Uploading Files
+- Enable **multi-image uploads**, or automatically suggest combining them into a PDF.
+- Clarify accepted file formats and size limits visually.
+
+#### ✏️ Editing Experience
+- Auto-scroll to newly added sections and highlight them temporarily.
+- Ensure that users understand which section they are editing.
+- Add **tooltips or helper text** for ambiguous fields (e.g., URL).
+- Consider implementing **auto-save and local storage fallback** for form data in case of refresh 🔄.
+
+#### ✅ Submission & Feedback
+- After submission, redirect the user to a confirmation or preview screen.
+- Provide a success message with clear next steps or a summary of the submitted data.
+
+---
+
+Although most participants were able to complete the tasks with some assistance, the platform still requires substantial improvements in guidance, error prevention, and form usability. Streamlining the editing experience and clarifying the upload workflow will significantly improve both the speed and confidence of facilitators using the system.
+
+The following documents were used during the usability test conducted by the Hirelens team:
+
+- 📄 Master Document: [Project Document – Hirelens](https://docs.google.com/document/d/1K9Bxs1BX8id8_7ea6OXeBwAcX-c73_ntazq52btKprI/edit?tab=t.0)  
+- 🔍 Usability Test Observations: [View document](https://docs.google.com/document/d/12Y5Y7hyGjqthlt1vZAvd8ZoedcoZTyO4otc9x9xyjUM/edit?tab=t.0)  
+- 🔐 Data Processing Agreement: [View document](https://docs.google.com/document/d/1qutuftdsb0y3feLW29VXjeEsNN2Heo-HT9HIrUcCDMk/edit?tab=t.0)
 
 # 3. User Manual
 
