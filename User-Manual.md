@@ -33,7 +33,7 @@ HireLens is an AI-powered recruitment platform designed to streamline and optimi
 
 ### Creating Your Account
 
-1. Visit [app.hirelens.com](https://app.hirelens.com)
+1. Visit [HireLens](http://44.197.11.108:5173)
 2. Click "Sign Up" in the top right corner
 3. Choose your account type:
    - Individual Recruiter
