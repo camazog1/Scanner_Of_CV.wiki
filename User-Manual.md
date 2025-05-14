@@ -27,8 +27,7 @@ This tool allows you to scan documents, automatically extract information using 
 To access HireLens:
 
 1. Open your web browser
-2. Enter the URL provided by your administrator
-3. Log in with your Magneto credentials if prompted
+2. Go to [HireLens](http://44.197.11.108:5173)
 
 ## Welcome Screen
 
