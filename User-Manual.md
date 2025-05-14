@@ -31,27 +31,10 @@ HireLens is an AI-powered recruitment platform designed to streamline and optimi
 
 ## Getting Started
 
-### Creating Your Account
+### Web Application
 
-1. Visit [HireLens](http://44.197.11.108:5173)
-2. Click "Sign Up" in the top right corner
-3. Choose your account type:
-   - Individual Recruiter
-   - Small Business (1-50 employees)
-   - Enterprise (50+ employees)
-4. Enter your details and click "Create Account"
-5. Verify your email address by clicking the link sent to your inbox
+Visit [HireLens](http://44.197.11.108:5173)
 
-### Setting Up Your Organization
-
-1. After logging in, navigate to "Organization Settings" from the dropdown menu
-2. Complete your company profile with:
-   - Company name and logo
-   - Industry sector
-   - Company size
-   - Recruitment team structure
-3. Invite team members by entering their email addresses
-4. Set user permissions according to roles (Admin, Recruiter, Hiring Manager, Viewer)
 
 ## Dashboard Overview
 
