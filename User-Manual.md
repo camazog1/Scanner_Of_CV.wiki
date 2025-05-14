@@ -130,8 +130,6 @@ After clicking on "Confirm and Process," the system will begin processing the do
 
 4. Once processing is complete, you will receive a confirmation message: "Processing successful! The CV has been processed correctly. You can edit the information below."
 
-   ![Processing Successful](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
-
 ## Editing Extracted Data
 
 After successful processing, the system will display a more detailed form with the information extracted from the CV:
@@ -146,7 +144,7 @@ After successful processing, the system will display a more detailed form with t
    - Mobile (phone number)
    - Other contact details
 
-   ![Basic Data Editing](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
+![Captura de pantalla 2025-05-14 142941](https://github.com/user-attachments/assets/e2a2260b-15dd-4555-a530-880351effbea)
 
 3. On the right side, you will see an "Add Sections" panel that allows you to add additional information to the CV such as:
    - Awards
@@ -173,13 +171,11 @@ After editing the extracted data, you will arrive at the preview screen where yo
    - "Download as PDF": Saves a copy of the CV in PDF format
    - "Save to Database": Sends the information to Magneto's database
 
-   ![Preview and Actions](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
-
 2. The screen is divided into two main sections:
    - "Preview": Shows how the formatted CV will look, including all personal information, summary, work experience, and other sections
    - "JSON": Displays the data structure that will be sent to the database (visible for technical users)
 
-   ![CV Preview](https://github.com/user-attachments/assets/f30a375e-1332-4383-9892-b67b76b20a31)
+![Captura de pantalla 2025-05-14 143039](https://github.com/user-attachments/assets/a4036358-1289-430f-bf94-efb973f401dd)
 
 3. Carefully review all information in the preview, verifying that it is complete and correct
 
