@@ -21,7 +21,7 @@ For each of the identified risks, we have developed concrete action plans to mit
 **1. OCR Vendor Dependency**
 
 
-Mitigation Strategies | Concrete Action Plan
+Mitigation Strategies | Strategy Plan
 -- | --
 Multiple vendor evaluation | • Maintain contracts with at least two OCR providers simultaneously<br>• Develop an abstraction layer in our code that facilitates switching between providers<br>• Conduct quarterly quality and performance evaluations of current providers
 Internal capabilities development | • Progressively invest in R&D to develop proprietary OCR capabilities<br>• Create a specialized team to develop internal alternatives to external APIs<br>• Implement a gradual transition plan towards proprietary solutions by 2026
