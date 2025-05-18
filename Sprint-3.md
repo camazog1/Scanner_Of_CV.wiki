@@ -396,5 +396,7 @@ The application is publicly accessible at http://44.197.11.108:5173
 
 # 5. Rereferences
 
-* 
+* https://ytalentfy.com/como-ha-afectado-la-covid-19-a-los-procesos-de-seleccion/
+
+* https://www.scotiabankcolpatria.com/impulsa-tu-pyme/conseguir-financiamiento/financiar-el-crecimiento/ideas-para-financiar-tu-empresa
 
