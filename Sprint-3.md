@@ -400,3 +400,5 @@ The application is publicly accessible at http://44.197.11.108:5173
 
 * https://www.scotiabankcolpatria.com/impulsa-tu-pyme/conseguir-financiamiento/financiar-el-crecimiento/ideas-para-financiar-tu-empresa
 
+* https://github.com/camazog1/Scanner_Of_CV/wiki/User-Manual
+
