@@ -320,5 +320,55 @@ The following documents were used during the usability test conducted by the Hir
 - 🔐 Data Processing Agreement: [View document](https://docs.google.com/document/d/1qutuftdsb0y3feLW29VXjeEsNN2Heo-HT9HIrUcCDMk/edit?tab=t.0)
 
 # 3. User Manual
+## Overview
+
+Our team has developed comprehensive user documentation for the HireLens application, ensuring that Magneto's recruitment team can effectively use the system to digitize physical resumes. We've created intuitive guidance with graphical elements to help users navigate through the application with ease.
+
+## Documentation Approach
+
+We implemented a three-pronged approach to user documentation:
+
+1. **Comprehensive Written Manual** - We created a detailed written user manual hosted on our GitHub Wiki [here](https://github.com/camazog1/Scanner_Of_CV/wiki/User-Manual). This manual provides complete coverage of all application features with visual aids.
+
+2. **Instructional Video Guide** - We developed a walkthrough video that demonstrates the complete process of using HireLens. This video serves as a training resource for new users and can be accessed [here](https://drive.google.com/file/d/1XAO0W5Y03SkLOjJ5m2ka52jLIgcBD9JC/view?usp=sharing).
+
+3. **In-App Guidance** - We integrated a dedicated "Guide" section directly within the application's interface. This section provides contextual help and step-by-step instructions for resume digitization processes as users work through the application.
+
+## Written Manual Structure
+
+Our written manual follows a logical flow that mirrors the user journey:
+
+1. **Introduction to HireLens** - Overview of the application's purpose and benefits
+2. **Accessing the Application** - Login procedures and system requirements
+3. **Welcome Screen** - Navigation and initial options
+4. **Resume Upload Methods** - Detailed guides for each upload method:
+   - PDF upload
+   - Photo capture
+   - Image upload
+5. **Document Review** - How to verify document quality and content
+6. **Applicant Data Entry** - Entering and verifying applicant information
+7. **CV Processing** - Understanding the OCR and processing workflow
+8. **Editing Extracted Data** - How to review and correct extracted information
+9. **Preview and Finalization** - Reviewing and submitting the processed resume
+10. **Troubleshooting** - Solutions for common issues
+11. **Technical Support** - How to get help when needed
+
+## Visual Elements
+
+Our documentation incorporates numerous visual elements to enhance usability:
+
+- **Screenshots** of each application screen with annotated UI elements
+- **Workflow diagrams** showing the end-to-end process
+- **Highlighted action buttons** to draw attention to key interaction points
+- **Warning and information icons** to mark important notes and potential pitfalls
+
+## Distribution
+
+The user documentation has been:
+
+1. Published on our GitHub Wiki for persistent reference
+2. Integrated directly into the application interface for immediate access
+3. Provided as a training video for onboarding new users
+
 
 # 4. Application Deployment
