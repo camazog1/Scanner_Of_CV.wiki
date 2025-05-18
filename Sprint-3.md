@@ -375,3 +375,22 @@ The user documentation has been:
 
 
 # 4. Application Deployment
+## Overview
+
+We have deployed the HireLens application to AWS Cloud, making it accessible through an elastic IP address. During our class presentation, we demonstrated the application running in its production environment.
+
+## Deployment Architecture
+
+![image](https://github.com/user-attachments/assets/a4b346ab-3298-451b-9ebe-d66afcba57c6)
+
+
+Our AWS architecture consists of:
+
+- Two separate VPCs for the frontend and API components
+- Multiple availability zones for high availability
+- Security groups to control traffic
+- Public subnets for controlled application access
+- Elastic IP (44.197.11.108:5173) for stable access
+
+The application is publicly accessible at http://44.197.11.108:5173
+
