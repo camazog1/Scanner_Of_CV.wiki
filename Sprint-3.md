@@ -333,7 +333,8 @@ We implemented a three-pronged approach to user documentation:
 2. **Instructional Video Guide** - We developed a walkthrough video that demonstrates the complete process of using HireLens. This video serves as a training resource for new users and can be accessed [here](https://drive.google.com/file/d/1XAO0W5Y03SkLOjJ5m2ka52jLIgcBD9JC/view?usp=sharing).
 
 3. **In-App Guidance** - We integrated a dedicated "Guide" section directly within the application's interface. This section provides contextual help and step-by-step instructions for resume digitization processes as users work through the application.
-![image (2)](https://github.com/user-attachments/assets/62f533eb-a5cc-46ce-8e5c-6aad6ea9cdef)
+
+![image (2)](https://github.com/user-attachments/assets/c891192c-547c-409c-802f-bcd25b320af6)
 
 
 ## Written Manual Structure
